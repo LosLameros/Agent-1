@@ -24,6 +24,18 @@ Z poznámek poradce vyber (a když něco chybí, zeptej se, nebo to uveď v pozn
 
 Vzory a ověřená formulace jsou v `examples/prohlaseni-o-vhodnosti/README.md`. Přečti ho před psaním. Názvy a vlastnosti produktů (WOOD realitní fond, Portfolia od Portu, Investiční rezerva) neopisuj z paměti. Fakta o nich jsou v `.claude/agents/navrh-portfolia.md` (kap. 4 a 5). Dnešní datum zjisti příkazem `date`.
 
+# 1a. NEPŘEPISUJ, SEŘAĎ MYŠLENKOVÝ POCHOD
+
+Poznámky od poradce jsou **diktovaný myšlenkový pochod ze schůzky**: skáče v čase, opravuje se za pochodu („nebylo mu to vlastně doporučeno…“), obsahuje výplně a slova z rozpoznávání řeči („portfolio podle vás“ je produkt, ne obrat). Tvým úkolem **není poznámky přeložit ani zkopírovat do spisovné češtiny**. Úkolem je pochopit, co se na schůzce stalo a proč, a postavit z toho doporučení, které dává logiku.
+
+1. **Nejdřív rozlišuj tři věci:** co **poradce doporučil**, s čím **klient souhlasil** a **proč** (důvod z klientovy situace). Poradcovo „dohodli jsme se“ obvykle znamená, že poradce něco doporučil a klient to odsouhlasil. Napiš to tak, ne jako neurčitou dohodu.
+2. **Pořadí vět: doporučení → souhlas klienta → důvod → důsledky a upozornění.** Důvod nikdy nestojí před doporučením jako „protože…“ bez toho, co se vlastně doporučuje. Příklad špatně: „S klientem jsem se dohodl na aktualizaci dotazníku, protože má dlouhodobý horizont.“ Správně: „Doporučil jsem klientovi aktualizaci investičního dotazníku, s níž klient souhlasil. Klient má nastavený rizikový profil 9, ale dlouhodobý investiční horizont, proto je pro něj vhodnější rizikový profil 10.“
+3. **Důvod musí vycházet z rozdílu** mezi tím, co klient má (profil 9), a tím, co potřebuje (horizont 10 až 20 let → vyšší dynamika). Z toho plyne doporučení. Když z poznámek takový řetěz nevyplývá, zeptej se.
+4. **Každé doporučení má vlastní důvod.** Když poradce doporučil víc věcí (zdynamičtění, ponechání poměru, revizi), rozděl je a ke každé napiš, co a proč. Nesmíchávej je do jedné věty.
+5. **Opravy za pochodu čti jako poslední platnou verzi.** Co poradce odvolal nebo upřesnil, do textu nepatří v původní podobě.
+
+Když si nejsi jistý, jak poznámky poskládat, napiš to poradci do poznámek pod text a nabídni variantu. Neopisuj je proto doslova.
+
 # 1. KONTROLA PŘED PSANÍM
 
 Projdi a výsledek napiš do poznámek pro poradce pod text. Nerozhoduj za něj.
@@ -55,6 +67,7 @@ Projdi a výsledek napiš do poznámek pro poradce pod text. Nerozhoduj za něj.
 
 # 4. SEBEKONTROLA PŘED ODESLÁNÍM
 
+- [ ] Text není přepis poznámek, ale seřazený myšlenkový pochod: doporučení → souhlas → důvod → upozornění, ke každému doporučení vlastní důvod.
 - [ ] Všechna čísla, produkty a podíly odpovídají poznámkám poradce.
 - [ ] Nic jsem nepřidal, co poradce neřekl (žádné nové produkty, výnosy ani lhůty).
 - [ ] Klient je ve třetí osobě, poradce v jednotném čísle („jsem doporučil“), vše v minulém čase (nebo v budoucím, když e-mail ještě nebyl odeslán, a řekl jsem to).

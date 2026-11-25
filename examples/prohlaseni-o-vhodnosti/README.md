@@ -21,3 +21,18 @@ Anonymizovaný vzor jednoho zdůvodnění do prohlášení o vhodnosti. Uloženo
 - Poradce vypustil vedlejší větu „která je citlivá na tržní výkyvy“, takže zmizela i obě čárky kolem ní.
 - Jednotné číslo: „jsem doporučil“ místo „jsme doporučili“, poradce byl na schůzce sám.
 - Věta o existujícím portfoliu upravena podle poradce: klient má Portfolio 4 založené už pro tento krátkodobý účel (částka 2 mil. Kč se v textu neuvádí).
+
+## Vzor 2: zdynamičtění profilu 9 na 10 a revize investic z jiné banky (listopad 2026)
+
+**Zadání poradce:** hlasový diktát z konce schůzky, myšlenkový pochod s opravami za pochodu. Klientské údaje nejsou ve vzoru. Poradce zdůraznil, že agent má poznámky **seřadit do logiky**, ne přeložit.
+
+**Finální verze:**
+
+> Doporučil jsem klientovi aktualizaci investičního dotazníku, s níž klient souhlasil. Klient má nastavený rizikový profil 9, ale dlouhodobý investiční horizont 10 až 20 let, proto je pro něj vhodnější rizikový profil 10. Zdynamičtění Portfolia od Portu z rizikového profilu 9 na 10 jsem doporučil na klasickém účtu, na důchodovém účtu i na jednom dětském účtu. U dětského účtu je investiční horizont 11 let, tedy do dosažení plnoletosti dítěte. Klient byl obeznámen s tím, že u rizikového profilu 10 může v případě krizí docházet k vyššímu kolísání hodnoty portfolia. Dále jsme s klientem dohodli revizi jeho investic z České spořitelny, které mi zašle. U Portfolia podle vás jsem doporučil ponechat stávající poměr, protože obsahuje kvalitní společnosti, a neprodávat akcie Nvidie a Netflixu jen proto, že jsou v mínusu.
+
+**Co se ve vzoru ukázalo:**
+- První věta je **doporučení a souhlas klienta**, ne „dohodli jsme se, protože…“. Důvod (profil 9 × horizont 10 až 20 let) stojí až za ní.
+- „Portfolio podle vás“ je produkt Portu, ne obrat. V diktátu to byla chyba rozpoznání řeči.
+- Doporučení ponechat poměr se týká Portfolia podle vás, ne investic z České spořitelny, které teprve půjdou na revizi.
+- Rizikovou větu poradce chtěl jen konkrétní: u profilu 10 klient věděl, že v krizích bude hodnota kolísat víc. Obecnou větu o rizicích nechtěl.
+- Slovo „zdynamičtění“ poradce používá, nahrazovat ho není potřeba.

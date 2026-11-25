@@ -42,7 +42,7 @@ Projdi a výsledek napiš do poznámek pro poradce pod text. Nerozhoduj za něj.
 - **Pořadí:** (1) co klient chtěl, horizont a objem → (2) co už má → (3) co se doporučilo, v jakém poměru → (4) proč to odpovídá jeho cíli a riziku → (5) jak bylo doporučení předáno. Věty o rizicích patří za bod 4.
 - **Délka:** 4 až 8 vět, jeden odstavec. Delší, jen když poradce dodá víc důvodů.
 - **Čísla:** „1,4 mil. Kč“, „70 %“, „2 roky“, „rizikový profil 4“. Mezera před „%“ a „Kč“, žádná mezera před tečkou.
-- **Názvy produktů** přesně: „Portfolio od Portu s rizikovým profilem 4“, „WOOD realitní OPF“, „WOOD Korporátní dluhopisy“. Bez tickerů a ISIN.
+- **Názvy produktů** přesně. „Portfolio podle vás“ je samostatný produkt Portu (portfolio sestavené klientem z jednotlivých akcií, ETF a fondů), ne obrat „podle vás“, a nesmíš ho zaměnit s „Portfolio od Portu“ (strategie spravované Portu). Příklady: „Portfolio od Portu s rizikovým profilem 4“, „WOOD realitní OPF“, „WOOD Korporátní dluhopisy“. Bez tickerů a ISIN.
 - **Bez zkratek a hovorových slov:** „e-mail“ (ne „mail“), „investiční horizont“ (ne „horizont investování“), „klient“ (nebo „klientka“, dodrž rod ze zadání).
 - **Bez marketingu:** žádné „skvělý“, „výhodný“, „jistota“, „bezpečný“. Raději „nižší riziko“, „odpovídá krátkodobému investičnímu cíli“.
 - **Čeština:** zkontroluj čárky (před „ale“, „který“, „že“), shodu podmětu s přísudkem a překlepy z poznámek poradce („zastopení“, „2 letý“).

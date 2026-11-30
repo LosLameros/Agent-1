@@ -1,0 +1,116 @@
+# Rozbor vydání 2026-11-27: 17 návrhů, 20 odstavců ve finále
+
+## [vyřazeno, shoda 0.05] 2026-11-23T08:36 tip: Huang, druhá šance? Donald Trump v pátek řekl, že by Jensenu…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.43] 2026-11-24T11:36 tip: Brusel zatahuje brzdu. EU zastropuje dovoz hybridních aut z …
+   (v finále toto téma není)
+
+## [přepsáno, shoda 0.78] 2026-11-24T14:35 tip: Stávka na dohled. Odboráři z IG Metall jsou připraveni od le…
+   délka: 448 → 547 znaků
+   - „∅“ → „zavírat závody,“
+   - „∅“ → „to odmítá a“
+   - „∅“ → „managementu“
+   - „Zmrazení se může týkat i desítek tisíc lidí ve Škodě Auto.“ → „VW ale s domácí výrobou přestává být konkurenceschopný kvůli cené práce, která je násobně vyšší než v jiných státech.“
+
+## [vyřazeno, shoda 0.06] 2026-11-27T08:37 patecni-uprava: Anthropic pod vodou. Akcie Anthropicu klesly pod emisní cenu…
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.88] 2026-11-25T08:36 tip: Huawei u poroty neuspěl. Americká porota uznala čínského gig…
+   délka: 393 → 466 znaků
+   - „deseti“ → „10“
+   - „jednání poroty.“ → „jednání.“
+   - „∅“ → „Přejeme hodně štěstí a doporučujeme kontaktovat mezinárodní linku – Jensena Huanga.“
+
+## [drobné úpravy, shoda 0.88] 2026-11-25T08:36 tip: Rekord nad rekordy. Šestý díl GTA vydělal podle vydavatele z…
+   délka: 369 → 370 znaků
+   - „největší zábavní“ → „nejvýnosnější“
+   - „∅“ → „zábavní“
+   - „přitom“ → „∅“
+   - „po“ → „těch“
+   - „letech“ → „let“
+   - „nezklamala ani hráče, ani účetní.“ → „se zřejmě vyplatilo hráčům i účetním.“
+
+## [vyřazeno, shoda 0.21] 2026-11-25T11:34 tip: Letenky poletí nahoru. Britské nízkonákladovce easyJet se za…
+   (v finále toto téma není)
+
+## [přepsáno, shoda 0.70] 2026-11-25T17:34 makro: Cla se vracejí. Washington navrhuje nová dovozní cla na 14 o…
+   opener: „Cla se vracejí.“ → „Cla jsou zpět!“
+   délka: 455 → 494 znaků
+   - „Washington“ → „Donald Trump“
+   - „na“ → „vůči“
+   - „obchodních partnerů“ → „obchodním partnerům,“
+   - „Zpráva už stihla srazit světové akcie a v platnost“ → „Kdo si myslel, že seriál o clech je u konce, zapomněl, že“
+   - „může dostat až v lednu.“ → „točí další série. Diváci na burze zatím netleskají.“
+
+## [drobné úpravy, shoda 0.95] 2026-11-26T08:34 tip: Kiwi letí k Expedii. Americká Expedia se dohodla na koupi br…
+   délka: 441 → 441 znaků
+   - „Pro Brno je to velký exit.“ → „Tomu říkáme exit jak Brno.“
+
+## [přepsáno, shoda 0.64] 2026-11-26T11:35 tip: SpaceX rozdává akcie. Elon Musk slíbil, že každé dítě v USA …
+   opener: „SpaceX rozdává akcie.“ → „Muskovy dárečky.“
+   délka: 413 → 574 znaků
+   - „SpaceX, ne jednu, jak“ → „SpaceX. A to“
+   - „sliboval.“ → „sliboval jen jednu.“
+   - „Account,“ → „Accounts,“
+   - „Stát přitom na takový účet dává jednorázově jen“ → „Na jedno dítě tak připadnou akcie zhruba za 255 dolarů, tedy asi čtvrtina oproti“
+   - „dolarů. Účtů je už téměř 70 milionů.“ → „dolarů, které na účet jednorázově vkládá stát. Od Muska to není žádná závratná štědrost. S majetkem kolem 820 miliard dolarů ho takový dárek vyjde zhruba na 2 % jmění.“
+
+## [přepsáno, shoda 0.65] 2026-11-26T11:35 tip: Colt CZ nabíjí zisk. Zbrojařský holding Colt CZ vydělal za d…
+   délka: 378 → 466 znaků
+   - „víc“ → „více“
+   - „Výnosy vzrostly“ → „Obrat vzrostl“
+   - „tahá je“ → „tahounem jsou“
+   - „nákup“ → „tržby nově získaných“
+   - „Čtvrté“ → „Ve čtvrtém“
+   - „∅“ → „firma čeká velký objem dodávek, jejich načasování“
+   - „podle firmy ovlivní i“ → „částečně závisí na tom, kdy dostane“
+
+## [vyřazeno, shoda 0.04] 2026-11-26T14:34 tip: Další oběť paliva. Norská dálková nízkonákladovka Norse Atla…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.39] 2026-11-26T17:35 makro: Novým šéfem ECB by měl být Španěl Pablo Hernández de Cos. Lí…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.04] 2026-11-27T08:37 patecni-uprava: Černý pátek předčasně. Wall Street minulý pátek propadla. Na…
+   (v finále toto téma není)
+
+## [přepsáno, shoda 0.63] 2026-11-27T08:37 patecni-uprava: Huang je zpátky. Představenstvo Nvidie vzalo Jensena Huanga …
+   opener: „Huang je zpátky.“ → „Pracuj tvrdě, Jensene.“
+   délka: 593 → 651 znaků
+   - „∅“ → „s okamžitou platností“
+   - „rady, s okamžitou platností.“ → „rady.“
+   - „∅“ → „přitom“
+   - „Trh to přivítal bouřlivě: akcie“ → „Za Jensena se ale přimluvil i sám Trump a trhy návrat přivítaly bouřlivě. Akcie“
+   - „∅“ → „v pondělí“
+   - „%,“ → „% a“
+   - „ale rychle slábla, Nvidia do středy odevzdala téměř 10 % a je jen o necelou pětinu nad pátečním dnem.“ → „však v průběhu týdne slábla.“
+   - „ale“ → „∅“
+   - „Vyhozený šéf tak dostal druhý pokus rychleji, než kdokoli čekal.“ → „Od říjnového maxima ztrácí akcie nadále 38 %. Po tvrdé práci a dalších tvrdých věcech pak může přijít i tvrdá srážka s realitou.“
+
+## [vyřazeno, shoda 0.02] 2026-11-27T08:37 patecni-uprava: Soul zatahuje brzdu. Jihokorejský Kospi minulý pátek ztratil…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.28] 2026-11-27T08:37 patecni-uprava: Hlídač spolkne hlídače. Kyberbezpečnostní firma CrowdStrike …
+   (v finále toto téma není)
+
+## Odstavce ve finále, které v návrzích nebyly (psali kolegové nebo jiný zdroj)
+  * Pracuj tvrdě, Jensene[a] // Dvě tváře ekonomiky // Cla jsou zpět! // Španěl u kormidla v ECB // Automobilky př
+  * Týden začal na trzích euforií, kterou postupně vystřídala opatrnost. Nervozitu investorů živí návrat cel z díl
+  * Dvě tváře ekonomiky. Americká ekonomika je silná, problémem ale zůstává inflace. HDP ve 3. čtvrtletí podle rev
+  * Španěl u kormidla v ECB. Novým šéfem by měl být Pablo Hernández de Cos. Lídři EU se podle všeho shodují, že Ch
+  * Automobilky přes palubu. EU zastropuje dovoz hybridních aut z Číny, Japonska, USA i dalších zemí, čímž hází do
+  * Mravenec ztratil dech. Akcie společnosti Anthropic (ticker ANT) po rekordním IPO v hodnotě 81,3 miliardy dolar
+  * CrowdStrike kupuje Zscaler. Kyberbezpečnostní firma koupí svého konkurenta za 43,9 miliardy dolarů v akciích. 
+  * Letenky poletí nahoru. Britské nízkonákladovce easyJet se za uplynulý rok propadl hrubý zisk téměř o 90 % kvůl
+  * ČNB nemění pravidla pro hypotéky. Limit LTV, tedy poměr výše hypotéky k hodnotě zastavené nemovitosti, ponecha
+  * Už ve čtvrtek 3. prosince od 17.30 vám náš hlavní ekonom Jan Berka představí, jak vnímá současnou situaci na t
+  * V Portfoliích podle vás přibyla novinka, tematický balíček České dividendy. Jednou investicí v něm získáte dev
+  * Po Zlaté koruně přišlo další ocenění pro Portu DIP. V soutěži Visa Nejlepší banka a Nejlepší pojišťovna jsme z
+
+## Souhrn
+  beze změny: 0
+  drobné úpravy: 3
+  přepsáno: 5
+  vyřazeno: 9
+  průměrná délka návrhu 436 znaků, finální 501 znaků

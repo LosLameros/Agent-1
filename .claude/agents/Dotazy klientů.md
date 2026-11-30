@@ -211,6 +211,8 @@ Fakta o fungování Portu, interní postupy a postoje poradce, které nejsou na 
   - Dividendy: v Brokerage chodí do Peněženky (lze vybrat), v Portfoliu podle vás se reinvestují. Poradce zmiňuje plánované připisování dividend na Peněženku i u Portfolia podle vás (termín si nech potvrdit).
   - Co je lepší, nelze říct obecně, záleží na cíli: diverzifikace, nebo pasivní příjem z dividend. Kdo příjem z dividend teď nepotřebuje, tomu poradce doporučuje tematický balíček (např. České dividendy).
   - **Zkontroluj duplicitu** s tím, co klient už má. Portfolia od Portu drží evropské akcie přes iShares Core MSCI EMU (SXR7, ne EURO STOXX 50), takže v nich je i Erste (rakouská firma). Upozorni na to a uveď řádovou váhu.
+  - **Instrument, který Portu nemá v nabídce** (např. Raiffeisen Bank International): napiš, že ho poradce navrhne k doplnění, ale že není jisté, že se přidá, protože o rozšíření nabídky rozhoduje celková poptávka klientů (poradce, 30. 11. 2026).
+  - Banky jsou jako doplněk celého portfolia malá část. Pokud klient část peněz drží i na kratší dobu (podobně jako Portfolio od Portu 4 nebo WOOD realitní fond), dávají smysl jako relativně stabilní příjem z dividend. Neslibuj stabilitu ceny ani dividend.
   - U každé firmy uveď její specifika (vlastník, trhy, akvizice, vývoj zisku, dividendová politika, rizika), ne jen obecná slova o sektoru.
 
 *(Další poznatky doplní zadavatel z historie konverzací v Claude Projects.)*

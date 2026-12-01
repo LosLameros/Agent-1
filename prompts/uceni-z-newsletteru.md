@@ -20,6 +20,20 @@ Pravidla zde **doplňují** pravidla v `prompts/monitoring-zprav.md`, nepřebíj
 10. **Související příběhy slučuj, zastaralé tržní souhrny nepiš (1×).** Moje dva odstavce o palivu a aerolinkách (easyJet, Norse Atlantic) kolegové spojili do jednoho („Letenky poletí nahoru“, Norse je jedna věta). Odstavce o pádu trhů z minulého týdne („Černý pátek předčasně“, „Soul zatahuje brzdu“) vypadly a nahradil je jejich vlastní úvod týdne. Když už je v kartě odstavec k širšímu tématu, doplň nový fakt do něj (nebo napiš jen tehdy, když jde o samostatnou zprávu), a tržní recap minulého týdne si nechej na úvod, který píšou kolegové.
 11. **Makro: krátký název a důsledek pro sazby (1×, k potvrzení uživatelem).** V odeslaném vydání mají i makroodstavce krátký název (2–4 slova) a věta se závěrem je až první věta textu: „Dvě tváře ekonomiky. Americká ekonomika je silná, problémem ale zůstává inflace…“, „Španěl u kormidla v ECB. Novým šéfem by měl být…“, „Cla jsou zpět!“. Moji ECB odstavec přepsali tak, že zůstaly dvě věty o nástupci Lagardeové, personální výčet (Knot, Brunnermeier, Boone) šel pryč a přibyl důsledek pro sazby („Prvořadým cílem je nadále snížit inflaci… na prosincovém zasedání by měla depozitní sazba vzrůst na 2,75 %“). Piš makro s důsledkem pro sazby hned za úvodní větou a vynech personální a procedurální detaily. Návrh na změnu pravidla o openeru makra (krátký název + věta se závěrem) je v odpovědi uživateli, v monitoringu zatím neplatí.
 
+## Typy zpráv, které se do vydání dostávají (hledej podobné)
+
+Podle #467 a #468 (doplňuje se každé pondělí, viz rozbor). Vybírej zprávy těchto typů, v tomto pořadí důležitosti:
+
+1. **Velký příběh týdne a jeho vývoj** (Nvidia a Huang, Anthropic po IPO): odstavec přežije, kolegové ho jen dolaďují a dávají na začátek.
+2. **Obchody a převzetí velkých firem** (CrowdStrike–Zscaler, Expedia–Kiwi.com, UniCredit–Commerzbank) a **IPO**: vždy projdou, nejlépe s českou nebo pražskou vazbou.
+3. **Makro a centrální banky** (USA, ECB, ČNB, cla): píše je často hlavní ekonom, my doplňujeme to, co nestihl, s důsledkem pro sazby.
+4. **Regulace a geopolitika s dopadem na firmy** (cla, hybridy z Číny, exportní licence na čipy, Huawei u soudu).
+5. **České tituly a čeští podnikatelé** (Colt CZ, Kiwi.com, ČNB a hypotéky).
+6. **Rekordy a popkultura s číslem** (GTA, Muskovy dárky dětem): krátké, lehké, s pointou.
+7. **Odvětvová krize s konkrétním viníkem** (palivo a aerolinky): jeden odstavec za téma, související zprávy do něj slučuj.
+
+Vypadávají: souhrny pádů a růstů trhu z minulého týdne, regionální burzy bez příběhu (Soul), druhý odstavec k tématu, které už v kartě je.
+
 ## Příklady před/po (nejpoučnější úpravy)
 
 **Pointa (GTA, vydání 467)**

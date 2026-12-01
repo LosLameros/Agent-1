@@ -51,8 +51,9 @@ Legenda režimů (podrobně v `.claude/agents/fakturace.md`):
 - **Adresa:** Koźmice Wielkie 781, 32-020 Wieliczka, Polsko (na faktuře 26038: „781, 32020 Koźmice Wielkie, Poland“)
 - **REGON (Company ID):** 388878489 · **NIP:** 6832114740 → **VAT ID pro EU:** PL6832114740
 - **Režim:** EU · **Měna:** EUR · **Splatnost:** 10 dní · **Doprava:** Shipping and packing 10,00 EUR
-- **Fakturované položky:** MTC díly dle `fakturace/cenik.md`
-- **Faktury:** 26038 (21. 07. 2026, 206,00 EUR)
+- **Fakturované položky:** MTC díly dle ceníku (`fakturace/cenik.md`, kompletní ceník je v Google Sheetu „Product price list 2026“ `1eGUw00sqbHv-PL8OL7rcYyDPCtIjrlgqoEFxYIRU0oo`)
+- **Kontakt pro faktury (Gmail):** Marcin Kmiecik, `marcin.kmiecik@mojehobby.pl`, kopie p.poko a FINEKO, předmět „Invoice“, anglicky, se Gmail podpisem
+- **Faktury:** 26038 (21. 07. 2026, 206,00 EUR) · 26052 (22. 09. 2026) · 26068 (02. 12. 2026, 189,90 EUR)
 - **Poznámky:** Na faktuře 26038 je VAT ID bez prefixu PL. Pro osvobození dodání do EU musí být uvedeno DIČ s kódem státu, ověřené ve VIES.
 
 ## STROZATECH s.r.o.
@@ -112,6 +113,7 @@ Legenda režimů (podrobně v `.claude/agents/fakturace.md`):
 - **Adresa:** Unit 35, Harbour Road, Oulton Road, Lowestoft, Suffolk, NR32 3LZ, United Kingdom
 - **Company ID (dle faktury):** 104980771000 · **VAT ID:** GB104980771
 - **Režim:** EXPORT · **Měna:** EUR · **Splatnost:** 14 dní · **Doprava:** Shipping and packing 15,00 EUR
-- **Fakturované položky:** MTC díly dle `fakturace/cenik.md`
+- **Fakturované položky:** MTC díly dle ceníku (`fakturace/cenik.md`, kompletní ceník je v Google Sheetu „Product price list 2026“ `1eGUw00sqbHv-PL8OL7rcYyDPCtIjrlgqoEFxYIRU0oo`)
+- **Kontakt pro faktury (Gmail):** Marcin Kmiecik, `marcin.kmiecik@mojehobby.pl`, kopie p.poko a FINEKO, předmět „Invoice“, anglicky, se Gmail podpisem
 - **Faktury:** 26042 (18. 08. 2026, 676,00 EUR)
 - **Poznámky:** V tabulce zákazníků chybí. „Company ID“ 104980771000 je jen VAT ID s koncovkou 000, ne číslo z Companies House (to má 8 znaků). Ověřit.

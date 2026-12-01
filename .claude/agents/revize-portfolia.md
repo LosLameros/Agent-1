@@ -372,6 +372,13 @@ Když zadavatel pošle screeny investic klienta u jiného poskytovatele (banka, 
 
 **Daň z prodeje fondu klienta:** Odhad daně z mladších podílů piš jen tehdy, když máš k dispozici data a počty podílů z jednotlivých nákupů (přehled transakcí). Výpis Amundi Invest je neobsahuje (jen poslední čtvrtletí). Bez nich napiš pravidlo (podíly starší tří let jsou osvobozené, danil by se zisk z mladších) a požádej klienta o přehled transakcí. Odhad z předpokladu stálého vkladu patří jen do analýzy, vždy označený jako odhad.
 
+**Styl e-mailu o cizích fondech (zadavatel, 1. 12. 2026):**
+- Větu „Výkonnost je po odečtení ročních nákladů fondu… data fondů jsou k…“ piš **vždy až za první tabulku s výkonností**, nikdy před čísla.
+- Nepiš „budu férový“ ani podobné fráze, vypadá to, že jindy férový nejsi. Pochvalu napiš věcně („je to nejlepší fond ve Vašem portfoliu“).
+- U nízkovýnosného konzervativního fondu (např. Sporobond) vysvětli, že při dlouhodobém horizontu nedává smysl držet takové produkty a mít peníze na spořáku nebo na rezervě, do které jde kdykoli sáhnout. Investiční rezervu nabídni jen jako možnost pro tu část peněz, kterou chce klient mít k dispozici, jinak Portfolio od Portu.
+- Fond, který dává smysl ponechat, zdůvodni diverzifikací (např. Fidelity Global Dividend: dividendová diverzifikace, doplňuje zbytek portfolia o firmy s vyplácenou dividendou). Doporuč ponechat maximálně ten jeden.
+- Daně v těchto e-mailech: pravidlo (podíly starší tří let osvobozené, danil by se jen zisk z mladších), možnost prodávat postupně (něco letos, něco příští rok) a že je to na klientovi. Klienta o přehled transakcí nežádej, zadavatel si nechce přidělávat práci.
+
 **Poučení z finální verze e-mailu o fondech pro známého (zadavatel, 25. 11. 2026): mysli produktově.**
 - **Projdi celou nabídku Portu a vyber produkt podle zaměření fondu, ne jen obecné Portfolio od Portu.** Produkty: Portfolio od Portu (Konzervativní, Vyvážené, Růstové, Dynamické), Portfolio podle vás včetně hotových tematických a strategických portfolií (stránka `https://www.portu.cz/investice/portfolio-podle-vas`, vykreslí se přes Playwright, u každého portfolia je „+X % ročně za posledních 5 let“ a složení; např. Dividendoví lídři +7,76 %, České dividendy +15,04 %), Brokerage, Investiční rezerva, WOOD realitní fond. U každého cizího fondu zkus najít produkt Portu se stejnou strategií a uveď ho jménem s výkonností.
 - **Nesrovnávej nesrovnatelné.** Aktivní fond jednotlivých akcií (např. dividendový) se neporovnává přímo s ETF Růstovým portfoliem jako „zaostává“. Nejdřív ho porovnej s portfoliem Portu **se stejným zaměřením** (J&T DIVIDEND 8,5 % vs. Dividendoví lídři 7,8 % za 5 let) a **přiznej, když cizí fond vyhrává**. Pak teprve nabídni jiný přístup (růstové portfolio) s důvodem.

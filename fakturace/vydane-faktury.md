@@ -34,4 +34,4 @@ Evidence zatím není úplná. Z roku 2025 jsou jen 25012 a 25043. V roce 2026 c
 | 26064 | 23. 11. 2026 | 03. 12. 2026 | MyJa Tech s.r.o. | CZ | 26 620,00 Kč | vytvořeno (nastroje/faktura.py) |
 | 26065 | 26. 11. 2026 | 06. 12. 2026 | STRANKA s.r.o. | CZ | 4 598,00 Kč | vytvořeno (nastroje/faktura.py) |
 | 26066 | 26. 11. 2026 | 03. 12. 2026 | JETI model s.r.o. | CZ | 19 965,00 Kč | vytvořeno (nastroje/faktura.py) |
-| 26067 | 01. 12. 2026 | 08. 12. 2026 | JETI model s.r.o. | CZ | 44 649,00 Kč | vytvořeno (nastroje/faktura.py) |
+| 26067 | 02. 12. 2026 | 09. 12. 2026 | JETI model s.r.o. | CZ | 44 649,00 Kč | vytvořeno (nastroje/faktura.py) |

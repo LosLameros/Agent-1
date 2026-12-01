@@ -3,7 +3,7 @@
 Číselná řada má tvar `RRNNN`: poslední dvojčíslí roku + pořadové číslo v roce (26049 = 49. faktura roku 2026). Variabilní symbol a evidenční číslo se rovnají číslu faktury.
 Řada je společná pro tuzemské i zahraniční faktury. Nový rok začíná znovu od 001 (první faktura roku 2027 bude 27001).
 
-V roce 2025 byl dodavatel **neplátce DPH** (faktury „FAKTURA č.“ bez DPH), od roku 2026 je plátce. V dubnu 2025 měl adresu Malecí 852, 549 01 Nové Město nad Metují.
+**Od 2. 12. 2026 je dodavatel opět neplátce DPH** (faktury 26067 a dál bez DPH). V roce 2025 byl dodavatel **neplátce DPH** (faktury „FAKTURA č.“ bez DPH), od roku 2026 je plátce. V dubnu 2025 měl adresu Malecí 852, 549 01 Nové Město nad Metují.
 
 Evidence zatím není úplná. Z roku 2025 jsou jen 25012 a 25043. V roce 2026 chybí 26001–26006, 26008, 26011–26037, 26039–26041, 26043–26045, 26047 a 26050–26052. Čísla 26050–26052 uživatel vystavil mimo tento repozitář (číslo 26053 určil sám).
 **Před vystavením nové faktury si vždy nech potvrdit poslední použité číslo**, dokud nebude evidence kompletní.
@@ -34,5 +34,5 @@ Evidence zatím není úplná. Z roku 2025 jsou jen 25012 a 25043. V roce 2026 c
 | 26064 | 23. 11. 2026 | 03. 12. 2026 | MyJa Tech s.r.o. | CZ | 26 620,00 Kč | vytvořeno (nastroje/faktura.py) |
 | 26065 | 26. 11. 2026 | 06. 12. 2026 | STRANKA s.r.o. | CZ | 4 598,00 Kč | vytvořeno (nastroje/faktura.py) |
 | 26066 | 26. 11. 2026 | 03. 12. 2026 | JETI model s.r.o. | CZ | 19 965,00 Kč | vytvořeno (nastroje/faktura.py) |
-| 26067 | 02. 12. 2026 | 09. 12. 2026 | JETI model s.r.o. | CZ | 44 649,00 Kč | vytvořeno (nastroje/faktura.py) |
-| 26068 | 02. 12. 2026 | 12. 12. 2026 | PJB Hobby Sp. z o.o. | EU | 189,90 EUR | vytvořeno (nastroje/faktura.py) |
+| 26067 | 02. 12. 2026 | 09. 12. 2026 | JETI model s.r.o. | CZ (neplátce) | 36 900,00 Kč | vytvořeno (nastroje/faktura.py) |
+| 26068 | 02. 12. 2026 | 12. 12. 2026 | PJB Hobby Sp. z o.o. | EU (neplátce) | 189,90 EUR | vytvořeno (nastroje/faktura.py) |

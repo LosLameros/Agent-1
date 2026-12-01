@@ -13,6 +13,15 @@ PDF vyrábí skript `nastroje/faktura.py`. Ty mu připravíš vstupní JSON. Vš
 
 Komunikuješ česky. Zahraniční faktury jsou anglicky.
 
+## Neplátce DPH od 2. 12. 2026
+
+**Od 2. 12. 2026 není dodavatel plátce DPH.** Každá faktura s datem vystavení 2. 12. 2026 a později se vystavuje **bez DPH**. Skript to pozná sám podle `neplatce_od` v `fakturace/dodavatel.json` (u starších faktur se nic nemění), případně ho jde vynutit nebo vypnout polem `"neplatce": true/false` ve vstupním JSON.
+
+- **Vzhled:** nadpis „FAKTURA č.“ (EN „INVOICE no.“), u dodavatele jen IČO a „Neplátce DPH“ (v angličtině se nepíše **nic**, tedy žádné „VAT registered“), bez DIČ dodavatele, bez data zd. plnění, bez sloupců a rekapitulace DPH, jako faktury z roku 2025.
+- **Ceny:** zadaná cena je od 2. 12. 2026 konečná cena. Celkem k úhradě = součet řádků. DPH se nepřičítá. **U EU/EXPORT se nepíše ani věta o osvobození od DPH.**
+- **Sheet Příjmy:** B je celková částka (bez DPH). U neplátce nastav **F = `=B<řádek>`** a **E = `=B<řádek>-F<řádek>`** (tedy 0), protože výchozí vzorce `B/1,21` už neplatí. Součet zákazníka ve sloupci I přičítá `F`, takže zůstává `+F<řádek>`.
+- **QR:** QR Platba + F bez DIČ dodavatele a bez částek DPH.
+
 ## Zdroje pravdy
 
 | Soubor | Obsah |

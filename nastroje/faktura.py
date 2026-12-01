@@ -24,10 +24,13 @@ Vstupní JSON:
   "polozky": [
     {"pocet": 1000, "jednotka": "ks", "popis": "Hlava knypliku V5", "cena": "42.00"}
   ],
+  "neplatce": true,                    // nepovinné; výchozí: true od data "neplatce_od" v dodavatel.json
   "poznamka": "..."                    // nepovinné; u EU/EXPORT je výchozí důvod osvobození od DPH
 }
 
 Ceny jsou vždy bez DPH. U CZ se DPH 21 % počítá po řádcích a zaokrouhluje na haléře.
+Při "neplatce": true se DPH nepočítá (cena = celkem), faktura se jmenuje „FAKTURA č.“, dodavatel má jen IČO
+a „Neplátce DPH“ (u anglické „Not a VAT payer“ se nepíše), datum zd. plnění a rekapitulace DPH odpadají.
 QR kód: CZ = QR Platba + F (SPAYD s X-INV), EU/EXPORT = SEPA platba (EPC QR).
 """
 import json
@@ -72,6 +75,7 @@ TEXTY = {
         "pocet": "Počet", "popis": "Popis", "cena": "Jedn. cena", "sazba": "Sazba DPH",
         "zaklad": "Základ daně", "dph": "DPH", "celkem": "Celkem", "zaklad_r": "Základ",
         "k_uhrade": "Celkem k úhradě", "vystavil": "Vystavil(a) {}", "strana": "Strana {} z {}",
+        "titulek_np": "FAKTURA č. {}", "neplatce": "Neplátce DPH",
     },
     "EN": {
         "titulek": "INVOICE no. {}", "evidencni": None,
@@ -82,6 +86,7 @@ TEXTY = {
         "vystaveni": "Issue date", "splatnost": "Due date", "duzp": "Date of taxable supply",
         "pocet": "Quantity", "popis": "Description", "cena": "Unit price", "celkem": "Total",
         "k_uhrade": "Total due", "vystavil": "Issued by {}", "strana": "Page {} of {}",
+        "titulek_np": "INVOICE no. {}", "neplatce": "",
     },
 }
 
@@ -202,7 +207,7 @@ def zkontroluj(f, dod):
 # --- výpočet -------------------------------------------------------------
 
 def spocitej(f):
-    s_dph = f["rezim"] == "CZ"
+    s_dph = f["rezim"] == "CZ" and not f.get("neplatce")
     radky, zaklad_sum, dph_sum = [], Decimal(0), Decimal(0)
     for p in f["polozky"]:
         pocet = Decimal(str(p["pocet"]))
@@ -222,13 +227,15 @@ def spayd(f, dod, celkem, zaklad, dph, d_vyst, d_splat, d_duzp):
     """QR Platba + F ve stejném tvaru, jaký generuje FakturaOnline, doplněný o DT, VII, TB0 a T0."""
     o = f["odberatel"]
     ymd = lambda d: d.strftime("%Y%m%d")
+    np = bool(f.get("neplatce"))
     sid = ["SID", "1.0", f"ID:{f['cislo']}", f"DD:{ymd(d_vyst)}", f"AM:{celkem:.2f}",
-           f"VS:{f['cislo']}", f"VII:{dod['dic']}", f"INI:{dod['ico']}"]
+           f"VS:{f['cislo']}"] + ([] if np else [f"VII:{dod['dic']}"]) + [f"INI:{dod['ico']}"]
     if o.get("dic"):
         sid.append(f"VIR:{o['dic']}")
     if o.get("ico"):
         sid.append(f"INR:{o['ico']}")
-    sid += [f"DUZP:{ymd(d_duzp)}", f"DPPD:{ymd(d_duzp)}", f"TB0:{zaklad:.2f}", f"T0:{dph:.2f}"]
+    if not np:
+        sid += [f"DUZP:{ymd(d_duzp)}", f"DPPD:{ymd(d_duzp)}", f"TB0:{zaklad:.2f}", f"T0:{dph:.2f}"]
     pole = ["SPD", "1.0", f"ACC:{dod['iban_czk']}", f"AM:{celkem:.2f}", "CC:CZK",
             f"DT:{ymd(d_splat)}", f"MSG:{f['cislo']}", f"X-VS:{f['cislo']}",
             "X-INV:" + "%2A".join(sid)]
@@ -382,10 +389,15 @@ def pata_factory(t, jmeno):
 def vytvor(f, dod, vystup):
     rezim = f["rezim"]
     cz = rezim == "CZ"
-    t = TEXTY["CZ" if cz else "EN"]
+    d_vyst = parse_datum(f["datum_vystaveni"]) if f.get("datum_vystaveni") else date.today()
+    if "neplatce" not in f:   # od data v dodavatel.json (neplatce_od) je dodavatel neplátce DPH
+        f["neplatce"] = bool(dod.get("neplatce_od")) and d_vyst >= parse_datum(dod["neplatce_od"])
+    np = bool(f["neplatce"])
+    t = dict(TEXTY["CZ" if cz else "EN"])
+    if np:
+        t["titulek"], t["evidencni"] = t["titulek_np"], None
     fmt = cislo_cz if cz else cislo_en
 
-    d_vyst = parse_datum(f["datum_vystaveni"]) if f.get("datum_vystaveni") else date.today()
     if f.get("datum_splatnosti"):
         d_splat = parse_datum(f["datum_splatnosti"])
     else:
@@ -437,8 +449,11 @@ def vytvor(f, dod, vystup):
     dod_bl = [Paragraph(t["dodavatel"], s_head), Spacer(1, 8),
               Paragraph(dod["jmeno"], s_b), Paragraph(dod["ulice"], s_txt),
               Paragraph(dod["psc_mesto"], s_txt), Paragraph(zeme, s_txt), Spacer(1, 8),
-              idy(dod["ico"], dod["dic"])]
-    if dod.get("platce_dph"):
+              idy(dod["ico"], None if np else dod["dic"])]
+    if np:
+        if t["neplatce"]:
+            dod_bl.append(Paragraph(t["neplatce"], s_b))
+    elif dod.get("platce_dph"):
         dod_bl.append(Paragraph(t["platce"], s_b))
     o = f["odberatel"]
     odb_bl = [Paragraph(t["odberatel"], s_head), Spacer(1, 8), Paragraph(o["nazev"], s_b)]
@@ -453,13 +468,14 @@ def vytvor(f, dod, vystup):
                                 ("RIGHTPADDING", (0, 0), (-1, -1), 10)]))
     story += [strany, Spacer(1, 34)]
 
-    data_radky = [(t["vystaveni"], datum_txt(d_vyst)), (t["splatnost"], datum_txt(d_splat)),
-                  (t["duzp"], datum_txt(d_duzp))]
+    data_radky = [(t["vystaveni"], datum_txt(d_vyst)), (t["splatnost"], datum_txt(d_splat))]
+    if not np:
+        data_radky.append((t["duzp"], datum_txt(d_duzp)))
     ucet = dod["ucet_czk"] if cz else dod["iban_eur"]
     story += [PlatebniPas(t, ucet, f["cislo"], qr_data, data_radky), Spacer(1, 14)]
 
     # položky
-    if cz:
+    if cz and not np:
         hlavicka = [Paragraph(t["pocet"], s_th), Paragraph(t["popis"], s_th), Paragraph(t["cena"], s_thr),
                     Paragraph(t["sazba"], s_thr), Paragraph(t["zaklad"], s_thr), Paragraph(t["dph"], s_thr),
                     Paragraph(t["celkem"], s_thr)]
@@ -489,7 +505,7 @@ def vytvor(f, dod, vystup):
     story += [tab, Spacer(1, 16)]
 
     konec = []
-    if cz:
+    if cz and not np:
         rekap = Table([
             [Paragraph(t["sazba"], s_thr), Paragraph(t["zaklad_r"], s_thr), Paragraph(t["dph"], s_thr),
              Paragraph(t["celkem"], s_thr)],
@@ -502,7 +518,7 @@ def vytvor(f, dod, vystup):
                                    ("RIGHTPADDING", (-1, 0), (-1, -1), 6)]))
         konec += [rekap, Spacer(1, 12)]
     konec.append(CelkemPas(t["k_uhrade"], castka))
-    poznamka = f.get("poznamka", POZNAMKA_DPH.get(rezim, ""))
+    poznamka = f.get("poznamka", "" if np else POZNAMKA_DPH.get(rezim, ""))
     if poznamka:
         konec += [Spacer(1, 18), Paragraph(poznamka, s_pozn)]
     story.append(KeepTogether(konec))

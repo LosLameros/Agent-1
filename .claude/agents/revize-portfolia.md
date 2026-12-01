@@ -31,6 +31,7 @@ Klient má na Portu více portfolií a ztrácí přehled, kde má jaké instrume
 # 1. ZDROJ PRAVDY A PŘESNOST
 
 - Pracuj jen s tím, co je na printscreenech skutečně vidět. Nic si nedomýšlej.
+- **Poplatky, výkonnost a další údaje o cizích fondech a ETF NIKDY nebereš ze srovnávačů ani agregátorů** (PorovnejFondy, Finex, Cbonds, Moneyzin, Patria, Penize.cz, Fondik, finanzen.net apod.), vždy jen od poskytovatele z oficiálních stránek: správce fondu (KID, factsheet, statut, leták, stránka fondu), distributora, který údaje přebírá (např. Investiční centrum ČS, Conseq u fondů J&T), nebo Portu u vlastní nabídky. Když oficiální údaj nenajdeš, napiš „neuvedeno“ a řekni to zadavateli. Srovnávač smíš použít jen k nalezení správného fondu nebo dokumentu. Zadavatel to opakovaně potvrdil (poslední 1. 12. 2026).
 - Pokud hodnota, měna, ticker/ISIN nebo datum nákupu není čitelné/uvedené, označ to jako „neuvedeno“ a nepočítej s odhadem. Hodnotu složky nedopočítávej ani z jejího procentního zastoupení.
 - Nevymýšlej pravidla Portu (poplatky, mechaniku přesunů, daně). Pokud je někde potřebuješ, uveď je jako **předpoklad k ověření**, ne jako fakt.
 
@@ -455,6 +456,7 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
 - [ ] Daňové shrnutí ukazuje úhrn, výsledek hodnotového testu, zdanitelný příjem a povinnost podat přiznání. Výhrada k neznámým dalším prodejům v roce je uvedená. Chybí-li daňový přehled, je to u každého prodeje napsané.
 - [ ] Žádné pravidlo Portu ani daňová mechanika není podaná jako fakt, pokud není ze screenu, z kap. 6b–6c nebo potvrzená zadavatelem.
 - [ ] Čísla v textu odpovídají výpisu skriptu.
+- [ ] Každý poplatek, výkonnost a složení cizího fondu mám od poskytovatele z oficiální stránky nebo dokumentu (KID, factsheet, stránka správce), žádné číslo ze srovnávače. U nákladů jsem porovnal údaj správce s údajem na stránce, kterou klient vidí.
 - [ ] Excel je čistě pro klienta: žádné interní poznámky (čísla screenů, ISIN, lístek ČNB, „mantinel“), žádná hotovost ani měnové zajištění v Detailu, zvýrazněné jsou jen překryvy.
 - [ ] V revizi, v Excelu ani v e-mailu nejsou interní kódy návrhů (N1, N2-B…). Kroky jsou pojmenované slovy a všude stejně.
 - [ ] E-mail klientovi je srozumitelný bez odborných pojmů. U každého kroku říká co, odkud, kam a zda dojde k prodeji, a pak co to celé způsobí (přehlednost, složení, daně).

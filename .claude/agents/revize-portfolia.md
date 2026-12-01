@@ -279,6 +279,40 @@ Počet týdenních vkladů: 4 měsíce = 16 vkladů, obecně zhruba 4 vklady za 
 
 Když e-mail uvádí výnosy, na jeho konec patří řádek: „Historické výnosy nejsou zárukou budoucích výnosů a cílový výnos není zaručený.“
 
+## 6h. Shrnutí schůzky, stará struktura a americká dědická daň (zadavatel, 1. 12. 2026)
+
+**Ověřená pravidla Portu a zákona (zdroje u poskytovatele):**
+- **Fixace (Pravidla programu Slevy pro dlouhodobé investory, platná od 23. 4. 2025):** slevy 5 let 20 %, 7 let 25 %, 10 let 30 %, 15 let 40 %. Prodloužení 5/7/10 let na delší období: **datum začátku fixace se nemění, posune se jen konec**; vyšší sleva platí od okamžiku prodloužení; zkrátit nelze. Předčasný výběr (na účet i převod do jiné investice) = zpětné doúčtování poplatku do plné výše jen z vybírané částky (Σ V × (plný − zlevněný poplatek) / 365 od začátku fixace). **Změna rizikového profilu ani úprava investice se za výběr nepovažuje.** Převod na Důchodový účet doúčtování nespouští. Pokud klient plánuje přesun části peněz pryč, doporuč prodloužit fixaci až po přesunu.
+- **Vklady od blízkých osob (FAQ Portu):** předek i potomek může vkládat peníze na investiční účet klienta, limit 25 000 Kč ročně neplatí pro ověřené klienty Portu. Převod cenných papírů z Portu jde přes online formulář za poplatek podle sazebníku; převod přímo na účet jiného klienta Portu není v FAQ uveden, ověřit u podpory.
+- **Dar dětem (ZDP):** bezúplatný příjem od příbuzného v linii přímé je osvobozen (§ 10 odst. 3 písm. c) bod 1). Doba držení se do časového testu započítává jen u dědictví od příbuzného v řadě přímé nebo manžela (§ 4 odst. 1 písm. u), u daru začíná dítěti časový test znovu. Nejjednodušší cesta: prodat kusy, které už splňují časový test, a poslat peníze.
+- **Daňový přehled Portu** („Vaše cenné papíry a jejich časový test“) je souhrn napříč všemi investicemi: celkem kusů, kusy se splněným časovým testem a jejich hodnota. Prodej z jednoho portfolia páruje Portu s nejstaršími kusy daného instrumentu napříč investicemi (FIFO). Instrument přiřaď k řádku portfolia podle kusů: hodnota pozice v portfoliu ÷ cena za kus z přehledu. Přehled ukazuje jen část řádků, chybějící instrumenty označ „neuvedeno“. Když se ve stejném roce prodává z více portfolií, osvobozené kusy stejného instrumentu se sdílejí.
+- **Stará struktura Portfolia od Portu** obsahuje SPDR S&P 500 ETF Trust (Americké akcie) a Vanguard FTSE Emerging Markets (Akcie rozvíjejících se trhů) s domicilem v USA. Vždy sečti jejich hodnotu v USD a porovnej s limitem 60 000 USD pro americkou dědickou daň. Nová struktura je nemá (profil 10 = CSPX, SXR7, ZPRS, XMK9, IS3N, AMEA). Maximální převod bez daně ze staré struktury při rovnoměrném prodeji = nejnižší podíl osvobozených kusů mezi instrumenty × hodnota investic.
+
+**Vzorový text o americké dědické dani (od zadavatele; čísla, datum založení a stav vůči limitu vždy doplň podle klienta, text jinak převezmi):**
+
+> Po naší konzultaci jsem si dodatečně všiml, že Vaše portfolio má starší strukturu a obsahuje dva instrumenty s daňovým domicilem v USA – Americké akcie a Akcie rozvíjejících se trhů. Níže proto shrnuji, co tato skutečnost v praxi znamená a jaké máte možnosti, jak ji případně ošetřit. Posílám Vám tedy informace ohledně americké dědické daně, která by se Vás v budoucnu mohla týkat.
+>
+> *Jak funguje americká dědická daň*
+>
+> [Americká dědická daň](https://magazin.portu.cz/americke-akcie-dedicka-dan-a-prvni-kroky-do-kryptomen/) se nevztahuje pouze na občany USA, ale i na nerezidenty. Pokud držíte majetek umístěný v USA – ať už jde o akcie, dluhopisy, či nemovitosti – podléhá tento majetek v případě úmrtí dědické dani, která je progresivně odstupňovaná. Její základní sazba činí 18 % a u vyšších hodnot majetku může vystoupat až na 40 %. Obecně přitom platí, že čím vyšší je hodnota držených aktiv, tím vyšší sazba se uplatní.
+>
+> Existuje zde však důležitá výjimka. Pokud souhrnná hodnota Vašeho majetku umístěného v USA nepřesáhne 60 000 USD, dědická daň se neuplatní. Je třeba zdůraznit, že se do tohoto limitu sčítají veškerá americká aktiva, která držíte, nikoli pouze ta vedená na Portu.
+>
+> *Jak se to týká Vašeho portfolia*
+>
+> Vzhledem k tomu, že jste si Portfolio od Portu založil [před rokem 2020 / v lednu 2020], vztahuje se na něj ještě starší struktura, ve které jsou zahrnuty dva výše zmíněné instrumenty s daňovým domicilem v USA – Americké akcie a Akcie rozvíjejících se trhů. Jejich aktuální celková hodnota činí přibližně [X] USD, [dědická daň se Vás tedy v tuto chvíli netýká / limit 60 000 USD tedy už přesahuje]. Do budoucna by se Vás však dotknout mohla, a to v případě dalších investic do tohoto portfolia nebo postupného růstu jeho hodnoty.
+>
+> Aby k překročení limitu nedošlo a zároveň jste mohl dále investovat, nabízejí se dvě řešení:
+>
+> 1. **Postupné jednorázové převody do nového Portfolia od Portu.** Prostředky ze stávajícího portfolia můžete po splnění časového testu postupně převádět do nově založeného Portfolia od Portu se stejným rizikovým profilem, které již žádné americké instrumenty neobsahuje – Americké akcie i Akcie rozvíjejících se trhů jsou zde nahrazeny evropskými ETF. Do tohoto nového portfolia byste zároveň směřoval i své budoucí investice.
+> 2. **Interní nastavení postupného přesunu v rámci Portu.** Druhou možností je interní nastavení postupného přesouvání prostředků ze staré struktury do nové. U stávajících instrumentů by bylo nastaveno nulové cílové zastoupení a u nových instrumentů cílové zastoupení odpovídající složení portfolia s novou strukturou. Náš algoritmus by následně po splnění časového testu staré instrumenty postupně přeprodával a nakupoval nové. Tento proces by z povahy věci trval přibližně tři roky a po celou tuto dobu byste na dotčeném portfoliu nesměl provádět žádné změny – v opačném případě by hrozila jednorázová rebalance, tedy okamžité přeprodání starých instrumentů za nové. Je proto třeba mít na paměti, že s portfoliem by po celou dobu nebylo možné jakkoliv manipulovat, aby nebyl proces narušen. Pokud byste měl zájem o možnost 2, zavolejte prosím přímo na zákaznickou podporu.
+>
+> V případě jakýchkoliv dotazů či nejasností se na mě neváhejte obrátit.
+
+Když klient chce zároveň změnit rizikový profil staré struktury (např. 9 → 10), napiš, že samotná změna by navýšila americké instrumenty, a obě řešení nabídni s cílovým profilem (nové portfolio s profilem 10, resp. interní přesun do profilu 10). Při interním přesunu posílej nové peníze do nového portfolia, aby vklady přesun nenarušily. U převodu do nového portfolia uveď, kolik jde převést bez daně hned a jaká by pak byla hodnota amerických instrumentů.
+
+**Shrnutí schůzky e-mailem:** jedna úvodní věta („děkuji za schůzku, posílám shrnutí“), pak číslované body v pořadí, jak je zadavatel uvedl (připomínky typu revize DPS na konec), u každého bodu výsledek, čísla a doporučení. Plán rozinvestování přes Investiční rezervu dej jako tabulku (celkem a týdně, 4 měsíce = 16 převodů).
+
 ## 6g. Fondy a instrumenty od cizího poskytovatele (postup potvrzený zadavatelem)
 
 Když zadavatel pošle screeny investic klienta u jiného poskytovatele (banka, fondová společnost, broker), udělej u každého fondu nebo ETF vždy tyto tři věci:

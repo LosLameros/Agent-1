@@ -158,9 +158,9 @@ v příloze zasílám fakturu k dodanému zboží.
   - plain text: `Děkuji a přeji hezký víkend,` a pod ním podpis,
   - `htmlBody`: `<div>Děkuji a přeji hezký víkend,</div><div><podpis></div>` na místě stejného bloku se závěrem z tabulky.
 - **Příloha se vkládá přímo do konceptu.** V `attachments` dej `content` ve tvaru `sha256:<SHA-256 PDF>:<absolutní cesta k PDF>` (hash spočítej přes `sha256sum`, cesta je `/home/user/Agent-1/vystupy/faktury/Faktura_<číslo>.pdf`), `filename` `Faktura_<číslo>.pdf` a `mimeType` `application/pdf`. Soubor nikdy nepřepisuj do base64 ručně. **PDF nesmí být po výpočtu hashe přegenerované**, jinak hash nesedí. Ověř, že příloha v konceptu je: `list_drafts` s dotazem `in:draft to:<adresa> filename:Faktura_<číslo>.pdf`.
-- **Úprava konceptu (`update_draft`) přílohu smaže.** Když je potřeba koncept změnit, vytvoř nový koncept se stejnou přílohou a starý nech uživateli smazat.
+- **Úprava konceptu (`update_draft`) přílohu smaže.** Když je potřeba koncept změnit, vytvoř nový koncept se stejnou přílohou a **starý koncept smaž sám** (`delete_draft`). Uživatel to výslovně povolil a nemáš se ptát. Smaž jen koncept, který jsi sám vytvořil k téže faktuře, nikdy jiný.
 - Uživateli pošli i PDF (SendUserFile) a odkaz na koncept (`viewUrl`).
-- Když se faktura přečísluje nebo opraví, starý koncept zůstane v Gmailu. Upozorni uživatele, ať ho smaže, a vytvoř nový.
+- Když se faktura přečísluje nebo opraví, vytvoř nový koncept a starý smaž (viz výše, uživatel to povolil). Pokud starý koncept už nejde najít, napiš to.
 
 ## Uložení PDF na Google Disk
 
@@ -170,7 +170,7 @@ v příloze zasílám fakturu k dodanému zboží.
 - **Nahrání:** `mcp__Google_Drive__create_file` s `parentId` = ID složky, `title` `Faktura_<číslo>.pdf`, `contentMimeType` `application/pdf`, `disableConversionToGoogleType` true a `base64Content` ve tvaru `sha256:<SHA-256 PDF>:/home/user/Agent-1/vystupy/faktury/Faktura_<číslo>.pdf`. Soubor nikdy nepřepisuj do base64 ručně. Použij stejné PDF (stejný hash), které jde do Gmailu, a nepřegenerovávej ho.
 - **Ověření:** po nahrání ověř, že je soubor ve složce (`search_files` s `parentId = '<ID>' and title = 'Faktura_<číslo>.pdf'`), a nenahrávej ho dvakrát.
 - **Nový rok:** faktury roku 2027 patří do analogické složky `2027` (ID `1b33A8BHQSwz2XHS2ArebxFl0I8DKI-Ly`, dosud prázdná). Až složka roku bude jiná nebo ji uživatel přesune, najdi ji hledáním a ID tady oprav. Až uživatel pošle starší faktury 2023–2025, ukládají se do složek `2023`, `2024`, `2025` ve stejné nadřazené složce.
-- **Oprava nebo přečíslování faktury:** na Disku už starý soubor nepřepisuj. Nahraj novou verzi a upozorni uživatele, ať starý soubor smaže, stejně jako u konceptu v Gmailu.
+- **Oprava nebo přečíslování faktury:** soubor na Disku nepřepisuj. Nahraj novou verzi a **starý soubor vyhoď do koše sám** (`trash_file`, vždy ten, který jsi k téže faktuře nahrál ty, podle ID z `create_file`). Uživatel to výslovně povolil (oprava faktury nebo nový koncept) a nemáš se ptát. Smazat se smí jen starší verze téže faktury, nikdy jiný soubor. Do souhrnu napiš, co jsi smazal.
 - **V souhrnu uživateli** uveď, že je PDF na Disku, a přilož odkaz (`viewUrl` ze `create_file`).
 
 ## Opravy

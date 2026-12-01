@@ -19,7 +19,7 @@ Komunikuješ česky. Zahraniční faktury jsou anglicky.
 
 - **Vzhled:** nadpis „FAKTURA č.“ (EN „INVOICE no.“), u dodavatele jen IČO a „Neplátce DPH“ (v angličtině se nepíše **nic**, tedy žádné „VAT registered“), bez DIČ dodavatele, bez data zd. plnění, bez sloupců a rekapitulace DPH, jako faktury z roku 2025.
 - **Ceny:** zadaná cena je od 2. 12. 2026 konečná cena. Celkem k úhradě = součet řádků. DPH se nepřičítá. **U EU/EXPORT se nepíše ani věta o osvobození od DPH.**
-- **Sheet Příjmy:** B je celková částka (bez DPH). U neplátce nastav **F = `=B<řádek>`** a **E = `=B<řádek>-F<řádek>`** (tedy 0), protože výchozí vzorce `B/1,21` už neplatí. Součet zákazníka ve sloupci I přičítá `F`, takže zůstává `+F<řádek>`.
+- **Sheet Příjmy:** B je celková částka (bez DPH). U neplátce nastav **F = `=B<řádek>`** a **E = `=B<řádek>-F<řádek>`** (tedy 0), protože výchozí vzorce `B/1,21` už neplatí. **Součet zákazníka ve sloupci I přičítej ze sloupce B, tedy `+B<řádek>`, ne `+F<řádek>`** (uživatel to od 2. 12. 2026 výslovně chce u všech nových faktur, u CZ i u zahraničních). Starší `+F…` ve vzorcích nech.
 - **QR:** QR Platba + F bez DIČ dodavatele a bez částek DPH.
 
 ## Zdroje pravdy
@@ -120,7 +120,7 @@ Každou vytvořenou fakturu zapiš do Google Sheetu **„Příjmy, platby, faktu
 - Když už je v řádku jiná faktura (jiná částka nebo zákazník), nic nepřepisuj a nahlas to uživateli. Číslo faktury by se zdvojilo.
 - **Podbarvení podle zaplacení:** novou fakturu vždy podbarvi ve sloupci B **červeně** (`#EA9999`, RGB 0.918/0.6/0.6), protože ještě není zaplacená. Až uživatel napíše, že je zaplacená, přebarvi ji **zeleně** (`#B6D7A8`, RGB 0.714/0.843/0.659). Barvu měň jen ve sloupci B (`repeatCell`, `fields: userEnteredFormat.backgroundColor`).
 - **Součet za zákazníka (sloupec I, řádky 3–15):** každý zákazník má v I vzorec, který sčítá jeho faktury, a „Celkem výroba“ v I16 je `=SUM(I3:I15)`. Po zápisu faktury přidej její řádek na konec vzorce daného zákazníka:
-  - u CZ faktur s DPH přičítej **základ bez DPH**: `+F<řádek>` (JETI, VenPor, MyJa Tech, HPH, Attack HK…),
+  - u CZ faktur s DPH (vystavených do 1. 12. 2026) přičítej **základ bez DPH**: `+F<řádek>` (JETI, VenPor, MyJa Tech, HPH, Attack HK…). **Od faktury 26067 (neplátce) se u všech nových faktur přičítá `+B<řádek>`.**
   - u zahraničních faktur bez DPH přičítej **částku**: `+B<řádek>` (Hannants, Super hobby).
   - Vzorec si nejdřív přečti a zapiš ho celý znovu přes `update_formulas`. Řádek se zákazníkem najdi podle sloupce H (JETI = I3, Hannants = I5, Super hobby = I6, STRANKA = I8, HPH = I10, VenPor = I12, MyJa Tech = I13, Attack HK = I14, ale vždy si to ověř). Když zákazník v H chybí, zeptej se, kam ho přidat.
   - Nakonec ověř, že součet zákazníka vzrostl přesně o přičtenou částku.

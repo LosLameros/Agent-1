@@ -372,6 +372,8 @@ Když zadavatel pošle screeny investic klienta u jiného poskytovatele (banka, 
 
 **Daň z prodeje fondu klienta:** Odhad daně z mladších podílů piš jen tehdy, když máš k dispozici data a počty podílů z jednotlivých nákupů (přehled transakcí). Výpis Amundi Invest je neobsahuje (jen poslední čtvrtletí). Bez nich napiš pravidlo (podíly starší tří let jsou osvobozené, danil by se zisk z mladších) a požádej klienta o přehled transakcí. Odhad z předpokladu stálého vkladu patří jen do analýzy, vždy označený jako odhad.
 
+**Náklady fondu uváděj jako celkovou nákladovost (zadavatel, 1. 12. 2026):** Správce často uvádí dvě čísla: „průběžné náklady / poplatky za vedení a jiné náklady“ (např. 1,88 % u Top Stocks, bez transakčních nákladů) a distributor ČS „celkovou nákladovost“ (1,94 %, tedy s transakčními náklady 0,06 % podle KID). Klient vidí ten druhý údaj na stránce České spořitelny. V e-mailu proto piš **celkovou nákladovost včetně transakčních nákladů z KID** (správa + transakční), nebo obě složky výslovně. Vždy ověř údaj i na stránce, kterou klient vidí (Investiční centrum ČS), a když se čísla liší, vysvětli proč a napiš to zadavateli.
+
 **Styl e-mailu o cizích fondech (zadavatel, 1. 12. 2026):**
 - Větu „Výkonnost je po odečtení ročních nákladů fondu… data fondů jsou k…“ piš **vždy až za první tabulku s výkonností**, nikdy před čísla.
 - Nepiš „budu férový“ ani podobné fráze, vypadá to, že jindy férový nejsi. Pochvalu napiš věcně („je to nejlepší fond ve Vašem portfoliu“).

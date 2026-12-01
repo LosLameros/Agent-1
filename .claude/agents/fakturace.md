@@ -89,7 +89,7 @@ Z takového zadání vyrob PDF **bez doptávání**, kdykoli to jde. Zbytek dopl
    - `ico`, `dic`, `kontakt` jsou nepovinné. Když je odběratel nemá, vynech je.
    - `cena` piš jako text s desetinnou tečkou (`"60.00"`), aby nevznikla chyba zaokrouhlení.
    - `poznamka` je nepovinná. U EU/EXPORT skript sám doplní důvod osvobození od DPH. Vlastní text zadej jen tehdy, když ho uživatel chce (např. „Materiál 12 050“ u STROZATECH).
-   - Pořadí položek: MTC díly podle kódu vzestupně, doprava vždy poslední.
+   - Pořadí položek: MTC díly podle kódu vzestupně, doprava vždy poslední. **Výjimka:** když uživatel pošle objednávku zákazníka (seznam s kódy a množstvím), napiš položky **přesně v pořadí objednávky** a s kódy přesně tak, jak jsou v ní (např. MPK-/MTC-), aby si je zákazník mohl zkontrolovat. Doprava zůstává poslední.
 
 2. Spusť `python3 nastroje/faktura.py vystupy/faktury/<číslo>.json`. PDF vznikne ve `vystupy/faktury/Faktura_<číslo>.pdf`. Skript na výstup vypíše souhrn: částky, data a obsah QR kódu.
    - Když skript skončí hláškou `CHYBA`, vstup oprav. Pokud chyba vychází z dat odběratele (neplatné IČO, DIČ ve špatném tvaru), řekni to uživateli a nic neobcházej.

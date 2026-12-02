@@ -34,6 +34,7 @@ Při psaní článků pro Portu Magazín vždy dodržuj strukturu a pravidla ze 
 
 ## Spolupráce
 
+- **Slučování do main:** po každé dokončené úpravě promptů, vzorů nebo výstupů vytvoř pull request a rovnou ho slouč do `main`, bez ptaní (autor to výslovně chce, aby změny platily i v nových konverzacích). Pracuj dál na větvi session; po sloučení ji restartuj z `origin/main`.
 - Čtvrtletní zprávy existují ve dvou verzích (`.md` a `.docx` ve `vystupy/ctvrtletni-zpravy/`). Každou úpravu textu proveď v `.md` a hned znovu vygeneruj Word přes `node nastroje/zprava-do-wordu.js <md> <podklady/RRRR-Qn> <docx>`, aby byly obě verze vždy stejné.
 - Tiskové zprávy o inflaci platí totéž: každou úpravu proveď v `.md` ve `vystupy/tiskove-zpravy-inflace/` a hned znovu vygeneruj Word přes `python3 -I nastroje/tz-inflace-do-wordu.py <md> "<TZ inflace - měsíc RRRR.docx>" --autor "Jméno Příjmení" --aum $(node nastroje/portu-aum.js)` (číslo `--aum` je aktuální objem zainvestovaných peněz z portu.cz).
 - Před odesláním čtvrtletní zprávy i každé navržené úpravy (i jen jedné věty) ji zkontroluj podle odborné revize v kapitole 8a promptu `.claude/agents/Čtvrtletní zprávy.md`.

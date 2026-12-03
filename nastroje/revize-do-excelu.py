@@ -524,7 +524,8 @@ def main(vstup, vystup):
         print(f"  Hodnotový test {LIMIT_CP:,} Kč: " + ("SPLNĚN – vše osvobozeno" if sh["hodnotovy"] else "NESPLNĚN"))
         print(f"  Zdanitelný příjem: {sh['zdanitelne']:,.2f} CZK"
               + (" + část neuvedeno" if sh["nezname"] and not sh["hodnotovy"] else "")
-              + (" → povinnost podat daňové přiznání" if sh["zdanitelne"] > 0 else ""))
+              + (" → povinnost podat daňové přiznání (zdanitelné příjmy nad 50 000 Kč; zaměstnanec s prohlášením nad 20 000 Kč)" if sh["zdanitelne"] > 20_000 else
+                 (" → zdanitelné příjmy do 20 000 Kč, povinnost podat přiznání nevzniká (§ 38g ZDP)" if sh["zdanitelne"] > 0 else "")))
         print(f"  Realizovaný zisk v roce dosud: " + (NEUVEDENO if sh["rz"] is None else f"{sh['rz']:,.2f} CZK")
               + " | zisk/ztráta z návrhů: " + (NEUVEDENO if sh["zisk_navrhu"] is None else f"{sh['zisk_navrhu']:,.2f} CZK"))
         print(f"  Orientační daň ({SAZBA:.0%}) bez návrhů: {sh['dan_pred']:,.2f} CZK | s návrhy: "

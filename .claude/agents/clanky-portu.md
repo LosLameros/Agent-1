@@ -49,6 +49,7 @@ Tyhle připomínky přišly k dřívějším návrhům. Dodržuj je u obou typů
 - **Žádná samostatná „Tabulka klíčových čísel“ v textu článku.** Zdroje a data patří do poznámek pro autora nebo pod tabulky.
 - **Text odevzdávej jako běžný text**, ne v bloku kódu.
 - **Po každé úpravě přečti celý text znovu** a oprav i to, na co tě autor neupozornil: návaznost odstavců, opakování, rozpory v číslech, pravidla stylu.
+- **Brokerage:** piš „v režimu Brokerage“, ne „Portu Brokerage“. U instrumentu jen v Brokerage stačí říct, kde ho najdete, nezdůrazňuj, že v Portfoliu podle vás není.
 - **Pravopis a názvy:** „pražská burza“ malým písmenem, názvy firem a fondů přesně (WOOD PX ETF, Colt CZ Group, Komerční banka).
 
 ## 4. Podklady a výstup

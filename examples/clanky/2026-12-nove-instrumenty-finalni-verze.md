@@ -6,7 +6,7 @@ Finální, autorem schválená verze článku o rozšíření nabídky Portfoli�
 
 # Rozšiřujeme nabídku Portfolií podle vás: 16 nových ETF a akcií včetně levnějšího globálního ETF
 
-Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. V režimu Brokerage navíc přibyla česká akcie Footshop. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů. Největší pozornost si podle nás zaslouží nové globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek.
+Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje AI a kvantových počítačů. Přidáváme i nové žádané globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek. V režimu Brokerage přibyla česká akcie Footshop.
 
 ## Do čeho můžete nově investovat?
 
@@ -107,4 +107,4 @@ Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF neb
 6. **Název firmy v její vlastní sekci není tučně** (pod nadpisem „Vertiv“ nebolduj slovo Vertiv). Tučně jsou názvy jen v přehledu „Do čeho můžete nově investovat?“.
 7. **Obecné slovo „ETF“ tučně není** („U ETF sledujeme…“).
 8. **Tržby nejsou zisk:** u Vertivu „utržil“, ne „vydělal“.
-9. Perex je bez tučného písma a má 4 věty (jako v článku o 187 novinkách), titulek má tvar „Rozšiřujeme nabídku Portfolií podle vás: …“.
+9. **Perex je bez tučného písma, pět vět, a pořadí je dané:** sledujeme tipy → kolik instrumentů přibylo (ETF a akcie) → co přibylo nejvíc → největší novinka („Přidáváme i nové žádané globální ETF od Vanguardu…“) → instrument jen v Brokerage jako poslední věta („V režimu Brokerage přibyla česká akcie Footshop.“, bez „navíc“). Píše se „AI“, ne „umělá inteligence“. Věta o hlavní novince v perexu zůstává, i když se opakuje v titulku a v sekci (perex je shrnutí, autor ji chtěl). Titulek má tvar „Rozšiřujeme nabídku Portfolií podle vás: …“.

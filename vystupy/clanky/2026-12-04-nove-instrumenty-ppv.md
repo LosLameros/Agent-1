@@ -11,7 +11,7 @@
 
 ## Perex
 
-Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. V režimu Brokerage navíc přibyla česká akcie Footshop. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů. Největší pozornost si podle nás zaslouží nové globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek.
+Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. V režimu Brokerage navíc přibyla česká akcie Footshop. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů.
 
 ## Článek
 

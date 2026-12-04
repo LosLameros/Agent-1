@@ -82,7 +82,7 @@ S kvantovými počítači je to zatím sázka na budoucnost. Technologie je tepr
 
 ### Footshop
 
-Pražský Footshop prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
+Pražský Footshop prodává **tenisky, streetwearové oblečení a doplňky**. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
 
 Firma roste i letos. Za prvních devět měsíců roku 2026 utržila 1,5 miliardy korun, o 12 % víc než loni, a stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
 

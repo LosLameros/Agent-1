@@ -66,7 +66,7 @@ Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybír
 
 ### Vertiv
 
-Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký **Vertiv**. Vyrábí systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
+Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký Vertiv. Vyrábí systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
 
 Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 utržil 4,3 miliardy dolarů, o 61 % víc než o rok dříve, a provozní zisk vzrostl ještě rychleji, o 90 % na 984 milionů dolarů.
 
@@ -74,7 +74,7 @@ Pokud chcete investovat do umělé inteligence jinak než přes výrobce čipů 
 
 ### IonQ
 
-Americká **IonQ** patří k nejznámějším firmám, které vyvíjejí **kvantové počítače**. Ty počítají jinak než běžné počítače a v budoucnu by mohly řešit úlohy, na které dnešní technika nestačí, například při vývoji léků nebo nových materiálů. IonQ k výpočtům využívá **zachycené ionty**, tedy elektricky nabité atomy držené na místě elektromagnetickým polem. Firma vznikla v roce 2015, sídlí v americkém Marylandu a své počítače nabízí přímo zákazníkům i přes cloudové platformy velkých technologických firem. Akvizicemi se rozšířila i do kvantových sítí, senzorů a kybernetické bezpečnosti a koupí výrobce čipů SkyWater získala vlastní výrobu.
+Americká IonQ patří k nejznámějším firmám, které vyvíjejí **kvantové počítače**. Ty počítají jinak než běžné počítače a v budoucnu by mohly řešit úlohy, na které dnešní technika nestačí, například při vývoji léků nebo nových materiálů. IonQ k výpočtům využívá **zachycené ionty**, tedy elektricky nabité atomy držené na místě elektromagnetickým polem. Firma vznikla v roce 2015, sídlí v americkém Marylandu a své počítače nabízí přímo zákazníkům i přes cloudové platformy velkých technologických firem. Akvizicemi se rozšířila i do kvantových sítí, senzorů a kybernetické bezpečnosti a koupí výrobce čipů SkyWater získala vlastní výrobu.
 
 Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Samotné podnikání je ale zatím **hluboko ve ztrátě**, provozní ztráta za čtvrtletí činila 433 milionů dolarů. Čistý zisk, který firma za čtvrtletí vykázala, vznikl hlavně díky účetnímu přecenění a daňovým položkám, ne díky samotnému podnikání.
 
@@ -82,7 +82,7 @@ S kvantovými počítači je to zatím sázka na budoucnost. Technologie je tepr
 
 ### Footshop
 
-Pražský **Footshop** prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
+Pražský Footshop prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
 
 Firma roste i letos. Za prvních devět měsíců roku 2026 utržila 1,5 miliardy korun, o 12 % víc než loni, a stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
 

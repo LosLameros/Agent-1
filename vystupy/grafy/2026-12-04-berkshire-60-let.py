@@ -6,7 +6,8 @@ Data: oficiální tabulka „Berkshire's Performance vs. the S&P 500“ z výro�
 1964–2025 6 099 294 % (Berkshire) a 46 061 % (S&P 500 s dividendami), průměrně 19,7 % a 10,5 % ročně.
 Součin zaokrouhlených ročních čísel se od těchto součtů liší o 0,2 % (Berkshire) a 1,5 % (S&P 500); křivky jsou proto
 rovnoměrně vyrovnané tak, aby končily přesně na součtech z dopisu (úprava < 0,03 procentního bodu ročně).
-Logaritmická osa: u 60 let by lineární osa téměř celé období ukázala jako plochou čáru u nuly.
+Lineární osa v % (na přání, stejně jako v grafu od roku 1985): S&P 500 je při 6 099 294 % u Berkshire na ose sotva
+vidět (46 061 %), proto má koncový popisek.
 Do roku 2026 graf nesahá – dopis (a jeho tabulka) končí rokem 2025.
 Spouštěj z kořene repozitáře: python3 vystupy/grafy/2026-12-04-berkshire-60-let.py [cs|sk]
 """
@@ -14,16 +15,13 @@ import csv
 import datetime as dt
 import sys
 
-import matplotlib.dates as mdates
-import matplotlib.ticker as mticker
-
 sys.path.insert(0, "nastroje")
 import portu_grafy as pg  # noqa: E402
 
 ZAKLAD = "vystupy/grafy/2026-12-04-berkshire-60-let"
 CELKEM_BRK, CELKEM_SP = 60993.94, 461.61     # násobky z dopisu: 6 099 294 % a 46 061 % → 1 + zhodnocení / 100
 ROCNE_BRK, ROCNE_SP = 19.7, 10.5             # průměrné roční zhodnocení 1965–2025 podle dopisu
-START = 1000.0                               # investice koncem roku 1964, USD
+START = 1.0                                  # základ: konec roku 1964 = 100 % (násobek 1)
 
 r = list(csv.DictReader(open(ZAKLAD + ".csv", encoding="utf-8")))
 datumy = [dt.date(1964, 9, 30)] + [dt.date.fromisoformat(x["konec_obdobi"]) for x in r]
@@ -46,53 +44,26 @@ sp = rada("sp500_s_dividendami_zmena_pct", CELKEM_SP)
 assert abs(brk[-1] / START - CELKEM_BRK) < 1e-6 and abs(sp[-1] / START - CELKEM_SP) < 1e-6
 
 jazyk = sys.argv[1] if len(sys.argv) > 1 else "cs"  # python3 … sk → slovenská verze (soubor …-sk.png)
+N = "\u00a0"
 TEXTY = {
     "cs": {"nadpis": "Berkshire Hathaway nechala trh za 60 let daleko za sebou",
-           "pod1": "Hodnota 1 000 USD investovaných koncem roku 1964, logaritmická osa.",
-           "pod2": "Za 60 let se z nich v akciích Berkshire stalo 61 mil. USD, v indexu S&P 500 (s dividendami) "
-                   "462 tis. USD. Průměrné roční zhodnocení: Berkshire 19,7 %, index 10,5 %.",
-           "brk": "Berkshire Hathaway (akcie)", "sp": "S&P 500"},
+           "pod1": f"Zhodnocení akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od konce roku 1964, v{N}%.",
+           "pod2": f"Za 60 let vzrostla hodnota akcií Berkshire o 6{N}099{N}294{N}%, index S&P 500 o 46{N}061{N}%. "
+                   f"Průměrné roční zhodnocení: Berkshire 19,7{N}%, index 10,5{N}%."},
     "sk": {"nadpis": "Berkshire Hathaway nechala trh za 60 rokov ďaleko za sebou",
-           "pod1": "Hodnota 1 000 USD investovaných koncom roka 1964, logaritmická os.",
-           "pod2": "Za 60 rokov sa z nich v akciách Berkshire stalo 61 mil. USD, v indexe S&P 500 (s dividendami) "
-                   "462 tis. USD. Priemerné ročné zhodnotenie: Berkshire 19,7 %, index 10,5 %.",
-           "brk": "Berkshire Hathaway (akcie)", "sp": "S&P 500"},
+           "pod1": f"Zhodnotenie akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od konca roka 1964, v{N}%.",
+           "pod2": f"Za 60 rokov vzrástla hodnota akcií Berkshire o 6{N}099{N}294{N}%, index S&P 500 o 46{N}061{N}%. "
+                   f"Priemerné ročné zhodnotenie: Berkshire 19,7{N}%, index 10,5{N}%."},
 }
 T = TEXTY[jazyk]
-KONCOVE = {"cs": ("61 mil. $", "462 tis. $"), "sk": ("61 mil. $", "462 tis. $")}[jazyk]
+brk_pct = [(h - 1) * 100 for h in brk]   # zhodnocení v % od konce roku 1964
+sp_pct = [(h - 1) * 100 for h in sp]
 
-fig, ax = pg._platno(pg.GRAF_DOLNI_1RADEK, nadpis=T["nadpis"], podnadpis=(T["pod1"], T["pod2"]))
-ax.set_yscale("log")
-ax.set_ylim(1000, 100_000_000)
-osa = [10 ** k for k in range(3, 9)]
-ax.set_yticks(osa)
-ax.yaxis.set_minor_locator(mticker.NullLocator())
-ax.set_yticklabels(["1 000 $", "10 000 $", "100 000 $", "1 mil. $", "10 mil. $", "100 mil. $"])
-for t in ax.get_yticklabels():
-    t.set_horizontalalignment("right")
-ax.tick_params(axis="y", pad=(pg.GRAF_LEVA - pg.POPISKY_Y_PRAVA) / pg.PT)
-
-ax.plot(datumy, sp, color=pg.ZELENA, linewidth=3 / pg.PT, solid_joinstyle="round", zorder=3)
-ax.plot(datumy, brk, color=pg.FIALOVA, linewidth=3 / pg.PT, solid_joinstyle="round", zorder=4)
-ax.axhline(1000, color=pg.ZAKLADNA, linewidth=2 * 72 / pg.DPI, zorder=2)
-ax.set_xlim(datumy[0], datumy[-1])
-ax.xaxis.set_major_locator(mdates.YearLocator(10))
-ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
-for t in ax.get_xticklabels():
-    t.set_fontsize(pg.PISMO_OSA)
-    t.set_color(pg.TEXT_SEDY)
-ax.tick_params(axis="x", pad=29 / pg.PT)
-
-koncove = [ax.annotate(KONCOVE[0], (datumy[-1], brk[-1]), xytext=(12 / pg.PT, 0), textcoords="offset points", ha="left",
-                       va="center", fontsize=pg.PISMO_HODNOTA, color=pg.FIALOVA, annotation_clip=False),
-           ax.annotate(KONCOVE[1], (datumy[-1], sp[-1]), xytext=(12 / pg.PT, 0), textcoords="offset points", ha="left",
-                       va="center", fontsize=pg.PISMO_HODNOTA, color=pg.ZELENA, annotation_clip=False)]
-
-renderer = fig.canvas.get_renderer()
-fig.canvas.draw()
-leva = max(pg.GRAF_LEVA, max(t.get_window_extent(renderer).width for t in ax.get_yticklabels()) + 31)
-prava = pg.GRAF_PRAVA - max(t.get_window_extent(renderer).width for t in koncove) - 22
-pos = ax.get_position()
-ax.set_position([pg._fx(leva), pos.y0, pg._fx(prava - leva), pos.height])
-pg._legenda_a_zdroj(fig, [(T["brk"], pg.FIALOVA), (T["sp"], pg.ZELENA)], "Graf: Portu, zdroj: Berkshire Hathaway")
+fig = pg.spojnicovy(
+    datumy, {"Berkshire Hathaway": brk_pct, "S&P 500": sp_pct},
+    osa_y=(0, 7_000_000, 1_000_000), jednotka="%", format_x="%Y", interval_let=10,
+    rozsah_x=(datumy[0], datumy[-1]), popisky_konec=True, mista_konec=0, tloustka_cary=3,
+    zdroj="Graf: Portu, zdroj: Berkshire Hathaway",
+    nadpis=T["nadpis"], podnadpis=(T["pod1"], T["pod2"]), jazyk=jazyk,
+)
 pg.uloz(fig, ZAKLAD + ("" if jazyk == "cs" else "-" + jazyk) + ".png", zvetseni=2)

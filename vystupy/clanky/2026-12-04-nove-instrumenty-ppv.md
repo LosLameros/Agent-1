@@ -1,68 +1,57 @@
-# Rozšiřujeme nabídku Portfolií podle vás: 16 nových ETF a akcií včetně levnějšího globálního ETF
-
-## Návrhy titulku
-
-1. Rozšiřujeme nabídku Portfolií podle vás: 16 nových ETF a akcií včetně levnějšího globálního ETF
-2. Nové v Portfoliích podle vás: celý svět za poloviční poplatek, jádro i umělá inteligence
-3. Celý světový trh za 0,07 %: co nového najdete v Portfoliích podle vás
-4. Dluhopisy, britské akcie, jádro i kvantové počítače: 16 novinek v Portfoliích podle vás
-5. Globální akcie ještě šířeji a levněji: přidali jsme 16 nových ETF a akcií
-6. Od amerických dluhopisů po kvantové počítače: rozšířili jsme nabídku Portfolií podle vás
+# Nově v nabídce: globální ETF od Vanguardu, jaderná energetika, akcie z éry AI i český Footshop
 
 ## Perex
 
-Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje AI a kvantových počítačů. Přidáváme i nové žádané globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek. V režimu Brokerage přibyla česká akcie Footshop.
+Celý světový trh v jednom ETF, jaderná energetika, umělá inteligence i kvantové počítače. To jsou hlavní témata novinek, které od teď najdete v Portfoliích podle vás i v Brokerage. Nově můžete jednou investicí koupit skoro celý světový akciový trh, vsadit na firmy z jaderného odvětví nebo investovat do společností, které těží z rozvoje AI a kvantových technologií. V režimu Brokerage navíc přibyla česká akcie Footshop.
 
 ## Článek
 
 ## Do čeho můžete nově investovat?
 
-Nová nabídka přináší hlavně širší výběr dluhopisů, ale i nové možnosti v akciích.
-
-Přidali jsme 11 dluhopisových ETF. Najdete mezi nimi **americké státní dluhopisy** s různou dobou splatnosti (do 1 roku, 1–3 roky a 7–10 let), **americké firemní dluhopisy** včetně krátkodobých a ESG varianty, **krátkodobé firemní dluhopisy v eurech**, **globální dluhopisy vázané na inflaci** a pro ty, kdo jsou ochotní nést vyšší riziko kvůli vyššímu úroku, i **high yield dluhopisy** a **dluhopisy rozvíjejících se zemí**. Dluhopisová ETF, která nakupují dolarové nebo jiné zahraniční dluhopisy, jsou **měnově zajištěná do eur**, takže jejich hodnotu neovlivňuje pohyb dolaru vůči euru.
-
-Nově můžete investovat do **100 největších firem londýnské burzy** (index FTSE 100), jako jsou HSBC, AstraZeneca, Shell nebo Rolls-Royce. Přibylo také **globální ETF na téměř celý světový akciový trh** od Vanguardu a tematické **ETF na uran a jadernou energetiku**.
+Dlouho očekávanou novinkou v nabídce je globální akciové ETF **Vanguard FTSE Global All-Cap UCITS ETF**, které pokrývá téměř celý světový akciový trh. Přibylo také tematické **VanEck Uranium and Nuclear Technologies UCITS ETF**, které investuje do firem z oblasti uranu a jaderné energetiky. Nabídku jsme doplnili také o akumulační verzi ETF na 100 největších britských firem (FTSE 100), která dividendy automaticky znovu investuje.
 
 Do nabídky jsme zařadili dvě americké firmy spojené s technologiemi budoucnosti: **Vertiv**, který dodává napájení a chlazení pro datová centra, a **IonQ**, která vyvíjí kvantové počítače.
 
 V režimu Brokerage nově najdete i českou akcii **Footshop**, prodejce tenisek a streetwearového oblečení.
 
+Přibylo také 11 dluhopisových ETF, která jsou vnitřně měnově zajištěná do eur, a hodí se proto hlavně pro ty, kdo v eurech investují investují. Najdete mezi nimi americké státní a firemní dluhopisy s různou dobou splatnosti, globální dluhopisy vázané na inflaci, high yield dluhopisy i dluhopisy rozvíjejících se zemí, některé v ESG variantě.
+
 ## 5 novinek, které stojí za pozornost
 
-Z nových instrumentů jsme vybrali pět, které podle nás stojí za bližší představení.
+Z nových instrumentů jsme vybrali pět, které stojí za bližší představení.
 
 ### Globální akcie (FTSE Global All-Cap) – Vanguard FTSE Global All-Cap UCITS ETF
 
 Toto ETF kopíruje index **FTSE Global All Cap**, který zahrnuje **přes 10 000 firem z vyspělých i rozvíjejících se zemí**. Vedle velkých a středních firem v něm najdete i ty malé, které v běžných globálních indexech chybí. Jednou investicí tak pokryjete **zhruba 98 % světového akciového trhu**, od technologických gigantů, jako jsou Apple, NVIDIA nebo Microsoft, až po tisíce menších firem. Největší podíl mají Spojené státy, následované Japonskem, Velkou Británií a Tchaj-wanem.
 
-Fond nekupuje úplně všechny akcie z indexu. Drží jich zhruba 7 000 a vybírá je tak, aby co nejvěrněji kopíroval vývoj celého indexu. Dividendy, které od firem dostane, automaticky znovu investuje. Na burze se obchoduje od srpna 2026 a s ročním poplatkem **0,07 %** patří k **nejlevnějším globálním akciovým ETF**.
+Fond nekupuje úplně všechny akcie z indexu. Drží jich zhruba 7 000 a vybírá je tak, aby co nejvěrněji kopíroval vývoj celého indexu. Jedná se o akumulační ETF, takže dividendy, které od firem dostane, automaticky znovu investuje. Na burze se obchoduje od srpna 2026 pod symbolem VGLA.
 
 **Jaký je rozdíl oproti VWCE?**
 
-V nabídce už dlouho máte jiné globální ETF od Vanguardu, VWCE (v aplikaci Globální akcie (FTSE All World)). Je to jedno z největších akciových ETF v Evropě a obě ETF jsou si velmi podobná. Hlavní rozdíl je v tom, **jak velké firmy obsahují** a **kolik stojí**:
+V nabídce už dlouho máme jiné globální ETF od Vanguardu se symbolem VWCE – najdete ho pod názvem Globální akcie (FTSE All World). Je to jedno z největších akciových ETF v Evropě a s novým VGLA má hodně společného. Hlavní rozdíl je v tom, **jak velké firmy obsahují**:
 
-| | VWCE | VGLA |
+|  | **VWCE** | **VGLA** |
 |---|---|---|
 | Index | FTSE All-World | FTSE Global All-Cap |
 | Velikost firem | Velké a střední | Velké, střední i malé |
 | Počet firem v indexu | Zhruba 4 000 | Přes 10 000 |
 | Pokrytí světového trhu | Zhruba 90 % | Zhruba 98 % |
 | Roční poplatek (TER) | 0,14 % | 0,07 % |
-| Dividendy | Znovu investuje | Znovu investuje |
+| Typ ETF | Akumulační | Akumulační |
 | Měnové zajištění | Ne | Ne |
 | Na trhu od | 2019 | Srpen 2026 |
 
-Malé firmy sice VGLA přidává po tisících, protože ale ETF dělí peníze podle velikosti firem, tvoří dohromady jen **jednotky procent** fondu. Deset největších firem má v obou fondech podobnou váhu, zhruba 22–24 %. Portfolia obou ETF se proto **překrývají zhruba z 90 %** a jejich výkonnost se téměř neliší. Rozdíl, se kterým můžete počítat, je hlavně v poplatku: z investice 100 000 Kč zaplatíte u VGLA ročně zhruba 70 Kč, u VWCE zhruba 140 Kč.
+Nové ETF se symbolem VGLA sice obsahuje o tisíce firem víc, jde ale hlavně o malé firmy. Protože ETF rozděluje peníze podle tržní hodnoty firem, velké firmy v něm mají velkou váhu a malé jen nepatrnou. Všechny přidané malé firmy proto dohromady tvoří jen malou část fondu. Deset největších firem má v obou fondech podobnou váhu, zhruba 22–24 %. Portfolia obou ETF se proto **překrývají zhruba z 90 %** a jejich výkonnost se téměř neliší.
 
-**Držet obě ETF zároveň nedává smysl**, v portfoliu byste měli téměř stejné firmy dvakrát. Pokud teprve začínáte nebo chcete do globálních akcií posílat nové peníze, může pro vás být VGLA zajímavou volbou. Pokud už VWCE máte, přechod dobře zvažte. Prodej může znamenat daň ze zisku, pokud ETF nedržíte alespoň tři roky, a úspora na poplatku činí 0,07 procentního bodu ročně.
+**Držet obě ETF zároveň nedává smysl**, v portfoliu byste měli téměř stejné firmy dvakrát. Pokud teprve začínáte nebo chcete do globálních akcií posílat nové peníze, může pro vás být VGLA zajímavou volbou.
 
 ### Uran a jaderná energetika – VanEck Uranium and Nuclear Technologies UCITS ETF
 
-O jadernou energetiku je v posledních letech znovu velký zájem. Elektřiny je potřeba čím dál víc, mimo jiné kvůli datovým centrům pro umělou inteligenci, a jádro ji vyrábí ve velkém a bez emisí CO₂. Řada zemí proto prodlužuje provoz stávajících elektráren a plánuje nové.
+O jadernou energetiku je v posledních letech znovu velký zájem. Elektřiny je potřeba čím dál víc, mimo jiné kvůli datovým centrům pro umělou inteligenci. Jádro ji vyrábí ve velkém a bez emisí CO₂. Řada zemí proto prodlužuje provoz stávajících elektráren a plánuje nové.
 
 Toto ETF zahrnuje **celý jaderný řetězec**: od těžby uranu přes výrobu paliva, reaktorů a komponent až po stavbu a servis elektráren. Drží zhruba 25 firem. Největší váhu má kanadský těžař uranu **Cameco**, mezi dalšími najdete například NexGen Energy, Oklo, která vyvíjí malé modulární reaktory, nebo japonské průmyslové koncerny **Hitachi** a **Mitsubishi Heavy Industries**.
 
-Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybírali jednotlivé firmy. Počítejte ale s tím, že jde o **tematickou a koncentrovanou investici**: cena uranu i akcií v odvětví v minulosti silně kolísala a velkou část fondu tvoří jen několik firem. Roční poplatek je 0,55 %.
+Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybírali jednotlivé firmy. Počítejte ale s tím, že jde o **tematickou a koncentrovanou investici**: cena uranu i akcií v odvětví v minulosti silně kolísala a velkou část fondu tvoří jen několik firem.
 
 ### Vertiv
 
@@ -76,17 +65,15 @@ Pokud chcete investovat do umělé inteligence jinak než přes výrobce čipů 
 
 Americká IonQ patří k nejznámějším firmám, které vyvíjejí **kvantové počítače**. Ty počítají jinak než běžné počítače a v budoucnu by mohly řešit úlohy, na které dnešní technika nestačí, například při vývoji léků nebo nových materiálů. IonQ k výpočtům využívá **zachycené ionty**, tedy elektricky nabité atomy držené na místě elektromagnetickým polem. Firma vznikla v roce 2015, sídlí v americkém Marylandu a své počítače nabízí přímo zákazníkům i přes cloudové platformy velkých technologických firem. Akvizicemi se rozšířila i do kvantových sítí, senzorů a kybernetické bezpečnosti a koupí výrobce čipů SkyWater získala vlastní výrobu.
 
-Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Samotné podnikání je ale zatím **hluboko ve ztrátě**, provozní ztráta za čtvrtletí činila 433 milionů dolarů. Čistý zisk, který firma za čtvrtletí vykázala, vznikl hlavně díky účetnímu přecenění a daňovým položkám, ne díky samotnému podnikání.
-
-S kvantovými počítači je to zatím sázka na budoucnost. Technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá, takže jde o **velmi rizikovou investici**.
+Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Zatím ale hodně investuje do vývoje a do nákupů dalších firem a je ve ztrátě. Investice do IonQ je proto **sázkou na budoucnost**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
 
 ### Footshop
 
-Pražský Footshop prodává **tenisky, streetwearové oblečení a doplňky**. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
+Pražský Footshop prodává **tenisky, streetwearové oblečení a doplňky**. Začínal v roce 2012 jako e-shop s teniskami, dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
 
 Firma roste i letos. Za prvních devět měsíců roku 2026 utržila 1,5 miliardy korun, o 12 % víc než loni, a stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
 
-Footshop tak může oslovit investory, kteří hledají českou firmu s rostoucími tržbami. Je to ale **malá firma**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete v režimu Brokerage**.
+Footshop tak může oslovit investory, kteří hledají českou firmu s rostoucími tržbami. Je to ale **malá firma**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete v nabídce Brokerage**.
 
 ## Více možností, stejná kvalita
 
@@ -94,13 +81,14 @@ Každý nový instrument pečlivě vybíráme. U ETF sledujeme především krit
 
 Aby se vám v rozšířené nabídce dobře hledalo, **nejpopulárnější tituly zobrazujeme na předních pozicích**.
 
-Nové instrumenty si můžete přidat do svého stávajícího Portfolia podle vás, nebo si s nimi vytvořit portfolio nové. Díky nákupu zlomků akcií a ETF do nich **lze investovat již od 500 Kč**.
+Nové instrumenty si můžete přidat do svého stávajícího Portfolia podle vás, nebo si s nimi vytvořit portfolio nové. Všechny novinky najdete také v režimu Brokerage. Díky nákupu zlomků akcií a ETF do nich **lze investovat již od 500 Kč**.
 
 ## Nenašli jste, co hledáte?
 
 Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF nebo akcie, dejte nám vědět. Vaše tipy pravidelně procházíme, abychom vám mohli udělat radost zase příště.
 
-[Přidat instrument na seznam přání](https://forms.gle/oE6ckZf3PHiYG9Yy6)
+Přidat instrument na seznam přání
+
 
 ## Poznámky pro autora
 

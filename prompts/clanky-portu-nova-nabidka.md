@@ -97,6 +97,17 @@ Podle finální verze článku z prosince 2026 (16 nových instrumentů v Portfo
 10. **H2 „Nenašli jste, co hledáte?“:** jeden odstavec (nabídku rozšiřujeme, dejte nám vědět, vaše tipy procházíme, abychom vám mohli udělat radost zase příště) a odkaz „Přidat instrument na seznam přání“ (https://forms.gle/oE6ckZf3PHiYG9Yy6).
 11. **Nepiš na konec** blok „Na co si dát po přečtení tohoto článku pozor?“ ani tlačítko „Prozkoumat nabídku“ s výzvou „Investujte podle svých představ“. Přidává je WordPress.
 
+**Připomínky redakce (Anna Kortusová, prosinec 2026) – platí vždy:**
+- **Nezačínej tím, co klienty nezajímá.** Dluhopisová ETF (zvlášť měnově zajištěná do eur) nejsou novinka, kterou by článek měl otvírat ani zdůrazňovat v perexu. Patří do jednoho odstavce ke konci článku (vzor: na začátek sekce „Více možností, stejná kvalita“) s tím, že můžou být zajímavá pro ty, kdo investují v eurech, protože jsou vnitřně měnově zajištěná. Informace z nich ale nevypouštěj (splatnosti, ESG, high yield, rozvíjející se země), jen je přesuň a nezvýrazňuj.
+- **Akumulační (nebo jiná) varianta ETF, které už v nabídce je, není novinka.** Nepiš „nově můžete investovat do…“, ale zmiň ji v odstavci na konci („nově nabízíme také akumulační variantu…“). V Excelu z CRM to poznáš podle názvu (Acc/Dist) a podle toho, jestli stejný index už v nabídce je; když si nejsi jistý, zeptej se.
+- **Přehled „Do čeho můžete nově investovat?“ otevři tím nejzajímavějším** a pojmenuj to konkrétně, celým názvem fondu (např. **Vanguard FTSE Global All-Cap UCITS ETF**, **VanEck Uranium and Nuclear Technologies UCITS ETF**), pak akcie, pak instrument jen v Brokerage.
+- **Uveď, kde všude novinky jsou.** Pokud jsou nové instrumenty i v režimu Brokerage (v Excelu sloupec ort_allowinportubrokerage = YES), napiš to v titulku („Portfolií podle vás i Brokerage“), v perexu a v praktické části („Všechny novinky najdete také v režimu Brokerage.“).
+- **Nesrovnávej poplatek nové novinky s instrumentem, který už v nabídce máme** (např. VGLA 0,07 % vs. VWCE 0,14 %). Ani v titulku, perexu, textu, ani v tabulce. Vyvolává to otázku, proč máme v nabídce dražší ETF, když existují levné alternativy. Poplatek u ostatních novinek (např. tematické ETF) uvést lze, jen bez srovnání se stávající nabídkou.
+- **Neraď přecházet** z instrumentu, který klient má, na novinku (prodej, daně, úspora). „Držet obě nedává smysl“ a pro koho je novinka zajímavá napsat lze.
+- **Rizika ne natvrdo.** Nepiš o firmě, kterou přidáváme, tak, aby to znělo „přidáváme to, ale nekupujte to“ (např. „hluboko ve ztrátě“, provozní ztráta v milionech, rozbor účetního zisku). Ztrátu zmiň jednou větou v kontextu (firma hodně investuje do vývoje a akvizic) a spoj ji se závěrem o riziku do jednoho odstavce.
+- **Názvy instrumentů v nabídce:** „v nabídce pojmenované jako Globální akcie (FTSE All World)“, ne „v aplikaci“.
+- **Připomínky redakce zapracuj jako návrhy změn** (`writeMode: SUGGEST`), komentáře v dokumentu nech autorovi k vyřešení. Před úpravou dokument přečti a zachovej všechny úpravy autora (např. tučný perex, změny formulací).
+
 **Tučné písmo v tomto typu článku (autor to opakovaně opravoval):**
 - Tučně jsou **názvy kategorií a firem jen v přehledu** „Do čeho můžete nově investovat?“.
 - V sekci o jedné firmě **název té firmy tučně není** (pod nadpisem „Vertiv“ se slovo Vertiv nebolduje).

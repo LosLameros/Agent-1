@@ -54,6 +54,7 @@ Tyhle připomínky přišly k dřívějším návrhům. Dodržuj je u obou typů
 - **Po každé úpravě přečti celý text znovu** a oprav i to, na co tě autor neupozornil: návaznost odstavců, opakování, rozpory v číslech, pravidla stylu.
 - **Brokerage:** piš „v režimu Brokerage“, ne „Portu Brokerage“. U instrumentu jen v Brokerage stačí říct, kde ho najdete, nezdůrazňuj, že v Portfoliu podle vás není.
 - **Na konec článku nikdy nepiš blok „Na co si dát po přečtení tohoto článku pozor?“** (ani žádný jiný disclaimer). Přidává ho automaticky WordPress. Platí to u obou typů článků.
+- **Připomínky redakce k článku o nových instrumentech** (dluhopisová a měnově zajištěná ETF až na konec v jednom odstavci, akumulační varianta existujícího ETF není novinka, přehled otevřít nejzajímavějšími novinkami s celými názvy, uvádět i režim Brokerage, nesrovnávat poplatky se stávající nabídkou, neradit přechod, rizika přidávaných firem ne natvrdo) jsou v kapitole „VZOR: ČLÁNEK O SADĚ NOVÝCH INSTRUMENTŮ“ v `prompts/clanky-portu-nova-nabidka.md`. Dodržuj je.
 - **Pravopis a názvy:** „pražská burza“ malým písmenem, názvy firem a fondů přesně (WOOD PX ETF, Colt CZ Group, Komerční banka).
 
 ## 4. Podklady a výstup

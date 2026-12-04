@@ -108,3 +108,16 @@ Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF neb
 7. **Obecné slovo „ETF“ tučně není** („U ETF sledujeme…“).
 8. **Tržby nejsou zisk:** u Vertivu „utržil“, ne „vydělal“.
 9. **Perex je bez tučného písma, pět vět, a pořadí je dané:** sledujeme tipy → kolik instrumentů přibylo (ETF a akcie) → co přibylo nejvíc → největší novinka („Přidáváme i nové žádané globální ETF od Vanguardu…“) → instrument jen v Brokerage jako poslední věta („V režimu Brokerage přibyla česká akcie Footshop.“, bez „navíc“). Píše se „AI“, ne „umělá inteligence“. Věta o hlavní novince v perexu zůstává, i když se opakuje v titulku a v sekci (perex je shrnutí, autor ji chtěl). Titulek má tvar „Rozšiřujeme nabídku Portfolií podle vás: …“.
+
+## Připomínky redakce (Anna Kortusová, 4. 12. 2026)
+
+Text výše je verze před revizí redakce. Redakce k ní měla tyto připomínky (zapracované jako návrhy změn v Google Dokumentu):
+
+1. Dluhopisovými ETF nezačínat a nezdůrazňovat je v perexu, pro klienty nejsou zajímavá. Zmínit je v jednom odstavci ke konci, že můžou být zajímavá pro klienty investující v eurech, protože jsou vnitřně měnově zajištěná.
+2. FTSE 100 není novinka, přidává se jen akumulační varianta už nabízeného ETF.
+3. Globální ETF od Vanguardu a ETF na uran vyzdvihnout na začátku přehledu, i s konkrétními názvy.
+4. Nové instrumenty jsou i v Brokerage („i brokerage“ k „Portfolií podle vás“).
+5. Na poplatek VGLA vs. VWCE vůbec neupozorňovat (ani „za poloviční poplatek“ v perexu, ani v textu), vyvolává to otázky, proč máme v nabídce dražší VWCE.
+6. Neradit přechod z VWCE (daně, úspora na poplatku).
+7. U IonQ ztrátu neříkat natvrdo („přidáváme to, ale vy to nekupujte“), spojit s dalším odstavcem.
+8. „v nabídce pojmenované jako“ místo „v aplikaci“.

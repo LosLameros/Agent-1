@@ -1,4 +1,4 @@
-"""Berkshire Hathaway vs. S&P 500 za 60 let (1965–2025): hodnota 1 000 USD investovaných koncem roku 1964. Nový design Portu.
+"""Berkshire Hathaway vs. S&P 500 za 60 let (1965–2025): zhodnocení od září 1964 v %, jako v grafu od roku 1985. Nový design Portu.
 
 Data: oficiální tabulka „Berkshire's Performance vs. the S&P 500“ z výročního dopisu akcionářům Berkshire Hathaway za rok
 2025 (28. 2. 2026): roční změna tržní hodnoty akcie Berkshire a indexu S&P 500 včetně dividend, 1965–2025
@@ -21,7 +21,7 @@ import portu_grafy as pg  # noqa: E402
 ZAKLAD = "vystupy/grafy/2026-12-04-berkshire-60-let"
 CELKEM_BRK, CELKEM_SP = 60993.94, 461.61     # násobky z dopisu: 6 099 294 % a 46 061 % → 1 + zhodnocení / 100
 ROCNE_BRK, ROCNE_SP = 19.7, 10.5             # průměrné roční zhodnocení 1965–2025 podle dopisu
-START = 1.0                                  # základ: konec roku 1964 = 100 % (násobek 1)
+START = 1.0                                  # základ: 30. 9. 1964 (konec období před prvním rokem tabulky) = násobek 1
 
 r = list(csv.DictReader(open(ZAKLAD + ".csv", encoding="utf-8")))
 datumy = [dt.date(1964, 9, 30)] + [dt.date.fromisoformat(x["konec_obdobi"]) for x in r]
@@ -47,16 +47,16 @@ jazyk = sys.argv[1] if len(sys.argv) > 1 else "cs"  # python3 … sk → slovens
 N = "\u00a0"
 TEXTY = {
     "cs": {"nadpis": "Berkshire Hathaway nechala trh za 60 let daleko za sebou",
-           "pod1": f"Zhodnocení akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od konce roku 1964, v{N}%.",
+           "pod1": f"Zhodnocení akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od září 1964, v{N}%.",
            "pod2": f"Za 60 let vzrostla hodnota akcií Berkshire o 6{N}099{N}294{N}%, index S&P 500 o 46{N}061{N}%. "
                    f"Průměrné roční zhodnocení: Berkshire 19,7{N}%, index 10,5{N}%."},
     "sk": {"nadpis": "Berkshire Hathaway nechala trh za 60 rokov ďaleko za sebou",
-           "pod1": f"Zhodnotenie akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od konca roka 1964, v{N}%.",
+           "pod1": f"Zhodnotenie akcie Berkshire Hathaway a indexu S&P 500 (s dividendami) od septembra 1964, v{N}%.",
            "pod2": f"Za 60 rokov vzrástla hodnota akcií Berkshire o 6{N}099{N}294{N}%, index S&P 500 o 46{N}061{N}%. "
                    f"Priemerné ročné zhodnotenie: Berkshire 19,7{N}%, index 10,5{N}%."},
 }
 T = TEXTY[jazyk]
-brk_pct = [(h - 1) * 100 for h in brk]   # zhodnocení v % od konce roku 1964
+brk_pct = [(h - 1) * 100 for h in brk]   # zhodnocení v % od 30. 9. 1964
 sp_pct = [(h - 1) * 100 for h in sp]
 
 fig = pg.spojnicovy(

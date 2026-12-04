@@ -1,0 +1,113 @@
+# Rozbor vydání 2026-12-04: 13 návrhů, 20 odstavců ve finále
+
+## [vyřazeno, shoda 0.04] 2026-12-02T08:35 tip: Huang se hájí před Kongresem. Šéf Nvidie napsal zákonodárcům…
+   (v finále toto téma není)
+
+## [přepsáno, shoda 0.62] 2026-12-04T08:37 patecni-uprava: Bitcoin padá o desetinu. Největší kryptoměna se ve čtvrtek p…
+   opener: „Bitcoin padá o desetinu.“ → „Bitcoin padá.“
+   délka: 540 → 620 znaků
+   - „ve čtvrtek“ → „∅“
+   - „∅“ → „až“
+   - „52 900 dolarům,“ → „51 000 dolarů,“
+   - „12“ → „14“
+   - „americké a německé“ → „∅“
+   - „počítačům, a podpořily je“ → „počítačům. K výzvě se přidali i“
+   - „i“ → „a“
+   - „reagují“ → „reagovaly“
+   - „umělé inteligence“ → „AI“
+   - „NSA“ → „Výprodej u bitcoinu je paradoxní, protože se ho oznámení přímo netýká. Objev může zasáhnout nový typ šifrování, které má teprve chránit před kvantovými počítači, Bitcoin“
+   - „dodala, že pokrok nepředstavuje bezprostřední hrozbu.“ → „používá jiné.“
+
+## [přepsáno, shoda 0.75] 2026-12-04T12:49 patecni-uprava: Zemřel Věštec z Omahy. V úterý ve věku 96 let zemřel legendá…
+   opener: „Zemřel Věštec z Omahy.“ → „Buffettův poslední tanec.“
+   délka: 572 → 649 znaků
+   - „V úterý ve“ → „Ve“
+   - „založil“ → „61 let vedl“
+   - „∅“ → „obří akciové“
+   - „∅“ → „v hodnotě přibližně 300 miliard dolarů“
+   - „American Express.“ → „Apple.“
+   - „∅“ → „se“
+   - „∅“ → „o“
+   - „500 s ročními 10 %.“ → „500.“
+   - „∅“ → „Buffett“
+   - „∅“ → „ty“
+   - „Jedno“ → „Prostě mecenáš až za hrob. Přitom jedno“
+   - „zní:“ → „znělo:“
+
+## [vyřazeno, shoda 0.37] 2026-12-04T11:21 patecni-uprava: Rafinerie zaplatí víc. Sněmovna schválila mimořádnou daň pro…
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.99] 2026-12-04T11:21 patecni-uprava: Španělsko volí vpravo. Lidovci Alberta Núñeze Feijóoa vyhrál…
+   délka: 462 → 465 znaků
+   - „drží“ → „zůstává“
+
+## [přepsáno, shoda 0.61] 2026-12-04T11:21 patecni-uprava: Ropa zlevnila o pětinu. Barel Brentu stál na konci října zhr…
+   délka: 502 → 517 znaků
+   - „Brentu“ → „ropy Brent“
+   - „∅“ → „je to“
+   - „92,“ → „91,“
+   - „protože“ → „jelikož“
+   - „∅“ → „ropy“
+
+## [drobné úpravy, shoda 0.99] 2026-12-04T11:21 patecni-uprava: CSG vypadává z indexu. Zbrojařská skupina Michala Strnada př…
+   opener: „CSG vypadává z indexu.“ → „CSG vystřelila z indexu.“
+   délka: 412 → 414 znaků
+   - „ceny: po“ → „ceny. Po“
+
+## [beze změny, shoda 1.00] 2026-12-04T11:25 patecni-uprava: Dolar sílí, sazby porostou. Americký trh práce je silnější, …
+   délka: 481 → 485 znaků
+
+## [beze změny, shoda 1.00] 2026-12-04T11:25 patecni-uprava: Inflace v eurozóně polevuje. V listopadu klesla na 3,7 % z ř…
+   délka: 418 → 418 znaků
+
+## [drobné úpravy, shoda 0.96] 2026-12-04T11:25 patecni-uprava: Francie dostala varování. Agentura S&P ponechala rating A+ a…
+   délka: 378 → 392 znaků
+   - „∅“ → „jí“
+   - „obligací“ → „dluhopisů“
+   - „∅“ → „Oh là là!“
+
+## [přepsáno, shoda 0.60] 2026-12-04T11:36 tip: OpenAI se přepočítala. Firma skončila listopad s ročními trž…
+   délka: 403 → 348 znaků
+   - „čtvrtletí, napsal Wall Street Journal.“ → „čtvrtletí.“
+   - „Futures“ → „Zatímco OpenAI se trápí, Anthropic dosahuje“
+   - „Nasdaq před otevřením trhu klesaly o 2,6 %, akcie CoreWeavu o 7,5 %“ → „burze nových maxim“
+   - „Nvidie o 4 %. Evropský index STOXX 600 po šesti dnech růstu klesl.“ → „už 21. prosince se stane součástí indexu Nasdaq-100.“
+
+## [drobné úpravy, shoda 0.87] 2026-12-04T11:37 patecni-uprava: Huangova grilovačka v Senátu. Šéf Nvidie před senátory připu…
+   opener: „Huangova grilovačka v Senátu.“ → „Huang na grilu.“
+   délka: 546 → 508 znaků
+   - „Elizabeth“ → „∅“
+   - „John“ → „∅“
+   - „věřit jeho naivitě kvůli“ → „věřit, že byl v“
+   - „Huangovou. Donald“ → „Huangovou opravdu tak naivní.“
+   - „Akcie Nvidie ve čtvrtek ztratily 0,8 %.“ → „Tohle grilování mělo šťávu.“
+
+## [přepsáno, shoda 0.61] 2026-12-04T12:30 patecni-uprava: Musk nakopl Google. Akcie Googlu byly v pondělí nejrychleji …
+   opener: „Musk nakopl Google.“ → „Musk nakopl Alphabet.“
+   délka: 543 → 372 znaků
+   - „Akcie Googlu byly v pondělí nejrychleji rostoucím titulem indexu Dow Jones, protože Elon Musk napsal, že Google chce“ → „Ten si má“
+   - „∅“ → „začít“
+   - „Google mu už“ → „Už teď Alphabet“
+   - „k“ → „ke“
+   - „Pomohlo i zařazení Alphabetu na seznam akcií k nákupu u banky Morgan Stanley.“ → „∅“
+   - „∅“ → „chce“
+   - „chce“ → „∅“
+   - „6“ → „3,9“
+
+## Odstavce ve finále, které v návrzích nebyly (psali kolegové nebo jiný zdroj)
+  * Buffettův poslední tanec / Týden bez Buffetta / Huang na grilu / OpenAI se přepočítala / Čipy Nvidie se prostě
+  * Tento týden poznamenal odchod legendy. Zemřel Warren Buffett, investor, podle kterého se řídily celé generace.
+  * Svět odolal šoku. OECD zvýšila odhad růstu světové ekonomiky na letošní rok z 2,9 na 3,2 %, přičemž na roky 20
+  * AI dává i bere. Světová ekonomika má podle Světového ekonomického fóra do roku 2032 přidat čistých 89 milionů 
+  * Německé Star Wars. Německo chystá balík 6,7 miliardy eur na vojenské využití vesmíru. Peníze mají jít na zbran
+  * Třítisícový klub. Počet dolarových miliardářů poprvé překonal tři tisíce: banka UBS jich napočítala 3 302, o 1
+  * Rafinerie zaplatí více. Sněmovna schválila mimořádnou daň pro rafinerie. Stát si za letošek a příští rok vezme
+  * V naší nabídce přibylo několik novinek. Tou největší je dlouho očekávané ETF na globální akcie, konkrétně Vang
+  * Dětské knihy na 3 měsíce zdarma. V sekci Dárky a výhody nově přibyly KUBO knihy, online knihovna s více než 1 
+
+## Souhrn
+  beze změny: 2
+  drobné úpravy: 4
+  přepsáno: 5
+  vyřazeno: 2
+  průměrná délka návrhu 477 znaků, finální 471 znaků

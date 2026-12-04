@@ -42,6 +42,7 @@ Všechno níže je zabudované v modulu `nastroje/portu_grafy.py`. Graf vždy kr
 
 **Plátno a rozvržení**
 - PNG **1370 × 722 px** (200 dpi, 6,85 × 3,61 palce), bílé pozadí, bez rámečku.
+- Podnadpis a popisy jednotek v textu piš slovy a bez čárky: „Zhodnocení akcie Berkshire Hathaway a indexu S&P 500 od konce roku 1964 v procentech“, ne „…od konce roku 1964, v %.“ (připomínka redakce k grafu do newsletteru #469). Na osách a u hodnot zůstává „%“.
 - V obrázku **není nadpis ani logo**. Nadpis grafu se sází do textu nad graf. Variantu s nadpisem v obrázku (`nadpis=...`) použij jen tam, kde graf stojí samostatně (sociální sítě, e-mail) a kde to zadání chce.
 - Popisky osy y vlevo, zarovnané vpravo. Popisky osy x pod grafem šedě, dlouhé názvy kategorií zalomené na dva řádky.
 - **Legenda vlevo dole:** zaoblené čtverečky v barvě řady a název řady. Legendu má i graf s jedinou řadou.

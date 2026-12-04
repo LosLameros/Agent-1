@@ -62,31 +62,31 @@ O jadernou energetiku je v posledních letech znovu velký zájem. Elektřiny je
 
 Toto ETF zahrnuje **celý jaderný řetězec**: od těžby uranu přes výrobu paliva, reaktorů a komponent až po stavbu a servis elektráren. Drží zhruba 25 firem. Největší váhu má kanadský těžař uranu **Cameco**, mezi dalšími najdete například NexGen Energy, Oklo, která vyvíjí malé modulární reaktory, nebo japonské průmyslové koncerny **Hitachi** a **Mitsubishi Heavy Industries**.
 
-Pro investory tak ETF představuje způsob, jak se jednou investicí podílet na celém jaderném odvětví bez výběru jednotlivých firem. Jde ale o **tematickou a koncentrovanou investici**. Cena uranu i akcií v odvětví v minulosti silně kolísala a velkou část fondu tvoří jen několik firem. Roční poplatek je 0,55 %.
+Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybírali jednotlivé firmy. Počítejte ale s tím, že jde o **tematickou a koncentrovanou investici**: cena uranu i akcií v odvětví v minulosti silně kolísala a velkou část fondu tvoří jen několik firem. Roční poplatek je 0,55 %.
 
 ### Vertiv
 
 Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký **Vertiv**. Vyrábí systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
 
-Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 vydělal **4,3 miliardy dolarů, o 61 % víc** než o rok dříve. Provozní zisk vzrostl ještě rychleji, **o 90 %** na 984 milionů dolarů.
+Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 utržil 4,3 miliardy dolarů, o 61 % víc než o rok dříve, a provozní zisk vzrostl ještě rychleji, o 90 % na 984 milionů dolarů.
 
-Vertiv tak může být zajímavý pro investory, kteří chtějí investovat do umělé inteligence jinak než přes výrobce čipů nebo softwaru. Jeho výsledky ale **silně závisí na tom, kolik budou technologické firmy investovat do datových center**. Pokud by investice zpomalily, Vertiv by to pravděpodobně pocítil.
+Pokud chcete investovat do umělé inteligence jinak než přes výrobce čipů nebo softwaru, může být Vertiv jednou z možností. Jeho výsledky ale **silně závisí na tom, kolik budou technologické firmy investovat do datových center**, a pokud by investice zpomalily, Vertiv by to pravděpodobně pocítil.
 
 ### IonQ
 
 Americká **IonQ** patří k nejznámějším firmám, které vyvíjejí **kvantové počítače**. Ty počítají jinak než běžné počítače a v budoucnu by mohly řešit úlohy, na které dnešní technika nestačí, například při vývoji léků nebo nových materiálů. IonQ k výpočtům využívá **zachycené ionty**, tedy elektricky nabité atomy držené na místě elektromagnetickým polem. Firma vznikla v roce 2015, sídlí v americkém Marylandu a své počítače nabízí přímo zákazníkům i přes cloudové platformy velkých technologických firem. Akvizicemi se rozšířila i do kvantových sítí, senzorů a kybernetické bezpečnosti a koupí výrobce čipů SkyWater získala vlastní výrobu.
 
-Tržby IonQ rychle rostou. Ve třetím čtvrtletí 2026 dosáhly **174 milionů dolarů, víc než čtyřnásobku** loňského třetího čtvrtletí. Samotné podnikání je ale zatím **hluboko ve ztrátě**: provozní ztráta za čtvrtletí činila 433 milionů dolarů. Čistý zisk, který firma za čtvrtletí vykázala, vznikl hlavně díky účetnímu přecenění a daňovým položkám, ne díky samotnému podnikání.
+Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Samotné podnikání je ale zatím **hluboko ve ztrátě**, provozní ztráta za čtvrtletí činila 433 milionů dolarů. Čistý zisk, který firma za čtvrtletí vykázala, vznikl hlavně díky účetnímu přecenění a daňovým položkám, ne díky samotnému podnikání.
 
-IonQ tak může oslovit investory, kteří chtějí mít v portfoliu menší sázku na kvantové technologie. Jde ale o **velmi rizikovou investici**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
+Pokud chcete mít v portfoliu i kvantové technologie, počítejte s tím, že jde o **velmi rizikovou investici**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
 
 ### Footshop
 
-Pražský **Footshop** prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. **Víc než tři čtvrtiny tržeb** mu přinášejí zahraniční trhy.
+Pražský **Footshop** prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. Víc než tři čtvrtiny tržeb mu přinášejí zahraniční trhy.
 
-Firma dál roste. Za prvních devět měsíců roku 2026 utržila **1,5 miliardy korun, o 12 % víc** než o rok dříve. Stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
+Firma roste i letos. Za prvních devět měsíců roku 2026 utržila 1,5 miliardy korun, o 12 % víc než loni, a stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
 
-Footshop tak může oslovit investory, kteří chtějí mít v portfoliu českou firmu, jejíž tržby rostou. Jde ale o **malou firmu**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu najdete v režimu Brokerage.
+Footshop je **malá firma**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete v režimu Brokerage**.
 
 ## Více možností, stejná kvalita
 

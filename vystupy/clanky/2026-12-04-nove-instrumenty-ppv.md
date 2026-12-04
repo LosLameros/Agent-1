@@ -78,7 +78,7 @@ Americká **IonQ** patří k nejznámějším firmám, které vyvíjejí **kvant
 
 Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Samotné podnikání je ale zatím **hluboko ve ztrátě**, provozní ztráta za čtvrtletí činila 433 milionů dolarů. Čistý zisk, který firma za čtvrtletí vykázala, vznikl hlavně díky účetnímu přecenění a daňovým položkám, ne díky samotnému podnikání.
 
-Pokud chcete mít v portfoliu i kvantové technologie, počítejte s tím, že jde o **velmi rizikovou investici**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
+S kvantovými počítači je to zatím sázka na budoucnost. Technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá, takže jde o **velmi rizikovou investici**.
 
 ### Footshop
 
@@ -86,7 +86,7 @@ Pražský **Footshop** prodává tenisky, streetwearové oblečení a doplňky. 
 
 Firma roste i letos. Za prvních devět měsíců roku 2026 utržila 1,5 miliardy korun, o 12 % víc než loni, a stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
 
-Footshop je **malá firma**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete v režimu Brokerage**.
+Footshop tak může oslovit investory, kteří hledají českou firmu s rostoucími tržbami. Je to ale **malá firma**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete v režimu Brokerage**.
 
 ## Více možností, stejná kvalita
 

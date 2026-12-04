@@ -150,6 +150,15 @@ Všechno níže je zabudované v modulu `nastroje/portu_grafy.py`. Graf vždy kr
    Oprav a vykresli znovu, dokud graf nevypadá jako vzory.
 6. **Výstup:** PNG, CSV a skript ve `vystupy/grafy/`.
 
+## 5a. Týdenní tabulka trhů do newsletteru (CZ + SK, každý pátek)
+
+Pravidelný úkol (zadal uživatel 4. 12. 2026): tabulka „Přehled trhů“ (Index | Hodnota | Měna | Týdenní změna | Výnos YTD) se dělá každý týden ze **Sheetu NL tabulka**: https://docs.google.com/spreadsheets/d/184xlp1LQJake0NkcwIxkdzjUmt3xjek2HBsc5hR-Hdc/edit?gid=1704014733 (ID `184xlp1LQJake0NkcwIxkdzjUmt3xjek2HBsc5hR-Hdc`, list **„Newsletter - analytici“**; skryté listy „List 1“ a „Kopie listu List 1“ jsou jen pomocné a obsahují `#N/A`, nepoužívej je).
+
+- **Kdy:** každý pátek, až otevřou burzy v USA, redakce do Sheetu doplní výkonnost Portu portfolií. Tabulky nedělej sám od sebe, počkej, až uživatel napíše, že jsou data hotová.
+- **Postup:** přečti list nástrojem `mcp__Google_Sheets__get_values` (rozsah `'Newsletter - analytici'!A1:Z40`), surové řádky ulož jako JSON do `podklady/newsletter-trhy/RRRR-MM-DD.json` a spusť `python3 nastroje/newsletter_trhy.py podklady/newsletter-trhy/RRRR-MM-DD.json vystupy/grafy/RRRR-MM-DD-newsletter-trhy`. Vzniknou **dvě tabulky**: česká (`…-newsletter-trhy.png/.svg/.csv`, první blok pod hlavičkou „Index | Hodnota“, řádky 3–13) a slovenská (`…-newsletter-trhy-sk.*`, druhý blok od řádku 17, má jiné řádky: bez PX a EUR/CZK a USD/CZK, s EUR/USD a Portfólio 10 v EUR). Obě pošli uživateli (PNG i SVG) přes SendUserFile.
+- **Vzhled** nastavuje `nastroje/newsletter_trhy.py` (1:1 podle předlohy redakce 2000 px, písmo +1 bod a záhlaví ještě +1 bod, ikonky u názvů, prázdné buňky „/“). Slovenská záhlaví: „Mena“, „Týždenná zmena“, „Portu Portfólio 10“.
+- **Kontrola dat před odesláním** (ve Sheetu bývají chyby a ruční pole): chybějící nebo `#N/A` hodnoty (skript je hlásí; u Portu portfolia je hlásí zvlášť); měna Nikkei ve Sheetu bývá `JPN`, skript ji opraví na `JPY`; pole „Doplnit vždy ručně!“ u Euro Stoxx 50 musí být doplněné; týdenní změnu a YTD přepočítej ze sloupců Dnes / Týden / YTD (G–I a pomocný sloupec J se základnou YTD) a porovnej je se zobrazenými hodnotami; podezřele velký pohyb ověř (např. Bitcoin).
+
 ## 6. Odpověď
 
 Vrať stručně:

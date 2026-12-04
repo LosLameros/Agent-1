@@ -27,7 +27,7 @@ fig = pg.spojnicovy(
     osa_y=(0, 70000, 10000), jednotka="%", format_x="%Y", interval_let=5,
     rozsah_x=(datumy[0], datumy[-1]), popisky_konec=True, mista_konec=0, tloustka_cary=3,
     zdroj="Graf: Portu, zdroj: Yahoo Finance",
-    nadpis="Berkshire Hathaway nechal trh daleko za sebou",
+    nadpis="Berkshire Hathaway nechala trh daleko za sebou",
     podnadpis=("Zhodnocení akcie Berkshire Hathaway a indexu S&P 500 od konce roku 1984, v %.",
                f"Akcie Berkshire je dnes {pg.cislo(nasobek_brk, 0)}krát dražší než koncem roku 1984, "
                f"index S&P 500 {pg.cislo(nasobek_sp, 0)}krát."),

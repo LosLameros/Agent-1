@@ -25,6 +25,8 @@ Nově můžete investovat do **100 největších firem londýnské burzy** (inde
 
 Do nabídky jsme zařadili dvě americké firmy spojené s technologiemi budoucnosti: **Vertiv**, který dodává napájení a chlazení pro datová centra, a **IonQ**, která vyvíjí kvantové počítače.
 
+Novou českou akcií v nabídce je **Footshop**, pražský prodejce tenisek, streetwearového oblečení a doplňků. Vznikl v roce 2012 jako e-shop s teniskami, dnes provozuje e-shopy Footshop a Queens a kamenné prodejny v několika evropských metropolích. Za prvních devět měsíců roku 2026 utržil 1,5 miliardy korun, o 12 % víc než o rok dříve. Jeho akcie se obchodují na pražské burze a najdete je **jen v Portu Brokerage**, do Portfolia podle vás si je přidat nemůžete.
+
 ## 4 novinky, které stojí za pozornost
 
 Ze 16 nových instrumentů jsme vybrali čtyři, které podle nás stojí za bližší představení.
@@ -116,3 +118,4 @@ Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF neb
 - Vertiv (10-Q za 3Q 2026, SEC): tržby 4 312,8 mil. USD vs. 2 675,8 mil. (+61,2 %), provozní zisk 983,8 vs. 516,7 mil. (+90,4 %).
 - IonQ (10-Q za 3Q 2026, SEC): tržby 173,8 mil. USD vs. 39,9 mil. (4,36×, +336 %), provozní ztráta 433,1 mil. USD; vykázaný čistý zisk 564 mil. USD hlavně z přecenění warrantů a daňových položek.
 - K ověření: minimální investice 500 Kč (převzato z článku z června 2026), název VWCE v aplikaci „Globální akcie (FTSE All World)“, odkaz na investiční dotazník (https://www.portu.cz/registrace).
+- Footshop (jen Portu Brokerage): pražská burza, Standard Market, obchodování od 9. 5. 2022 (pse.cz); založen 2012, e-shopy Footshop a Queens, prodejny Praha, Bratislava, Budapešť, Bukurešť (+ Varšava, Paříž podle CzechCrunch); 9M 2026 čisté tržby 1 536 mil. Kč, +12 % (výsledky 10. 11. 2026, fxstreet.cz). Ověřit přesný název produktu „Portu Brokerage“.

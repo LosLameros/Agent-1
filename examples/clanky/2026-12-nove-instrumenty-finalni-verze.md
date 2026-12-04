@@ -6,7 +6,7 @@ Finální, autorem schválená verze článku o rozšíření nabídky Portfoli�
 
 # Rozšiřujeme nabídku Portfolií podle vás: 16 nových ETF a akcií včetně levnějšího globálního ETF
 
-Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. V režimu Brokerage navíc přibyla česká akcie Footshop.
+Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. V režimu Brokerage navíc přibyla česká akcie Footshop. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů. Největší pozornost si podle nás zaslouží nové globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek.
 
 ## Do čeho můžete nově investovat?
 
@@ -107,4 +107,4 @@ Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF neb
 6. **Název firmy v její vlastní sekci není tučně** (pod nadpisem „Vertiv“ nebolduj slovo Vertiv). Tučně jsou názvy jen v přehledu „Do čeho můžete nově investovat?“.
 7. **Obecné slovo „ETF“ tučně není** („U ETF sledujeme…“).
 8. **Tržby nejsou zisk:** u Vertivu „utržil“, ne „vydělal“.
-9. **Perex je krátký, tři věty, bez tučného písma** (jako v článku o 187 novinkách). První návrh měl pět vět a opakoval to, co je hned v přehledu („nejvíc novinek je mezi dluhopisy…“) a v sekci o hlavním ETF („největší pozornost si zaslouží nové globální ETF… za poloviční poplatek“, to je navíc v titulku). Perex řekne jen: sledujeme vaše tipy, kolik instrumentů přibylo (ETF a akcie) a případně instrument jen v Brokerage. Titulek má tvar „Rozšiřujeme nabídku Portfolií podle vás: …“.
+9. Perex je bez tučného písma a má 4 věty (jako v článku o 187 novinkách), titulek má tvar „Rozšiřujeme nabídku Portfolií podle vás: …“.

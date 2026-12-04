@@ -96,25 +96,11 @@ Aby se vám v rozšířené nabídce dobře hledalo, **nejpopulárnější titul
 
 Nové instrumenty si můžete přidat do svého stávajícího Portfolia podle vás, nebo si s nimi vytvořit portfolio nové. Díky nákupu zlomků akcií a ETF do nich **lze investovat již od 500 Kč**.
 
-**Investujte podle svých představ**
-
-V Portfoliích podle vás nově najdete dalších 16 ETF a akcií.
-
-[Prozkoumat nabídku](https://www.portu.cz/portfolio-podle-vas/#seznam-instrumentu)
-
 ## Nenašli jste, co hledáte?
 
 Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF nebo akcie, dejte nám vědět. Vaše tipy pravidelně procházíme, abychom vám mohli udělat radost zase příště.
 
 [Přidat instrument na seznam přání](https://forms.gle/oE6ckZf3PHiYG9Yy6)
-
-### Na co si dát po přečtení tohoto článku pozor?
-
-- Článek není investičním doporučením.
-- Historická výnosnost není nikdy zárukou budoucích výnosů.
-- Investice na kapitálových trzích jsou vždy rizikové.
-- Portu negarantuje dosažení výnosů z investice na kapitálových trzích.
-- Nejste si jistí, jaký rizikový profil je pro vás vhodný? Vyplňte si [náš investiční dotazník](https://www.portu.cz/registrace) a my vám poradíme.
 
 ## Poznámky pro autora
 

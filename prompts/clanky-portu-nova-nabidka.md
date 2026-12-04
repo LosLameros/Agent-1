@@ -28,8 +28,8 @@ Rozbor 12 článků: spuštění strategií (2019), Světová špička a Odpově
 - **Titulek s rámcem novinky:** „Nově na Portu: …“, „Rozšiřujeme nabídku …: …“, „Představení strategie: …“, „X nových ETF na Portu: …“. Za dvojtečkou konkrétně, co přibylo.
 - **Perex jednou až dvěma větami** říká, co přibylo a kde to čtenář najde. Konkrétní číslo (počet instrumentů, minimální částka, nákladovost) je výhoda.
 - **Hlas:** „my“ za Portu („přidali jsme“, „rozšiřujeme“), vykání čtenáři. Starší články psaly o Portu ve třetí osobě, novější ne.
-- **Kostra:** co přibylo → proč a pro koho → co v tom je (složení, parametry) → kde to najdete a za kolik → standardní blok upozornění.
-- **Standardní blok na konci** „Na co si dát po přečtení tohoto článku pozor?“ (znění níže).
+- **Kostra:** co přibylo → proč a pro koho → co v tom je (složení, parametry) → kde to najdete a za kolik. Článek končí posledním obsahovým odstavcem, žádný blok upozornění za ním nepiš.
+- **Blok „Na co si dát po přečtení tohoto článku pozor?“ na konec nikdy nepiš.** Přidává ho automaticky WordPress. Stejně tak nepiš tlačítko „Prozkoumat nabídku“ s výzvou „Investujte podle svých představ“, pokud o něj autor nepožádá.
 - **Citace vedení** jen u novinek s externím partnerem (WOOD & Company, burza). U běžného rozšíření nabídky ne.
 
 **Co dřív chybělo a teď to chceme:**
@@ -111,14 +111,7 @@ Platí KROK 1 z `prompts/clanky-portu.md`. Navíc:
    - **Sada instrumentů:** krátký úvod, pak pro každý instrument mezititulek s tématem a 1–2 odstavci (co sleduje, proč může dávat smysl, hlavní riziko). Na konci přehledová tabulka.
    - **Nová funkce:** co se mění → jak to funguje (postup krok za krokem) → kolik to stojí → co když nechci nic měnit.
 5. **Jak novinku najdete** – produkt, postup v aplikaci (krok za krokem), minimální investice a poplatek, pokud jsou známé. U balíčku je to závěrečná sekce s výzvou a upozorněním (VZOR, bod 8).
-6. **Standardní blok upozornění** – finální verze článku o balíčku ho v textu neměla. Přidej ho jen na žádost autora, doslova:
-
-   > **Na co si dát po přečtení tohoto článku pozor?**
-   > - Článek není investičním doporučením.
-   > - Historická výnosnost není nikdy zárukou budoucích výnosů.
-   > - Investice na kapitálových trzích jsou vždy rizikové.
-   > - Portu negarantuje dosažení výnosů z investice na kapitálových trzích.
-   > - Nejste si jistí, jaký rizikový profil je pro vás vhodný, nebo jestli je pro vás vhodné například tematické investování? Vyplňte si náš investiční dotazník a my vám poradíme.
+6. **Bez bloku upozornění na konci.** Větu „Článek není investičním doporučením“ a další upozornění za článek nepiš, WordPress je přidá sám.
 
 **Délka:** tematický balíček zhruba 800–1 000 slov včetně tabulek, ostatní 700–1 200 slov (sada instrumentů může být delší). Kratší a čtivější je lepší než úplný.
 

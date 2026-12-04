@@ -55,6 +55,7 @@ Tyhle připomínky přišly k dřívějším návrhům. Dodržuj je u obou typů
 - **Brokerage:** piš „v režimu Brokerage“, ne „Portu Brokerage“. U instrumentu jen v Brokerage stačí říct, kde ho najdete, nezdůrazňuj, že v Portfoliu podle vás není.
 - **Na konec článku nikdy nepiš blok „Na co si dát po přečtení tohoto článku pozor?“** (ani žádný jiný disclaimer). Přidává ho automaticky WordPress. Platí to u obou typů článků.
 - **Připomínky a úpravy redakce k článku o nových instrumentech** (titulek „Nově v nabídce: …“ bez počtu, perex od témat, přehled od „dlouho očekávané“ novinky s celými názvy, varianta existujícího ETF jednou větou, dluhopisy krátce na konci přehledu, uvádět i Brokerage, nesrovnávat poplatky se stávající nabídkou v textu, neradit přechod, rizika přidávaných firem ne natvrdo, vysvětlovat pojmy a symboly obyčejně) jsou v kapitole „VZOR: ČLÁNEK O SADĚ NOVÝCH INSTRUMENTŮ“ v `prompts/clanky-portu-nova-nabidka.md`. Redakce nejvíc přepisuje začátek článku (titulek, perex, přehled), tomu věnuj největší péči.
+- **Gramatika a interpunkce před odevzdáním** (chyby z korektury článku o nových instrumentech): „odteď“ dohromady; před „nebo“ čárka není (jen u „buď…, nebo“); každá věta musí mít jasný podmět, když předchozí věta mluví o něčem jiném (ne „Tržby rostou. Zatím ale hodně investuje…“, ale „Firma ale zatím…“; ne „…se Vertivu propisuje. Utržil…“); po každé úpravě hledej zdvojená slova.
 - **Pravopis a názvy:** „pražská burza“ malým písmenem, názvy firem a fondů přesně (WOOD PX ETF, Colt CZ Group, Komerční banka).
 
 ## 4. Podklady a výstup

@@ -6,7 +6,7 @@ Finální verze článku o nových instrumentech v Portfoliích podle vás i v B
 
 # Nově v nabídce: globální ETF od Vanguardu, jaderná energetika, akcie z éry AI i český Footshop
 
-**Celý světový trh v jednom ETF, jaderná energetika, umělá inteligence i kvantové počítače. To jsou hlavní témata novinek, které od teď najdete v Portfoliích podle vás i v Brokerage. Nově můžete jednou investicí koupit skoro celý světový akciový trh, vsadit na firmy z jaderného odvětví nebo investovat do společností, které těží z rozvoje AI a kvantových technologií. V režimu Brokerage navíc přibyla česká akcie Footshop.**
+**Celý světový trh v jednom ETF, jaderná energetika, umělá inteligence i kvantové počítače. To jsou hlavní témata novinek, které odteď najdete v Portfoliích podle vás i v Brokerage. Nově můžete jednou investicí koupit skoro celý světový akciový trh, vsadit na firmy z jaderného odvětví nebo investovat do společností, které těží z rozvoje AI a kvantových technologií. V režimu Brokerage navíc přibyla česká akcie Footshop.**
 
 ## Do čeho můžete nově investovat?
 
@@ -59,7 +59,7 @@ Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybír
 
 Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký Vertiv. Vyrábí **systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl**, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
 
-Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 utržil 4,3 miliardy dolarů, o 61 % víc než o rok dříve, a provozní zisk vzrostl ještě rychleji, o 90 % na 984 milionů dolarů.
+Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 firma utržila 4,3 miliardy dolarů, o 61 % víc než o rok dříve, a provozní zisk vzrostl ještě rychleji, o 90 % na 984 milionů dolarů.
 
 Pokud chcete investovat do umělé inteligence jinak než přes výrobce čipů nebo softwaru, může být Vertiv jednou z možností. Jeho výsledky ale **silně závisí na tom, kolik budou technologické firmy investovat do datových center**, a pokud by investice zpomalily, Vertiv by to pravděpodobně pocítil.
 
@@ -67,7 +67,7 @@ Pokud chcete investovat do umělé inteligence jinak než přes výrobce čipů 
 
 Americká IonQ patří k nejznámějším firmám, které vyvíjejí **kvantové počítače**. Ty počítají jinak než běžné počítače a v budoucnu by mohly řešit úlohy, na které dnešní technika nestačí, například při vývoji léků nebo nových materiálů. IonQ k výpočtům využívá **zachycené ionty**, tedy elektricky nabité atomy držené na místě elektromagnetickým polem. Firma vznikla v roce 2015, sídlí v americkém Marylandu a své počítače nabízí přímo zákazníkům i přes cloudové platformy velkých technologických firem. Akvizicemi se rozšířila i do kvantových sítí, senzorů a kybernetické bezpečnosti a koupí výrobce čipů SkyWater získala vlastní výrobu.
 
-Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Zatím ale hodně investuje do vývoje a do nákupů dalších firem a je ve ztrátě. Investice do IonQ je proto **sázkou na budoucnost**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
+Tržby firmy rychle rostou: ve třetím čtvrtletí 2026 dosáhly 174 milionů dolarů, tedy víc než čtyřnásobku loňského třetího čtvrtletí. Firma ale zatím hodně investuje do vývoje a do nákupů dalších firem a je ve ztrátě. Investice do IonQ je proto **sázkou na budoucnost**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
 
 ### Footshop
 
@@ -83,7 +83,7 @@ Každý nový instrument pečlivě vybíráme. U ETF sledujeme především krit
 
 Aby se vám v rozšířené nabídce dobře hledalo, **nejpopulárnější tituly zobrazujeme na předních pozicích**.
 
-Nové instrumenty si můžete přidat do svého stávajícího Portfolia podle vás, nebo si s nimi vytvořit portfolio nové. Všechny novinky najdete také v režimu Brokerage. Díky nákupu zlomků akcií a ETF do nich **lze investovat již od 500 Kč**.
+Nové instrumenty si můžete přidat do svého stávajícího Portfolia podle vás nebo si s nimi vytvořit portfolio nové. Všechny novinky najdete také v režimu Brokerage. Díky nákupu zlomků akcií a ETF do nich **lze investovat již od 500 Kč**.
 
 ## Nenašli jste, co hledáte?
 

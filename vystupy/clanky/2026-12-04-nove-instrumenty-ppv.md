@@ -66,7 +66,7 @@ Díky ETF se můžete podílet na celém jaderném odvětví, aniž byste vybír
 
 ### Vertiv
 
-Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký Vertiv. Vyrábí systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
+Každé datové centrum potřebuje spolehlivý přívod elektřiny, záložní zdroje a hlavně chlazení. A právě to dodává americký Vertiv. Vyrábí **systémy napájení a chlazení pro datová centra, telekomunikační sítě a průmysl**, včetně **kapalinového chlazení serverů s výkonnými AI čipy**, které se běžným vzduchem uchladit nedají. Firma vznikla v roce 2016 odštěpením od koncernu Emerson Electric a sídlí v americkém Ohiu.
 
 Výstavba datových center pro umělou inteligenci se Vertivu výrazně propisuje do výsledků. Ve třetím čtvrtletí 2026 utržil 4,3 miliardy dolarů, o 61 % víc než o rok dříve, a provozní zisk vzrostl ještě rychleji, o 90 % na 984 milionů dolarů.
 
@@ -90,7 +90,7 @@ Footshop tak může oslovit investory, kteří hledají českou firmu s rostouc�
 
 ## Více možností, stejná kvalita
 
-Každý nový instrument pečlivě vybíráme. U **ETF** sledujeme především kritéria **likvidity, velikosti fondu, nákladovosti, objemu obchodů i kvality sledování podkladového indexu**.
+Každý nový instrument pečlivě vybíráme. U ETF sledujeme především kritéria **likvidity, velikosti fondu, nákladovosti, objemu obchodů i kvality sledování podkladového indexu**.
 
 Aby se vám v rozšířené nabídce dobře hledalo, **nejpopulárnější tituly zobrazujeme na předních pozicích**.
 

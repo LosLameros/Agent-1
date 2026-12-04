@@ -21,6 +21,7 @@ Než začneš psát, přečti si celý příslušný prompt a postupuj podle ně
 
 - Typ 1: `vystupy/clanky/2026-11-18-nvidia-vysledky-3q-fy27.md`
 - Typ 2, nový tematický balíček nebo strategie v Portfoliu podle vás: `examples/clanky/2026-11-ceske-dividendy-finalni-verze.md` (finální verze článku České dividendy schválená redakcí a seznam změn oproti návrhu agenta). Článek o dalším balíčku nebo strategii stav stejně: tučný perex, složení hned na začátku, výběr a váhy, výnos s číslem v nadpisu, připravovaná funkce, srovnání se stávající nabídkou, založení a upozornění. K titulku vždy nabídni 5 atraktivnějších variant.
+- Typ 2, sada nových instrumentů (ETF a akcie přidané do nabídky): `examples/clanky/2026-12-nove-instrumenty-finalni-verze.md` (finální verze článku z prosince 2026 a seznam změn autora). Postupuj podle kapitoly „VZOR: ČLÁNEK O SADĚ NOVÝCH INSTRUMENTŮ“ v `prompts/clanky-portu-nova-nabidka.md`, zvlášť podle pravidel o tučném písmu, střídání závěrů sekcí a o tom, co se na konec nepíše.
 
 ## 3. Co autor opakovaně opravoval
 

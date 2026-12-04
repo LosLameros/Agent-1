@@ -6,6 +6,8 @@ Pro běžné články o trzích, firmách a ekonomice (typ 1) platí `prompts/cl
 
 **Vzor pro nový tematický balíček nebo investiční strategii v Portfoliu podle vás:** `examples/clanky/2026-11-ceske-dividendy-finalni-verze.md` – finální, redakcí schválená verze článku o balíčku České dividendy a seznam toho, co redakce změnila oproti návrhu agenta. Než začneš psát, přečti si ho celý. Článek o dalším balíčku nebo strategii má vypadat podobně (stavba níže v kapitole VZOR).
 
+**Vzor pro sadu nových instrumentů (ETF a akcie přidané do nabídky):** `examples/clanky/2026-12-nove-instrumenty-finalni-verze.md` – finální verze článku z prosince 2026 a seznam změn, které autor oproti návrhům agenta udělal. Přečti si ho celý, stavba je níže v kapitole VZOR: ČLÁNEK O SADĚ NOVÝCH INSTRUMENTŮ.
+
 ## VSTUPNÍ PROMĚNNÉ (vyplň před spuštěním)
 
 - **NOVINKA:** [co přibylo – název instrumentu, tematického balíčku nebo funkce]
@@ -65,6 +67,56 @@ Podle finální verze článku o balíčku České dividendy (listopad 2026). Pl
 **Co ve finální verzi není a nepiš to:** detailní kritéria spolehlivosti (počet let, výplatní poměr), limity podle objemu obchodů, odhady dividend na další roky a pokrytí analytiky, historické epizody (rok 2020), konkrétní částky dividend na akcii, odstavec „Proč se váhy liší“, zvažované varianty, interní podmínky návrhu, poznámky pro autora v textu, standardní blok upozornění. Pokud je máš z podkladů, dej je do poznámek pro autora v odpovědi.
 
 **Mezititulky** jsou krátké a říkají čtenáři, co z toho má: počet a výhoda („Devět známých firem v jedné investici“), číslo („Více než 4 % na dividendách“), novinka („Brzy: …“), otázka ke srovnání („Vyplácet, nebo reinvestovat?“), výzva („Založte si … během chvilky“).
+
+## VZOR: ČLÁNEK O SADĚ NOVÝCH INSTRUMENTŮ (ETF A AKCIE)
+
+Podle finální verze článku z prosince 2026 (16 nových instrumentů v Portfoliích podle vás, z toho detailněji 2 ETF a 2 akcie, plus akcie jen v režimu Brokerage). Platí pro každý další článek, který oznamuje větší počet nových ETF a akcií. Kostra odpovídá článku „Rozšiřujeme nabídku Portfolií podle vás: vyberte si ze 187 nových ETF a akcií“ (25. 6. 2026), vzor vzhledu i tučného písma je ten.
+
+**Co od autora potřebuješ (zeptej se, pokud chybí):**
+- Seznam nových instrumentů (obvykle Excel z CRM: název, ticker, ISIN, TER, popis v češtině, jestli je ETF nebo akcie, jestli je jen v Brokerage). Z Excelu čti sloupce Name, Short Name, Ticker, TER, Description a příznak, kde je instrument dostupný.
+- **Které instrumenty popsat podrobněji** (obvykle 2–4, nejdelší sekce je „hlavní“ novinka). Ostatní jsou jen v přehledu.
+- U ETF, které se překrývá se stávajícím (jako VGLA × VWCE), podklad od produktového týmu (tabulka rozdílů, často printscreen z Notionu). Do článku patří stejná tabulka i závěr, komu který instrument dává smysl. Čísla z tabulky ověř (TER, pokrytí, počet firem, datum spuštění).
+- Odkaz na odpověď, kde se píše o minimální investici (500 Kč) a odkaz na seznam instrumentů. Minimum ověř, vzor ho přebíral z článku z června 2026.
+
+**Stavba (zhruba 1 500–2 000 slov včetně tabulky):**
+
+1. **Titulek:** „Rozšiřujeme nabídku Portfolií podle vás: N nových ETF a akcií + čím jsou zajímavé“. Počet N jsou jen instrumenty v Portfoliích podle vás. Autorovi nabídni 5 atraktivnějších variant.
+2. **Perex bez tučného písma, 4 věty:** že sledujeme tipy a dění na trzích, kolik instrumentů přibylo (kolik ETF a kolik akcií), co v nabídce přibylo nejvíc (např. dluhopisy) a která novinka si zaslouží největší pozornost a proč (např. levnější globální ETF).
+3. **H2 „Do čeho můžete nově investovat?“** – souvislý text bez odrážek, jedna věta úvodem, pak odstavce podle druhu (dluhopisy, akcie, jednotlivé firmy, instrument jen v Brokerage). **Tučně jsou tady názvy kategorií a firem**, ať se čtenář v seznamu zorientuje. Dluhopisová ETF zahrnutá do přehledu vysvětli jednou větou: že jsou měnově zajištěná do eur, takže pohyb dolaru jejich hodnotu neovlivňuje (pokud v CRM mají příznak EUR hedged / „vnitřně měnově zajištěný do EUR“).
+4. **H2 „N novinek, které stojí za pozornost“** a pod ní jedna věta („Z nových instrumentů jsme vybrali …“). N je počet popsaných sekcí včetně případné akcie jen v Brokerage. Pak H3 pro každý popsaný instrument:
+   - ETF: „Kategorie (index) – celý název fondu“ (např. „Globální akcie (FTSE Global All-Cap) – Vanguard FTSE Global All-Cap UCITS ETF“).
+   - Akcie: jen název firmy („Vertiv“).
+5. **Hlavní ETF je nejdelší sekce:** co kopíruje, kolik firem a jaké pokrytí trhu, největší země a jména, jak fond funguje (nekupuje všechno, dividendy znovu investuje), od kdy se obchoduje, TER. Pak **mezititulek jako samostatný tučný řádek** „Jaký je rozdíl oproti X?“, odstavec úvodem, **tabulka rozdílů** (Index, velikost firem, počet firem, pokrytí, poplatek, dividendy, měnové zajištění, na trhu od; sloupce = srovnávané fondy, hlavička tučně), pod ní odstavec o tom, proč se výkonnost téměř neliší (překryv, váha malých firem) a o rozdílu v poplatku vyjádřeném v korunách na 100 000 Kč, a odstavec „držet obě nedává smysl“ + komu se nový hodí a co zvážit při přechodu (daň ze zisku, pokud ETF nedržíte alespoň tři roky). Tabulka je vedle textu, ne místo něj.
+6. **Tematické ETF (např. uran):** jeden odstavec o tom, proč se téma řeší (bez spekulace), jeden o složení (celý řetězec, největší váha, pár známých firem), jeden závěr: co čtenář získá a že jde o tematickou a koncentrovanou investici + TER.
+7. **Jednotlivá akcie (Vertiv, IonQ, Footshop):** tři odstavce:
+   - čím se firma živí a odkud je (rok vzniku, sídlo, u obtížného oboru vysvětli, co to je),
+   - poslední výsledky: období, srovnání s loňskem, jedna věta o tom, co je za růstem; u firmy, která prodělává, napiš to a vysvětli, proč je čistý zisk jiný než provozní výsledek,
+   - závěr: pro koho je firma zajímavá a hlavní riziko.
+8. **Instrument jen v Brokerage** je v článku jako ostatní popsané firmy, jen se v textu řekne „Akcie X najdete v režimu Brokerage.“ (ne „v Portu Brokerage“, bez věty, že v Portfoliu podle vás není). V přehledu: „V režimu Brokerage nově najdete i českou akcii **X**, …“. Do počtu v titulku se nezapočítává.
+9. **H2 „Více možností, stejná kvalita“:** kritéria výběru ETF (likvidita, velikost fondu, nákladovost, objem obchodů, kvalita sledování indexu), že nejpopulárnější tituly jsou na předních pozicích, že se nové instrumenty dají přidat do stávajícího Portfolia nebo vytvořit nové a že díky nákupu zlomků lze investovat již od 500 Kč.
+10. **H2 „Nenašli jste, co hledáte?“:** jeden odstavec (nabídku rozšiřujeme, dejte nám vědět, vaše tipy procházíme, abychom vám mohli udělat radost zase příště) a odkaz „Přidat instrument na seznam přání“ (https://forms.gle/oE6ckZf3PHiYG9Yy6).
+11. **Nepiš na konec** blok „Na co si dát po přečtení tohoto článku pozor?“ ani tlačítko „Prozkoumat nabídku“ s výzvou „Investujte podle svých představ“. Přidává je WordPress.
+
+**Tučné písmo v tomto typu článku (autor to opakovaně opravoval):**
+- Tučně jsou **názvy kategorií a firem jen v přehledu** „Do čeho můžete nově investovat?“.
+- V sekci o jedné firmě **název té firmy tučně není** (pod nadpisem „Vertiv“ se slovo Vertiv nebolduje).
+- Tučně jsou: **čím se firma živí** (kapalinové chlazení serverů, kvantové počítače, tenisky a streetwear), **hlavní rozdíl nebo výhoda** (pokrytí trhu, TER, překryv), **hlavní riziko** (závislost na investicích do datových center, velmi riziková investice, tematická a koncentrovaná investice, malá firma), **kde instrument najdu** (v režimu Brokerage), **kritéria výběru ETF** a **500 Kč**.
+- Tučně **nejsou hospodářská čísla** (tržby, zisk, růst v %, hodnota firmy), obecné slovo „ETF“ ani celé věty. Samotné číslo čtenáři nic neřekne.
+- Perex není tučně.
+
+**Aby text nevypadal jako psaný AI:**
+- Závěry sekcí o jednotlivých firmách nesmí mít stejné otevření. Šablony „X tak může oslovit investory, kteří…“, „X tak může být zajímavý pro investory…“, „Pro investory tak X představuje…“ a „Pokud chcete…“ použij každou nejvýš jednou za článek a nikdy ve dvou sekcích za sebou. Střídej: podmínka („Pokud chcete…“), oslovení čtenáře („tak může oslovit investory, kteří…“), upozornění na riziko („S kvantovými počítači je to zatím sázka na budoucnost…“), konstatování („Díky ETF se můžete podílet na…“). Věta o tom, pro koho je firma zajímavá, ale u každé nemá zcela chybět.
+- Nepoužívej „Jde ale o…“ u víc než jedné firmy.
+- Po dopsání projdi všechny odstavce za sebou a zkontroluj, že žádné dva nezačínají stejně a že se neopakuje stejná šablona závěru.
+
+**Data o firmách:**
+- U amerických akcií bez výjimky čísla z nástroje Portfolio (výkazy SEC) a výpočty (růst, poměry) přes `calculate`. Čísla nepiš z paměti. U českých firem a ETF čísla z pse.cz, webu emitenta a z tiskových zpráv firmy, vždy s obdobím a datem.
+- **Tržby nejsou zisk:** „utržil“, ne „vydělal“. Provozní zisk, čistý zisk a EBITDA nezaměňuj. Pokud firma vykazuje čistý zisk díky účetním položkám, napiš to.
+- U každého čísla uveď období („ve třetím čtvrtletí 2026“, „za prvních devět měsíců roku 2026“) a srovnání s loňskem.
+- U ETF TER, počet firem, pokrytí trhu a datum spuštění ověř u emitenta (Vanguard, VanEck, iShares). Pokud se zdroje rozcházejí (např. počet firem ve fondu a v indexu), napiš zaokrouhlený údaj a rozpor uveď v poznámkách pro autora.
+- Nové ETF nemá historii, nepiš žádnou výkonnost.
+
+**Formát při zápisu do Google Docs:** H1 titulek (bez „Návrhy titulku“, „Perex“, „Článek“), H2 sekce, H3 popsané instrumenty, mezititulek v ETF sekci jako obyčejný odstavec s tučným textem, tabulka s tučnou hlavičkou, mezera 12 pt pod odstavci. Před každou úpravou dokument přečti a změny autora (zejména tučné písmo a vyškrtnuté věty) zachovej.
 
 ## PODKLAD A ČÍSLA
 
@@ -155,7 +207,7 @@ Pravidlo „maximálně jedna zmínka produktu“ z typu 1 tady neplatí: produk
 1. Žádné upozornění na začátku textu článku (např. „návrh k internímu schválení“). Že je novinka zatím interní návrh nebo že chybí údaje ([DOPLNIT] / [OVĚŘIT]), napiš do poznámek pro autora a do odpovědi, ne do článku.
 2. 3 návrhy titulku.
 3. Perex.
-4. Hotový článek s mezititulky a tabulkami (standardní blok upozornění jen na žádost autora).
+4. Hotový článek s mezititulky a tabulkami (bez bloku upozornění na konci, ten přidává WordPress).
 5. Poznámky pro autora (v odpovědi nebo pod čarou, nikdy uvnitř textu článku):
    - co doplnit před publikací (datum, poplatky, minimum, postup v aplikaci),
    - rozpory v podkladech, které jsi nepřevzal, a proč,
@@ -179,4 +231,8 @@ Při ukládání do Google Docs dej mezi odstavce mezeru (zhruba 12 pt pod odsta
 - [ ] Nejsou v článku interní informace z podkladů?
 - [ ] Je uvedeno, kde novinku najdu a za kolik (nebo [DOPLNIT])?
 - [ ] Začíná každý odstavec větou do 8 slov, bez trpného rodu a zakázaných obratů?
+- [ ] U článku o sadě instrumentů: odpovídá stavba vzoru `examples/clanky/2026-12-nove-instrumenty-finalni-verze.md` (přehled, N novinek, hlavní ETF s tabulkou rozdílů, tematické ETF, akcie, „Více možností“, „Nenašli jste“, bez bloku upozornění a bez tlačítka)?
+- [ ] Nejsou tučně hospodářská čísla, název firmy v její vlastní sekci ani obecné slovo „ETF“?
+- [ ] Jsou závěry sekcí o firmách každý jiný, bez opakované šablony a bez „Jde ale o…“ víckrát?
+- [ ] Jsou čísla o firmách s obdobím a srovnáním s loňskem a z ověřeného zdroje, tržby nejsou označené jako zisk?
 - [ ] Přečetl jsi po poslední úpravě celý text znovu a opravil i místa, na která tě nikdo neupozornil?

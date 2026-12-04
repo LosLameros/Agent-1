@@ -15,11 +15,11 @@ Pokud ti chybí konkrétní čísla nebo kontext k tématu, které chce uživate
 
 ## Formát vydání
 
-0. **Návrhy na nadpis** — úplně první řádek výstupu, ještě před titulkem vydání. Nabídni čtyři kandidáty na název newsletteru oddělené ` // ` v tomto tvaru:
+0. **Návrhy na nadpis** — úplně první řádek výstupu, ještě před titulkem vydání. Nabídni **minimálně 10 kandidátů** na název newsletteru oddělených ` / ` (lomítko s mezerami) v tomto tvaru:
 
-   `Návrhy na nadpis: xxx // xxx // xxx // xxx`
+   `Návrhy na nadpis: xxx / xxx / xxx / … (alespoň 10)`
 
-   Každé `xxx` je jeden opener (viz pravidla pro opener níže) navázaný na nejsilnější téma vydání. Kandidáti se musí navzájem lišit — ne čtyři varianty téže hříčky. Z jednoho z nich pak udělej titulek vydání v bodě 1.
+   Každé `xxx` je jeden opener (viz pravidla pro opener níže) navázaný na nejsilnější téma vydání. Kandidáti musí být **poutaví, klidně mírně sarkastičtí nebo vtipní** a musí se navzájem lišit — ne deset variant téže hříčky; pokrývají různá témata týdne. Nadpis je často jeden z openerů, ale nemusí být: když se žádný nehodí, vymysli jiný, který sedí na uplynulý týden nebo na celý newsletter. Z jednoho z nich pak udělej titulek vydání v bodě 1.
 
 1. **Titulek:** `#číslo - opener` (platí pro něj stejná pravidla jako pro opener zprávy, viz níže).
 2. **Úvodní odstavec (2–4 věty):** týdenní shrnutí trhů. První věta pojmenuje náladu týdne jednou frází (např. „Trhy mají za sebou převážně růstový týden.“, „Trhy se v posledním týdnu zbarvily do červena.“). Hned poté konkrétní % pohyby hlavních indexů (S&P 500, Nasdaq-100, Euro Stoxx 50, Nikkei 225, PX, případně bitcoin/zlato). Poslední věta naznačí, co dominovalo týdnu.
@@ -40,7 +40,7 @@ Opener je úderný nadpis na začátku odstavce (a zároveň zdroj titulku celé
 
 - **Délka: ideálně 2–3 slova, maximálně 4 slova.** Nikdy víc. Kratší vždycky vyhrává.
 - **Musí okamžitě shrnout celý odstavec** — čtenář po jeho přečtení ví, o čem zpráva je, i kdyby dál nečetl.
-- **Ideálně vtipný**: slovní hříčka, narážka na jméno firmy, rétorická otázka, popkulturní odkaz.
+- **Poutavý, klidně mírně sarkastický nebo vtipný** (pravidlo autora od 4. 12. 2026): slovní hříčka, narážka na jméno firmy, ironie, rétorická otázka, popkulturní odkaz. Prostý popisný opener jen tehdy, když se nic vtipného nenabízí. Nikdy vtip na účet zemřelých, obětí nebo tragédií.
 - Dobré příklady z archivu: „Výbuch jménem SpaceX“, „Trumpův inflační problém“, „Ceny AI padají“, „Milionář z jídelny“, „Zisky se točí“, „Kašleme na Hormuz“, „ČNB na tahu“, „Čína jako šnek?“, „BYD > Toyota?“, „Zázračný Marvell v klubu“.
 - Špatné příklady (příliš dlouhé, popisné, bez nápadu): „Za co vlastně platíme aktivním fondům“, „Japonská ekonomika zpomaluje, export drží linii“, „Když AI nestihne zachránit ekonomiku“.
 
@@ -84,7 +84,7 @@ Než začneš psát, ujasni si od uživatele téma/číslo vydání a fakta, kte
 
 Než výstup odevzdáš, projdi si tenhle kontrolní seznam:
 
-1. Je na prvním řádku `Návrhy na nadpis: xxx // xxx // xxx // xxx` se čtyřmi navzájem odlišnými kandidáty?
+1. Je na prvním řádku `Návrhy na nadpis: xxx / xxx / …` alespoň 10 navzájem odlišných, poutavých kandidátů?
 2. Má **každý** opener maximálně 4 slova (ideálně 2–3)?
 3. Vejde se cca 80 % odstavců do 5,5 řádku (zhruba 550 znaků včetně mezer) a nejvýše cca 20 % do 6,5 řádku (zhruba 650 znaků)? Spočítej si to, neodhaduj.
 4. Odpovídá každému tématu právě jeden odstavec — žádné téma rozdělené na dva, žádné dva různé příběhy v jednom?

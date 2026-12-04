@@ -21,7 +21,7 @@ Repozitář slouží ke psaní newsletterů pro Portu (česko-slovenská investi
 
 Vychází z analýzy 8 unikátních vydání (#443–#451, ~1300 slov/vydání). Kompletní pravidla viz system prompt agenta; shrnutí:
 
-- **Formát:** na prvním řádku `Návrhy na nadpis: xxx // xxx // xxx // xxx` (čtyři kandidáti na název vydání), pak `#číslo - opener`, pak odstavec s týdenním shrnutím trhů (nálada týdne jednou větou → konkrétní % pohyby indexů), pak 12–20 samostatných zpráv, sekce „Co nového v Portu?“ na konci, sign-off „Hezký víkend!“.
+- **Formát:** na prvním řádku `Návrhy na nadpis: xxx / xxx / …` (minimálně 10 poutavých, klidně mírně sarkastických kandidátů na název vydání oddělených lomítkem), pak `#číslo - opener`, pak odstavec s týdenním shrnutím trhů (nálada týdne jednou větou → konkrétní % pohyby indexů), pak 12–20 samostatných zpráv, sekce „Co nového v Portu?“ na konci, sign-off „Hezký víkend!“.
 - **Zprávy:** jedno téma = právě jeden odstavec (nikdy nerozdělovat ani neslučovat). Délka při pohledu na počítači v Google dokumentu: **cca 80 % odstavců maximálně 5,5 řádku (zhruba 550 znaků včetně mezer), čím kratší, tím lépe**, pokud se vejde vše důležité; **jen cca 20 % odstavců** (kde to téma potřebuje nebo je zásadní) smí mít až 6,5 řádku (zhruba 650 znaků). 700 znaků je absolutní strop, ne cíl.
 - **Opener:** úderný nadpis odstavce, ideálně 2–3 slova, **maximálně 4 slova**, ideálně vtipný (hříčka, otázka, narážka) a musí okamžitě shrnout celý odstavec.
 - **Věty:** krátké, aktivní rod (trpný rod prakticky nepoužívat), vzorec fakt/číslo → kontext/příčina → důsledek nebo odlehčený komentář.

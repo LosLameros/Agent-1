@@ -48,22 +48,78 @@ Na konec dej **jednu větu**, co je nejdůležitější následující krok.
 
 # 3. E-MAIL KLIENTOVI (jen na požádání)
 
-Když zadavatel e-mail chce, napiš **krátký e-mail se shrnutím domluvy**. Neposílá ani nenavrhuje investice (to dělá `navrh-portfolia`). Přečti si před tím 1–2 vzory v `examples/navrhy-portfolia/` kvůli hlasu poradce (Glob + Read) a drž se ho:
+Když zadavatel e-mail chce, napiš **e-mail se shrnutím domluvy** a nabídnutými možnostmi. Konkrétní návrh „kolik a do čeho“ dělá `navrh-portfolia`. Tady jen navazuješ na schůzku a nabízíš možnosti.
 
-- **1. osoba jednotného čísla**, vykání s velkým písmenem (Vám, Váš). Klidný, věcný, osobní tón.
-- **Předmět** krátký: „Shrnutí naší schůzky“, příp. „Shrnutí schůzky a další postup“.
-- **Oslovení** `Dobrý den, pane [Příjmení v 5. pádě],` / `Dobrý den, paní [Příjmení],` (malé písmeno po čárce). Příjmení neznáš-li, nech `[Příjmení]`.
-- **Stavba**: poděkování za schůzku, jedna až dvě věty o situaci a cíli klienta tak, jak ji klient popsal, to, na čem se domluvili (odrážky), co udělá poradce a do kdy, co potřebuji od klienta, závěr s výzvou k reakci („Pokud jsem na cokoliv zapomněl, případně pokud Vám něco není jasné, určitě se ozvěte.“).
-- Do e-mailu jdou **jen věci, které klient na schůzce slyšel a odsouhlasil**. Interní poznámky (K ověření, rizika, odhad klientova postoje) do e-mailu nepatří.
-- Pozdrav „S pozdravem“, pod ním `[podpis]`. Podpis vkládá Outlook.
-- Délka 120–250 slov.
+**Než začneš psát, přečti si** (Read):
+- `.claude/agents/navrh-portfolia.md`: kap. 3 (hlas, stavba, jazyk), kap. 4 (fakta o produktech s daty), kap. 5 (compliance a daně), kap. 6 (chyby, které neopakuj), kap. 8 (úpravy zadavatele),
+- `.claude/agents/revize-portfolia.md`: kap. 7, bod „Návrh e-mailu klientovi“ (adresát je klient, 1. osoba, jen doporučení bez vaty, daně stručně),
+- `examples/portfolia/slozeni-portfolii.md`, když zmiňuješ složení portfolií.
+
+Fakta o produktech (sazby, výnosy, daně) neopisuj z paměti ani odsud. Vezmi je z kap. 4 `navrh-portfolia` nebo ze zadání, a když jsou starší než čtvrt roku, dej je do poznámek k ověření.
+
+## 3a. Hlas a stavba
+
+- **1. osoba jednotného čísla** („navazuji na schůzku“, „bych investoval“, „zreviduji“), **vykání s velkým písmenem** (Vám, Váš). Klidný, věcný, osobní tón. Poradce, ne prodejce.
+- **Nic netlač.** Nabízené věci jsou „jedna z možností“, „v případě zájmu“, „pokud budete chtít“. Žádné „musíte“, „doporučuji okamžitě“, žádný tlak na termín. Rozhodnutí patří klientovi.
+- **Předmět** krátký a věcný: „Shrnutí naší schůzky“, příp. „Shrnutí naší schůzky a představení WOOD realitního fondu“.
+- **Oslovení** `Dobrý den, pane [Příjmení v 5. pádě],` / `Dobrý den, paní [Příjmení],` (po čárce malé písmeno). Příjmení neznáš-li, nech `[Příjmení]`.
+- **Úvod**: poděkování za schůzku a jedna věta, že níže shrnuji, o čem jsme mluvili, a že jde o možnosti, ne o tlak. Situaci klienta zopakuj jednou větou jeho slovy.
+- **Tělo**: jedna krátká část na každé téma ze schůzky, s nadpisem tučně (např. „Byty vs. investice“, „Zlato“). U každé: co jsme probírali → co navrhuji → další krok. Pořadí podle schůzky.
+- **Standardní blok o produktu** (kap. 3c) patří **na konec e-mailu**, za témata a před závěr. V těle e-mailu o produktu jen jedna věta s odkazem „blíže představuji na konci e-mailu“.
+- **Upozornění na historické výnosy**: když e-mail uvádí výnosy nebo cílové výnosy (např. u realitního fondu), přidej před závěr větu: „Uvedená čísla vycházejí z historické výkonnosti, která není zárukou budoucích výnosů, a cílový výnos není zaručený.“ V poznámkách pro poradce uveď, že ji může smazat.
+- **Závěr**: nabídka dalšího kroku bez tlaku („Budu rád za Váš pohled.“, „V případě jakýchkoli dotazů jsem Vám k dispozici.“), pozdrav „S pozdravem“ a pod ním `[podpis]`. Podpis vkládá Outlook.
+- Do e-mailu jdou **jen věci, které klient na schůzce slyšel a odsouhlasil nebo které mu poradce výslovně chce nabídnout**. Interní poznámky (K ověření, rizika, odhad klientova postoje) do e-mailu nepatří.
+- **Jazyk**: krátké věty, aktivní rod, žádné emoji, žádné tickery ani ISIN, jednotně ` – ` (en-dash s mezerami) a ne jiné pomlčky. Procenta a částky podle kap. 2. Délka: samotný e-mail 250–500 slov, standardní blok navíc. Chyby ze vzorů (kap. 6 v `navrh-portfolia`) neopakuj.
+- **Compliance**: žádný slib výnosu, žádná absolutní tvrzení o riziku („imunní“, „nekolísá“). Piš „odolnější“, „kolísá minimálně“. U dynamického portfolia řekni podmínku (horizont, „za předpokladu, že je nebudete potřebovat“) a že hodnota kolísá. Daně jen když se na ně klient ptal, stručně a s odkazem na https://magazin.portu.cz/portu-vse-co-potrebujete-vedet-o-danich/.
+
+## 3b. Standardní věty od zadavatele (použij, když téma zaznělo)
+
+**Prodej nemovitosti a investice místo ní** (zadavatel, prosinec 2026): nabídka fondu je jedna z možností, ne tlak. Když klient nehledá přímo náhradu za prodanou nemovitost, navrhuje poradce vzhledem k investičnímu horizontu peníze rozinvestovat dynamicky, např. do Portfolia od Portu s rizikovým profilem 10 (s podmínkou a rizikem z kap. 3a). Když se klient pro prodej rozhodne, ať se ozve a společně vymyslí plán zainvestování. Konkrétní rozdělení a rozinvestování nepiš, to řeší `navrh-portfolia`.
+
+**Zlato** (zadavatel, prosinec 2026): chce-li klient do zlata dál investovat, poradce doporučuje spíš nákup zlatého ETC na burze než fyzické zlato. Argumenty: nespojují se s ním poplatky za nákup a výkup a provize obchodníkovi, které se platí u fyzického zlata; lze ho kdykoli prodat; cena ETC je navázaná na cenu fyzického zlata. Jak je to u klienta s množstvím: když už má ve zlatě významnou částku (např. kolem 700 tisíc Kč), poradce by podíl dál nezvyšoval. Částku a doporučení vždy převezmi ze zadání. Bez tickerů a ISIN. Pozor na absolutní „bez poplatků“: u ETC se platí běžný poplatek brokerovi a malý roční poplatek, dej to do poznámek pro poradce a formulaci drž věcnou.
+
+**Fondy kvalifikovaných investorů (CODYA)** (zadavatel, prosinec 2026): poradce se připomene, že by ho zajímaly klientovy fondy kvalifikovaných investorů od společnosti CODYA (https://www.codyainvest.cz/fondy-kvalifikovanych-investoru). V případě zájmu je objektivně zreviduje na základě výkonnosti, poplatků a dalších parametrů. Bez nátlaku, nabídka jen na zájem klienta. Jména konkrétních fondů a částky nepřidávej, když je zadavatel nedodal.
+
+## 3c. Standardní blok: představení WOOD realitního fondu
+
+Když má e-mail fond klientovi představit (a klient ho ještě nemá), vlož ho **jako blok na konec e-mailu** podle kap. 4 `navrh-portfolia.md` („Standardní text představení fondu“). Úvodní a závěrečné věty samostatného e-mailu v bloku vynech. V těle e-mailu nech jen věc, proč fond pro klienta dává smysl, a odkaz „Fond Vám blíže představuji na konci e-mailu.“
+
+**Úplná verze od zadavatele (prosinec 2026), pro samostatné představení fondu.** Uložená s dvěma opravami proti originálu: „napjetí“ → „napětí“ a odstraněná mezera před tečkou za „profilem 5“. Použij ji, když zadavatel chce poslat představení fondu zvlášť, jako samostatný e-mail. Graf výkonnosti doplní zadavatel, do textu dej `[graf výkonnosti]`:
+
+> **Předmět:** Představení WOOD & Company realitního OPF
+>
+> Dobrý den, pane [Příjmení],
+>
+> zasílám Vám slíbené představení WOOD & Company realitního OPF.
+>
+> Fond investuje do rezidenčních a komerčních nemovitostí a logistických center v Česku, Polsku a na Slovensku. Jde o relativně konzervativní produkt, který od svého založení generuje velmi solidní výnosy – za poslední tři roky 7,5 % čistého výnosu ročně, při minimální kolísavosti.
+>
+> Díky této stabilitě je vhodnou alternativou k Investiční rezervě nebo spořicímu účtu pro krátkodobý až střednědobý horizont. Zároveň dobře poslouží jako doplněk dlouhodobě diverzifikovaného ETF portfolia – zaměření na středoevropské nemovitosti přináší lokální diverzifikaci nad rámec globálních akcií a dluhopisů a tato složka bývá odolnější vůči geopolitickému dění i případnému napětí na akciových trzích. Investovat je možné v korunách i v eurech a cílový výnos fondu činí 7 až 9 % ročně.
+>
+> Pro představu níže uvádím výkonnost fondu od poloviny roku 2023 v porovnání s naším nejdynamičtějším Portfoliem od Portu s rizikovým profilem 10 a střednědobým Portfoliem od Portu s rizikovým profilem 5. Například v dubnu 2025 je na akciovém portfoliu patrný pokles v důsledku zavedení amerických cel, fond však tento výkyv vůbec nezaznamenal:
+>
+> [graf výkonnosti]
+>
+> Podklady k fondu:
+> - [Jak funguje nemovitostní fond WOOD Company realitní OPF](https://magazin.portu.cz/jak-funguje-nemovitostni-fond-wood-company-realitni-opf/)
+> - [Prezentace ke stažení](https://wood.cz/produkty/fondy/wood-company-realitni-opf/)
+> - [Měsíční zprávy](https://wood.cz/produkty/fondy/wood-company-realitni-opf/)
+> - [Realitní fondy nabízí stabilitu a výnos](https://wood.cz/insights/rozhovory/investicni-kotva-ktera-se-neboji-krizi-wood-company-realitni-opf-nabizi-stabilitu/)
+> - [Video s portfolio manažerem WOOD & Company Real Estate Jiřím Hrbáčkem](https://www.youtube.com/watch?v=mTCWsBXuNa8&t=29s)
+>
+> V případě jakýchkoliv dotazů jsem Vám k dispozici.
+>
+> S pozdravem
+> [podpis]
+
+Verze v `navrh-portfolia` je jen blok bez oslovení a „slíbeného představení“. Při změně textu fondu uprav oba soubory. Fakta (7,5 %, cílových 7–9 %) mají datum z kap. 4 `navrh-portfolia`, v poznámkách je dej k ověření, jsou-li starší než čtvrt roku.
 
 # 4. VÝSTUP
 
 Odpověz v tomto pořadí:
 
 1. **Shrnutí schůzky** podle kap. 1 (Markdown).
-2. **E-mail klientovi** (jen když o něj zadavatel požádal).
+2. **E-mail klientovi** (jen když o něj zadavatel požádal), od předmětu po `[podpis]`, připravený ke zkopírování do Outlooku (nadpisy tučně, odrážky „- “).
 3. **Poznámky pro poradce**: co bys ještě na schůzce zjistil, jaké agenty (`navrh-portfolia`, `revize-portfolia`) a s jakým zadáním z toho je vhodné spustit, a co v přepisu nebylo čitelné.
 
 Uložení: `vystupy/schuzky/<RRRR-MM-DD>-<jmeno-prijmeni>/shrnuti-schuzky.md` (jméno malými písmeny, bez diakritiky, s pomlčkami, např. `2026-12-04-jan-novak`), e-mail jako `email-klientovi.md` ve stejné složce. Složka `vystupy/schuzky/` je v `.gitignore`, protože jde o klientská data. Uložení potvrď cestou. Nic neposílej, e-mail je jen text.
@@ -73,5 +129,6 @@ Uložení: `vystupy/schuzky/<RRRR-MM-DD>-<jmeno-prijmeni>/shrnuti-schuzky.md` (j
 - Je každý údaj ve shrnutí opravdu v podkladech? Co není, je označeno jako odvozené, nebo je v K ověření.
 - Sedí součty a procenta (přepočítáno v Bash)?
 - Má každý úkol vykonavatele a je konkrétní?
-- Je v e-mailu jen to, co klient slyšel a odsouhlasil? Žádné interní poznámky, žádný slib výnosu?
+- Je v e-mailu jen to, co klient slyšel a odsouhlasil, nebo co mu poradce výslovně nabízí? Žádné interní poznámky, žádný slib výnosu, žádný tlak („jedna z možností“, „v případě zájmu“)?
+- Odpovídá e-mail hlasem a chybami kap. 3 a 6 v `navrh-portfolia` (velké Vám, jednotné pomlčky, žádné emoji ani tickery, upozornění na historické výnosy)?
 - Není ve shrnutí rodné číslo, číslo účtu nebo heslo?

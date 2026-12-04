@@ -11,7 +11,7 @@
 
 ## Perex
 
-Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů. Největší pozornost si podle nás zaslouží nové globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek.
+Průběžně sledujeme vaše tipy i dění na trzích a podle nich rozšiřujeme nabídku Portfolií podle vás. Tentokrát přidáváme 16 nových instrumentů: 14 ETF a 2 americké akcie. Do Portu Brokerage navíc přibyla česká akcie Footshop. Nejvíc novinek je mezi dluhopisy, přibyly ale i britské akcie, jaderná energetika nebo firmy, které těží z rozvoje umělé inteligence a kvantových počítačů. Největší pozornost si podle nás zaslouží nové globální ETF od Vanguardu, které pokrývá ještě větší část světového trhu než oblíbené VWCE, a to za poloviční poplatek.
 
 ## Článek
 
@@ -25,11 +25,11 @@ Nově můžete investovat do **100 největších firem londýnské burzy** (inde
 
 Do nabídky jsme zařadili dvě americké firmy spojené s technologiemi budoucnosti: **Vertiv**, který dodává napájení a chlazení pro datová centra, a **IonQ**, která vyvíjí kvantové počítače.
 
-Novou českou akcií v nabídce je **Footshop**, pražský prodejce tenisek, streetwearového oblečení a doplňků. Vznikl v roce 2012 jako e-shop s teniskami, dnes provozuje e-shopy Footshop a Queens a kamenné prodejny v několika evropských metropolích. Za prvních devět měsíců roku 2026 utržil 1,5 miliardy korun, o 12 % víc než o rok dříve. Jeho akcie se obchodují na pražské burze a najdete je **jen v Portu Brokerage**, do Portfolia podle vás si je přidat nemůžete.
+Mimo Portfolia podle vás jsme do Portu Brokerage přidali i českou akcii **Footshop**, prodejce tenisek a streetwearového oblečení.
 
-## 4 novinky, které stojí za pozornost
+## 5 novinek, které stojí za pozornost
 
-Ze 16 nových instrumentů jsme vybrali čtyři, které podle nás stojí za bližší představení.
+Z nových instrumentů jsme vybrali pět, které podle nás stojí za bližší představení.
 
 ### Globální akcie (FTSE Global All-Cap) – Vanguard FTSE Global All-Cap UCITS ETF
 
@@ -80,6 +80,14 @@ Tržby IonQ rychle rostou. Ve třetím čtvrtletí 2026 dosáhly **174 milionů 
 
 IonQ tak může oslovit investory, kteří chtějí mít v portfoliu menší sázku na kvantové technologie. Jde ale o **velmi rizikovou investici**: technologie je teprve ve vývoji, není jisté, kdy a jak se prosadí, a cena akcie výrazně kolísá.
 
+### Footshop
+
+Pražský **Footshop** prodává tenisky, streetwearové oblečení a doplňky. Začínal v roce 2012 jako e-shop s teniskami. Dnes ho tvoří dva e-shopy, Footshop a Queens, a kamenné prodejny v Praze, Bratislavě, Budapešti a Bukurešti. **Víc než tři čtvrtiny tržeb** mu přinášejí zahraniční trhy.
+
+Firma dál roste. Za prvních devět měsíců roku 2026 utržila **1,5 miliardy korun, o 12 % víc** než o rok dříve. Stejným tempem vzrostl i provozní zisk před odpisy (EBITDA) na 116 milionů korun. V Praze navíc spustila robotický sklad, který už funguje v běžném provozu.
+
+Footshop tak může oslovit investory, kteří chtějí mít v portfoliu českou firmu, jejíž tržby rostou. Jde ale o **malou firmu**: na pražské burze má hodnotu zhruba 800 milionů korun (k 4. 12. 2026) a cena akcií takto malých firem bývá kolísavější. Akcie Footshopu **najdete jen v Portu Brokerage**, do Portfolia podle vás si je přidat nemůžete.
+
 ## Více možností, stejná kvalita
 
 Každý nový instrument pečlivě vybíráme. U **ETF** sledujeme především kritéria **likvidity, velikosti fondu, nákladovosti, objemu obchodů i kvality sledování podkladového indexu**.
@@ -118,4 +126,4 @@ Nabídku budeme rozšiřovat i dál. Pokud vám v ní chybí konkrétní ETF neb
 - Vertiv (10-Q za 3Q 2026, SEC): tržby 4 312,8 mil. USD vs. 2 675,8 mil. (+61,2 %), provozní zisk 983,8 vs. 516,7 mil. (+90,4 %).
 - IonQ (10-Q za 3Q 2026, SEC): tržby 173,8 mil. USD vs. 39,9 mil. (4,36×, +336 %), provozní ztráta 433,1 mil. USD; vykázaný čistý zisk 564 mil. USD hlavně z přecenění warrantů a daňových položek.
 - K ověření: minimální investice 500 Kč (převzato z článku z června 2026), název VWCE v aplikaci „Globální akcie (FTSE All World)“, odkaz na investiční dotazník (https://www.portu.cz/registrace).
-- Footshop (jen Portu Brokerage): pražská burza, Standard Market, obchodování od 9. 5. 2022 (pse.cz); založen 2012, e-shopy Footshop a Queens, prodejny Praha, Bratislava, Budapešť, Bukurešť (+ Varšava, Paříž podle CzechCrunch); 9M 2026 čisté tržby 1 536 mil. Kč, +12 % (výsledky 10. 11. 2026, fxstreet.cz). Ověřit přesný název produktu „Portu Brokerage“.
+- Footshop (jen Portu Brokerage): pražská burza, Standard Market, obchodování od 9. 5. 2022 (pse.cz); založen 2012, e-shopy Footshop a Queens, prodejny Praha, Bratislava, Budapešť, Bukurešť (+ Varšava, Paříž podle CzechCrunch); 9M 2026 čisté tržby 1 536 mil. Kč, +12 % (výsledky 10. 11. 2026, fxstreet.cz). 9M 2026 EBITDA 116 mil. Kč (+12 %); robotický sklad v Praze (CzechCrunch 3/2026, provoz podle výsledků 9M); tržní kapitalizace 801,41 mil. Kč a víc než 3/4 tržeb ze zahraničí (pse.cz 4. 12. 2026, CzechCrunch). Ověřit přesný název produktu „Portu Brokerage“.

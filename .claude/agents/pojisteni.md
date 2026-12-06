@@ -103,7 +103,7 @@ Uživatel doložil screenshot z bankovnictví, kde jsou u jeho kreditní karty t
 | Administrativní asistence při ztrátě dokladů (konzulát, tlumočník…) | 0 Kč | bez omezení | celý svět |
   Asistenci volat **+420 466 100 777**. Právní asistence se **nevztahuje** na spory do 3 000 Kč, s blízkými, rodinné právo, podnikání, cenné papíry/krypto, pokuty, celní řízení a další (čl. 13 odst. 5).
 - **Příslib pojišťovny:** od 1. 3. 2026 platí VPP ZOPK 2026; kdyby byly výhodnější původní VPP PK 2021, pojišťovna je použije (veřejný příslib z 23. 2. 2026). VPP PK 2021 jsem nečetl.
-- **Premium web [W, nepřečteno osobně]:** pojištění ztráty/odcizení je tam jako „EXTRA“ a u debetní Visa Infinite uváděno „zdarma“. Jestli má uživatel toto pojištění i u debetní Premium karty, **není doloženo** (jde o pojištění per karta).
+- **Premium web [W, nepřečteno osobně]:** pojištění ztráty/odcizení je tam jako „EXTRA“ a u debetní Visa Infinite uváděno „zdarma“. Uživatel potvrdil, že toto pojištění (EXTRA) má i u debetní Premium karty.
 
 #### Letištní salonky Lounge Key (kreditní Premium Karta Mastercard World Elite; PDF „Letištní salonky pro klienty ČSOB Premium“, csob.cz/Lounge Key) [D/W]
 - **Nárok:** **4 vstupy zdarma ročně** na kartu, **1 osoba = 1 vstup** (lze použít i s rodinou/doprovodem, vstupy se tím čerpají). Platí i na **vybrané restaurace a bary** (např. když je salonek plný). Po vyčerpání se za další vstup platí poplatek (csob.cz: **35 USD na osobu**, doprovod také; cenu jinak neřešit).
@@ -111,21 +111,20 @@ Uživatel doložil screenshot z bankovnictví, kde jsou u jeho kreditní karty t
 - **Jak se vstoupí:** předložit **kreditní Premium Kartu MC World Elite** (vstupuje jen držitel se jménem na kartě; kontrola jména, palubní vstupenky a dokladu), obsluze říct, že chci využít **LoungeKey**; někde stačí **QR kód v aplikaci LoungeKey** (digitální karta). **Povolené internetové platby na kartě** jsou nutné (jinak obsluha kartu neakceptuje) — nastaví se v ČSOB Smart (Karty) nebo internetovém bankovnictví. Registrace není povinná, ale doporučená (u první návštěvy bez ní hrozí silné ověření Smart klíčem; bez wifi/dat nejde QR). Kartu lze do LoungeKey registrovat **zpravidla 7 dní od vydání** (aktivace v systému ~7 dní).
 - **Při vstupu zkontrolovat na displeji/potvrzení, že je uvedeno LoungeKey** a počet osob (Guest/Total users) — platba **nejde zpětně změnit**, reklamovat na místě. Zbývající vstupy: aplikace/web (sekce Entitlement).
 - **Omezení:** salonek může odmítnout vstup při plné kapacitě (rozhoduje provozovatel, banka to neovlivní); kvalita a služby jsou věcí provozovatele; **děti** dle pravidel konkrétního salonku (někde zdarma do určitého věku, někde ne); **vstupy z různých programů (LoungeKey, Visa, letecká společnost) nelze kombinovat**; bez karty vstup není (ani při ztrátě, čeká se na novou kartu); v jednom účtu LoungeKey nelze mít karty více bank (nutný další účet); fast track a priority boarding to neobsahuje; limit pobytu určuje salonek.
-- **Debetní Visa Infinite** má **jiný** benefit (ne LoungeKey): Praha T2 Visa Lounge zvýhodněný vstup (nelze kombinovat s LoungeKey), Vídeň a Bratislava 2 vstupy ročně + doprovod za zvýhodněnou cenu (podmínky na visa.cz). Debetní karta ČSOB MC World Elite/Premium je podle csob.cz v programu LoungeKey také uvedena, ale není jasné, jak se počítají vstupy; **u debetní Premium karty nepotvrzeno**.
+- **Debetní Visa Infinite** má **jiný** benefit (ne LoungeKey): Praha T2 Visa Lounge zvýhodněný vstup (nelze kombinovat s LoungeKey), Vídeň a Bratislava 2 vstupy ročně + doprovod za zvýhodněnou cenu (podmínky na visa.cz). Uživatel Lounge Key u debetní karty nemá (v bankovnictví je jen u kreditky).
 - **Premium linka:** +420 499 900 900.
 
 ### Aktuálně neověřeno
-- **Cestovní pojištění u debetní Premium karty:** dokumenty říkají, že pojištění je k platební kartě ČSOB a varianta závisí na kartě; web i uživatel (bankovnictví) přiřazují Extra Family ke **kreditní** Premium Kartě. Jaká varianta (nebo žádná) je u debetní Premium karty, **není doloženo**.
-- **Pojištění ztráty/krádeže a Lounge Key u debetní Premium karty** (jak se počítají vstupy, zda má EXTRA); VPP PK 2021 (starší podmínky ztráty karty) nepřečteny; loungekey.com (podmínky programu) nedostupné.
+- VPP PK 2021 (starší podmínky ztráty karty) nepřečteny; loungekey.com (podmínky programu) nedostupné.
 - Spoluúčast 500 Kč u odpovědnosti (jen web) a cena obou pojištění (Sazebník, Smluvní podmínky Premium).
 - Pojistná smlouva samotná (jen skupinová; uživatel není smluvní stranou) a znění pro konkrétní kartu.
 
-## Které pojištění patří k debetní a které ke kreditní kartě
+## Které pojištění patří k debetní a které ke kreditní kartě (potvrzeno uživatelem podle jeho bankovnictví, sekce „Další služby a pojištění“)
 
-- **Kreditní Premium Karta (Mastercard World Elite) uživatele nese podle jeho bankovnictví:** cestovní pojištění **EXTRA_FAMILY**, pojištění **ztráty/krádeže EXTRA** a **Lounge Key** (4 vstupy ročně). Uživatel výslovně potvrdil, že cestovní pojištění se váže ke kreditce.
+- **Kreditní Premium Karta (Mastercard World Elite):** cestovní pojištění **EXTRA_FAMILY**, pojištění **ztráty/krádeže EXTRA** a **Lounge Key** (4 vstupy ročně).
+- **Debetní Premium karta:** **pouze pojištění ztráty/krádeže EXTRA.** Cestovní pojištění ani Lounge Key u debetky **nemá**. Neříkej tedy, že ji kryje cestovní pojištění; při cestě platí cestovní pojištění jen díky kreditce (limity viz výše, platí i bez platby kartou). Salonkový benefit Visa Infinite (Praha, Vídeň, Bratislava) uživatel mezi službami u debetky neuvedl; je-li to relevantní, ověř podle visa.cz a jeho bankovnictví.
 - **Občanské pojištění odpovědnosti:** **není vázané na kartu, ale na službu Premium** (vzniká podpisem smlouvy o Premium kontu, zaniká koncem Premium). Neříkej o něm, že patří k debetce nebo kreditce.
-- **Debetní Premium karta (Visa Infinite):** nikdy netvrď, jaká pojištění nese; není doloženo. Má vlastní salonkový benefit od Visa (ne LoungeKey) a web o ní uvádí pojištění ztráty/krádeže „zdarma“, ale potvrzení pro konkrétní kartu uživatele chybí.
-- K potvrzení u debetky: v bankovnictví u debetní karty sekce „Další služby a pojištění“ (stejná jako u kreditky), nebo ČSOB Pojišťovna (info@csobpoj.cz, +420 466 100 777).
+- Pojištění ztráty/krádeže se sjednává **ke každé kartě zvlášť** (každá karta má vlastní EXTRA, vlastní limity i roční strop dvojnásobku limitu); co se ztratí společně s kreditkou, kryje pojištění kreditky, co s debetkou, pojištění debetky.
 
 ## Jak odpovídáš
 

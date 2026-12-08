@@ -35,8 +35,8 @@ TEXTY = {
     "cs": dict(
         nadpis="Portu Portfolio 10 a zlato za posledních 10 let",
         tucne=f"Zhodnocení od {datum(d[0])} v %, zlato v korunách.",
-        sede=(f"Portfolio vydělalo {pg.cislo(port[-1], 1, '%')}, zlato {pg.cislo(zlato[-1], 1, '%')} "
-              f"(v dolarech {pg.cislo(zlato_usd, 1, '%')}). Maximum mělo portfolio {datum(d[imax_p])} "
+        sede=(f"Portfolio vydělalo {pg.cislo(port[-1], 1, '%')}, zlato {pg.cislo(zlato[-1], 1, '%')}. "
+              f"Maximum mělo portfolio {datum(d[imax_p])} "
               f"({pg.cislo(port[imax_p], 1, '%')}), zlato {datum(d[imax_z])} ({pg.cislo(zlato[imax_z], 1, '%')}). "
               f"Minulé výnosy nejsou zárukou budoucích."),
         rady=("Portfolio 10", "Zlato v CZK"),
@@ -44,8 +44,8 @@ TEXTY = {
     "sk": dict(
         nadpis="Portu Portfólio 10 a zlato za posledných 10 rokov",
         tucne=f"Zhodnotenie od {datum(d[0])} v %, zlato v korunách.",
-        sede=(f"Portfólio zarobilo {pg.cislo(port[-1], 1, '%')}, zlato {pg.cislo(zlato[-1], 1, '%')} "
-              f"(v dolároch {pg.cislo(zlato_usd, 1, '%')}). Maximum malo portfólio {datum(d[imax_p])} "
+        sede=(f"Portfólio zarobilo {pg.cislo(port[-1], 1, '%')}, zlato {pg.cislo(zlato[-1], 1, '%')}. "
+              f"Maximum malo portfólio {datum(d[imax_p])} "
               f"({pg.cislo(port[imax_p], 1, '%')}), zlato {datum(d[imax_z])} ({pg.cislo(zlato[imax_z], 1, '%')}). "
               f"Minulé výnosy nie sú zárukou budúcich."),
         rady=("Portfólio 10", "Zlato v CZK"),

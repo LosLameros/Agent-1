@@ -1,7 +1,7 @@
 """Zlato po dekádách: nominální změna ceny v USD za 10 let (konec roku proti konci roku), 1906–2025. CZ + SK.
 
 Data: konce roků – Trading Economics (XAUUSD, denní data od 1968, poslední obchodní den roku); do roku 1971 byla cena
-zlata v USA úředně pevná (20,67 USD za unci, od 31. 1. 1934 35 USD), proto jsou dekády 1906–26 a 1936–66 nulové.
+zlata v USA určoval stát (20,67 USD za unci, od 31. 1. 1934 35 USD): skok v dekádě 1926–36 je zvýšení úřední ceny v roce 1934, dekády 1906–26 a 1936–66 jsou nulové, protože se úřední cena neměnila.
 Poslední období 2016–2025 má devět let (rok 2026 ještě neskončil). Nominální změna = bez očištění o inflaci.
 Spouštěj z kořene repozitáře: python3 vystupy/grafy/2026-12-08-zlato-po-dekadach.py
 """
@@ -25,13 +25,15 @@ VYSKA_PLOCHY = pg.GRAF_DOLNI_2RADKY - pg.GRAF_HORNI
 TEXTY = {
     "cs": ("Zlato rostlo nejvíc v 70. letech a od roku 2016",
            "Změna ceny zlata v USD za dekádu (konec roku proti konci roku).",
-           f"Do roku 1971 byla cena úředně pevná (20,67{NBSP}USD za unci, od roku 1934 35{NBSP}USD), proto nulové dekády. "
+           f"Do roku 1971 určoval cenu zlata stát: 20,67{NBSP}USD za unci, v roce 1934 ji zvýšil na 35{NBSP}USD, proto skok "
+           f"v letech 1926–36 a nuly v ostatních dekádách do roku 1966. "
            f"Od roku 2016 zdražilo zlato z {pg.cislo(od, 0)} na {pg.cislo(do, 0)}{NBSP}USD, tedy o "
            f"{pg.cislo(zmeny[-1], 0, '%')}. Poslední období má 9{NBSP}let, bez očištění o inflaci.",
            "Graf: Portu, zdroj: Trading Economics, US Treasury", ""),
     "sk": ("Zlato rástlo najviac v 70. rokoch a od roku 2016",
            "Zmena ceny zlata v USD za dekádu (koniec roka oproti koncu roka).",
-           f"Do roku 1971 bola cena úradne pevná (20,67{NBSP}USD za uncu, od roku 1934 35{NBSP}USD), preto nulové dekády. "
+           f"Do roku 1971 určoval cenu zlata štát: 20,67{NBSP}USD za uncu, v roku 1934 ju zvýšil na 35{NBSP}USD, preto skok "
+           f"v rokoch 1926–36 a nuly v ostatných dekádach do roku 1966. "
            f"Od roku 2016 zdražilo zlato z {pg.cislo(od, 0)} na {pg.cislo(do, 0)}{NBSP}USD, teda o "
            f"{pg.cislo(zmeny[-1], 0, '%')}. Posledné obdobie má 9{NBSP}rokov, bez očistenia o infláciu.",
            "Graf: Portu, zdroj: Trading Economics, US Treasury", "-sk"),

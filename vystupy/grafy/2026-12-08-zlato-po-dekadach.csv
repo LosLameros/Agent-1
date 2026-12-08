@@ -1,0 +1,13 @@
+obdobi,rok_od,rok_do,cena_od_usd,cena_do_usd,poznamka
+1906–16,1906,1916,20.67,20.67,uredne pevna cena
+1916–26,1916,1926,20.67,20.67,uredne pevna cena
+1926–36,1926,1936,20.67,35.00,zmena uredni ceny v roce 1934
+1936–46,1936,1946,35.00,35.00,uredne pevna cena
+1946–56,1946,1956,35.00,35.00,uredne pevna cena
+1956–66,1956,1966,35.00,35.00,uredne pevna cena
+1966–76,1966,1976,35.00,134.63,Trading Economics XAUUSD 31.12.1976
+1976–86,1976,1986,134.63,390.193,Trading Economics XAUUSD 31.12.1986
+1986–96,1986,1996,390.193,367.8,Trading Economics XAUUSD 31.12.1996
+1996–06,1996,2006,367.8,636.3,Trading Economics XAUUSD 29.12.2006
+2006–16,2006,2016,636.3,1151.46,Trading Economics XAUUSD 30.12.2016
+2016–25,2016,2025,1151.46,4319.82,Trading Economics XAUUSD 31.12.2025

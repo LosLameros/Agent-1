@@ -1,6 +1,6 @@
 # Monitoring zpráv pro newsletter Portu
 
-Automatická úloha běží 4× denně (8:30, 11:30, 14:30 a 17:30 pražského času). Do Google dokumentu „Newsletter Portu v2“ připisuje tipy na zprávy, o kterých by se v pátečním newsletteru dalo psát.
+Automatická úloha běží **2× denně: v 8:30 a ve 14:30 pražského času** (cíl: snížit spotřebu kreditů). Běhy v 11:30 a 17:30 se nespouštějí, nebo skončí hned větou „běh přeskočen (úspora kreditů)“ bez dotazů na zdroje a bez zápisu do dokumentu. Ve 14:30 je zároveň kontrola pátečního okna 11:00–16:00 (Slack před každým zápisem). Do Google dokumentu „Newsletter Portu v2“ připisuje tipy na zprávy, o kterých by se v pátečním newsletteru dalo psát.
 
 ## Učení z minulých vydání (čti před psaním, archivuj po zápisu)
 
@@ -123,6 +123,7 @@ V odpovědi na konci běhu vyjmenuj i to, které odstavce jsi aktualizoval a co 
 
 Úloha běží několikrát denně v dlouhé relaci, takže zbytečná práce se rychle sečte. Kvalitu odstavců to nesnižuje, jde jen o zbytečné opakování:
 
+0. **Běží jen 2× denně (8:30 a 14:30).** Každý běh dělej v úspornějším režimu: jeden kontrolní průchod TE zpráv a 3–5 hledání, nic dalšího. Ranní přehled trhů z XTB zapiš jen v běhu v 8:30.
 1. **WebSearch dělej v režimu `standard`.** Režim `extended` jen když standardní výsledek vyjde prázdný nebo zastaralý, nebo když ověřuješ klíčové číslo důležité zprávy. Na běh stačí zhruba 3–5 hledání. Nehledej znovu, co už je v kartě.
 2. **O víkendu (sobota, neděle) dělej jen běh v 8:30.** Běhy v 11:30, 14:30 a 17:30 skonči hned po kontrole dne jednou větou „víkend, běh přeskočen“ a nic nehledej. Víkendový běh v 8:30 zapíše ranní přehled trhů a případně jednu opravdu zásadní zprávu.
 3. **Nevypisuj hotové požadavky do terminálu před zápisem.** Skript (Python) ať vypíše jen potřebné indexy a délky (kde odstavec začíná a končí, kolik má znaků). Požadavky pro `update_doc` pak napiš jednou rovnou do volání. Celé JSON s textem odstavců nikdy netiskni na obrazovku zvlášť.

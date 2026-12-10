@@ -51,6 +51,6 @@ fig = pg.spojnicovy(
     format_x="%Y", interval_let=2, rozsah_x=(ZACATEK, KONEC),
     schody=(T["repo"],), popisky_konec=True,
     zdroj="Graf: Portu, zdroj: ČSÚ, ČNB",
-    nadpis=T["nadpis"],
+    nadpis=None,  # bez nadpisu v obrázku (nadpis dává web)
 )
 pg.uloz(fig, ZAKLAD + ("" if jazyk == "cs" else "-" + jazyk) + ".png")

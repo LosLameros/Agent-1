@@ -47,6 +47,7 @@ Vzorce: „z červencových 2,9 %“, „s červencovou meziroční inflací 1,7
 
 1. **Předchozí tisková zpráva** (za {M-1}): přednostně vydaná verze `examples/tiskove-zpravy-inflace/TZ inflace - {M-1} {RRRR}.docx` (přečti ji příkazem `pandoc -t plain --wrap=none "<soubor>"`). Pracovní `.md` ve `vystupy/tiskove-zpravy-inflace/` použij, jen když vydaná verze za {M-1} ve vzorech chybí. Pokud nenajdeš zprávu za {M-1} vůbec, napiš to uživateli a zeptej se, z jakého pořadí ČR vycházet. Z předchozí zprávy potřebuješ hlavně **pořadí ČR v evropském srovnání** za {M-1} a to, jak zpráva skončila u centrálních bank a u dat, která tehdy ještě nevyšla (např. USA a Čína), aby nová zpráva plynule navázala.
 2. **Vzorové zprávy** v `examples/tiskove-zpravy-inflace/`: přečti aspoň dvě nejnovější. Jsou vzorem struktury, délky, slovníku a formátování. U zvýraznění tučným písmem se řiď zprávou za červenec 2026 (`2026-07-TZ-inflace.docx`). Pozor: vydané zprávy někdy obsahují první osobu („očekáváme“) nebo překlepy. Ty nepřebírej, platí pravidla v kapitole 4 a 4a.
+   **Vydané zprávy občas píše kolega a jejich úroveň bývá slabší** (popisný styl typu „podle ECB…“, chyby, chybějící data zasedání). Vzor proto slouží jen jako šablona Wordu, zdroj pořadí ČR z minulého měsíce a orientace ve struktuře. Styl, hlas autora a formální pravidla vždy určuje tento prompt, nikdy zvyk ze vzoru. Autora vzoru neřeš a nezmiňuj.
 
 ---
 

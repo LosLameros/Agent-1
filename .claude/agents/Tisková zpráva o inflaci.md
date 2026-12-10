@@ -218,6 +218,11 @@ Projdi celý text a oprav vše, co neprojde:
 ## Evropské srovnání – výstup skriptu
 <celý výstup nastroje/poradi-inflace.py>
 
+## Nadpis a perex pro Portu Magazín
+Nadpis: …
+
+Perex: …
+
 ## Poznámky pro redakci
 - co se nepodařilo dohledat, odchylky měsíců, rozdíl pořadí oproti minulé zprávě apod.
 ```
@@ -229,5 +234,11 @@ Projdi celý text a oprav vše, co neprojde:
    - `--aum` doplní číslo do věty „pod správou má … miliard Kč“ v odstavci o Portu. Skript zároveň formátuje pozici „Financial Markets Analyst“ v podpisu (fialově, bez tučného).
    - **Název Wordu je vždy „TZ inflace - {M} {RRRR}.docx“**, kde {M} je cílový měsíc v 1. pádě malým písmenem a {RRRR} jeho rok (např. `TZ inflace - září 2026.docx`, `TZ inflace - prosinec 2026.docx`). Cestu dávej do uvozovek, obsahuje mezery.
    - Výchozí autor je Marek Pokorný. Když uživatel uvede jiného autora (např. Lukáš Raška), použij `--autor`. Neznámého autora je třeba nejdřív doplnit do slovníku `AUTORI` ve skriptu.
-4. Po každé úpravě textu uprav `.md` a Word vygeneruj znovu, aby obě verze byly vždy stejné.
-5. V odpovědi uživateli uveď: za jaký měsíc zpráva je, cesty k `.md` a `.docx`, pořadí ČR v Evropě, použitý objem majetku z portu.cz a všechny body z „Poznámek pro redakci“. Připomeň, ať finální verzi zprávy po vydání uloží pod stejným názvem do `examples/tiskove-zpravy-inflace/` (např. `examples/tiskove-zpravy-inflace/TZ inflace - září 2026.docx`), aby příští měsíc sloužila jako šablona a jako zdroj pořadí ČR.
+4. **Nadpis a perex pro Portu Magazín** (zprávu vždy vydáváme i na Magazínu). Po dokončení zprávy napiš nadpis a perex a ulož je do interní části `.md` (sekce „Nadpis a perex pro Portu Magazín“, do Wordu nejdou). Pravidla:
+   - **Nadpis:** jedna věta do cca 90 znaků, bez tečky. Říká, jak se dařilo české inflaci (zrychlení, zpomalení, beze změny a oproti čemu, např. „pětiměsíční maximum“) a **proč** (hlavní složka, která pohnula celkovou inflací).
+   - **Perex:** 3 až 4 věty, cca 300 až 450 znaků. Pořadí: 1) ČR: inflace v {M} a jak se změnila, 2) co ji táhlo (hlavní složka s číslem), 3) svět: eurozóna, případně ECB a Fed (rozhodnutí z čerstvých zasedání s datem, viz kap. 4), 4) Čína. Evropské pořadí ČR přidej, když je zajímavé (např. změnilo se o víc míst).
+   - Čísla musí přesně sedět na text zprávy. Stejná stylová pravidla jako ve zprávě (kap. 4, 4a): žádné středníky, žádná první osoba, žádná doporučení. Předběžné údaje (např. eurozóna) označ slovem „předběžně“ nebo „podle odhadů“.
+   - Vzor (září 2026): Nadpis: „Inflace v ČR zrychlila na pětiměsíční maximum, může za to především doprava.“ Perex: „Inflace v Česku v září zrychlila na 2,5 %, nejvíce od dubna. Táhla ji hlavně doprava, kde pohonné hmoty meziročně zdražily o 37,5 %, a k tomu se zmírnil pokles cen potravin. Ve světě drahé energie zvedly inflaci v eurozóně na 3,8 % a ECB i Fed v září zvýšily úrokové sazby, zatímco v Číně zůstává inflace pod jedním procentem.“
+   - Po každé úpravě zprávy zkontroluj, že nadpis a perex stále odpovídají textu.
+5. Po každé úpravě textu uprav `.md` a Word vygeneruj znovu, aby obě verze byly vždy stejné.
+6. V odpovědi uživateli uveď: za jaký měsíc zpráva je, cesty k `.md` a `.docx`, **nadpis a perex pro Magazín**, pořadí ČR v Evropě, použitý objem majetku z portu.cz a všechny body z „Poznámek pro redakci“. Připomeň, ať finální verzi zprávy po vydání uloží pod stejným názvem do `examples/tiskove-zpravy-inflace/` (např. `examples/tiskove-zpravy-inflace/TZ inflace - září 2026.docx`), aby příští měsíc sloužila jako šablona a jako zdroj pořadí ČR.

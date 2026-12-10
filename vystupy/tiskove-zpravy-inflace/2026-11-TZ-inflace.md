@@ -69,7 +69,7 @@ Pořadí v předchozí zprávě (říjen): 7. ze 42 států. Pořadí podle slou
 ## Nadpis a perex pro Portu Magazín
 Nadpis: Inflace v ČR zůstala na 2,4 %, zpomalení růstu cen v dopravě vyvážilo dražší bydlení
 
-Perex: Inflace v Česku v listopadu zůstala na 2,4 %, protože pomalejší zdražování dopravy vyvážilo dražší bydlení a další složky. Mezi 42 evropskými státy má Česko osmou nejnižší inflaci. Ve světě inflace v eurozóně sice zpomalila, ale zůstává vysoká, Fed 9. prosince zvýšil sazby a ECB to zřejmě udělá také v prosinci. V Číně inflace dál zůstává pod jedním procentem.
+Perex: Inflace v Česku v listopadu zůstala na 2,4 %, protože pomalejší zdražování dopravy vyvážilo dražší bydlení. V Evropě má Česko osmou nejnižší inflaci. Ve světě inflace zpomaluje, ale Fed sazby zvýšil a ECB je zřejmě zvýší také.
 
 ## Poznámky pro redakci
 - **USA za listopad ještě nevyšly.** Text uvádí očekávání z náhledu TE (3,7 %, meziměsíčně -0,1 %, jádro 2,9 %) v podmiňovacím způsobu. Náhled TE je z dnešního rána, data pravděpodobně vyjdou ještě dnes odpoledne (termín jsem neověřil, kalendář TE vrátil chybu 403). Pokud zprávu vydáš až po zveřejnění, aktualizuj odstavce o USA.

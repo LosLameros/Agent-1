@@ -139,6 +139,7 @@ Podpis, kontakty a odstavec „Portu je česká robo-advisory platforma…“ do
 - **Žádné středníky.** Každá věta končí tečkou. Místo středníku větu rozděl.
 - **Dlouhé odstavce rozděl na dva** s plynulou návazností (druhý odstavec začni navazujícím výrazem: „Naopak…“, „Zpomalil naproti tomu…“, „Centrální banka konstatovala…“). Orientační strop je kolem 900 znaků na odstavec.
 - **Hlas autora bez první osoby.** Zpráva působí jako pohled analytika Portu, ne jako přepis cizích prohlášení (podrobně kapitola 4a). Přesto žádná první osoba („očekáváme“, „myslím“, „podle nás“, „naše“), žádná investiční doporučení, žádné emoji.
+- **Slovo „vysoká“ jen pro opravdu vysokou inflaci** (zhruba 5 % a víc). Inflaci nad cílem centrální banky, zhruba 2,5 až 5 %, označuj jako „zvýšená“ (ČR, eurozóna, USA), cca do 2,5 % jako „nízká“ nebo „blízko cíle“. Platí i pro nadpis a perex.
 - Čísla: desetinná čárka, mezera před % („2,5 %“), „p. b.“ pro procentní body, „bazické body“ pro změny sazeb, záporné hodnoty „-3,1 %“. Přesnost drž podle TE (obvykle jedno desetinné místo).
 - Srovnání piš ve tvaru „(6,6 % oproti 5,7 % v červnu)“ nebo „na 2,9 % z červnových 2,8 %“.
 - Data: „10. září 2026“, rozsah zasedání „15.–16. září“. Datum v hlavičce: „(Praha, 13. 10. 2026)“.

@@ -24,7 +24,7 @@ Za listopad se očekává meziměsíční pokles cen o 0,1 %, první za pět mě
 
 **Americký Fed** na zasedání 9. prosince jednomyslně zvýšil cílové pásmo pro sazbu federálních fondů o 25 bazických bodů na 4,00 až 4,25 %, což bylo druhé zvýšení letos po zářijovém kroku a odpovídalo očekáváním trhu. Podle nových projekcí Fedu čekají sazby v příštím roce minimálně dvě další zvýšení, přitom v září banka pro rok 2027 počítala s nezměněnými sazbami. Pro rok 2028 Fed počítá s poklesem sazeb o 50 bazických bodů. Zároveň zvýšil odhad růstu HDP na 2,9 % v letošním roce (z 2,3 %) a na 2,5 % v roce 2027 (z 2,4 %).
 
-Inflace měřená indexem PCE zůstává vysoká, jádrová PCE v říjnu zrychlila na 3,3 %. Trh práce přitom možná ztrácí tempo, poslední zpráva ukázala pokles počtu pracovních míst mimo zemědělství o 6 tisíc. Zápis z říjnového zasedání ukázal, že téměř všichni členové Fedu považují další zvýšení za pravděpodobně vhodné a někteří připustili i zvýšení o více než 25 bazických bodů. Trh nyní oceňuje další zvýšení v lednu s pravděpodobností vyšší než 50 %, s dalším krokem do dubna.
+Inflace měřená indexem PCE zůstává zvýšená, jádrová PCE v říjnu zrychlila na 3,3 %. Trh práce přitom možná ztrácí tempo, poslední zpráva ukázala pokles počtu pracovních míst mimo zemědělství o 6 tisíc. Zápis z říjnového zasedání ukázal, že téměř všichni členové Fedu považují další zvýšení za pravděpodobně vhodné a někteří připustili i zvýšení o více než 25 bazických bodů. Trh nyní oceňuje další zvýšení v lednu s pravděpodobností vyšší než 50 %, s dalším krokem do dubna.
 
 **Meziroční inflace v Číně** v listopadu 2026 zpomalila na 0,6 % z říjnových 0,7 %, což odpovídalo očekávání trhu a bylo nejméně od července. Ceny potravin klesly o 3,7 % po říjnovém poklesu o 2,9 %, což je nejhlubší propad za 14 měsíců, a to při trvale slabé domácí spotřebě a dalším poklesu cen vepřového masa.
 
@@ -69,7 +69,7 @@ Pořadí v předchozí zprávě (říjen): 7. ze 42 států. Pořadí podle slou
 ## Nadpis a perex pro Portu Magazín
 Nadpis: Inflace v ČR zůstala na 2,4 %, zpomalení růstu cen v dopravě vyvážilo dražší bydlení
 
-Perex: Inflace v Česku v listopadu zůstala na 2,4 % a patří k nejnižším v Evropě. Pomalejší růst cen dopravy a dál levnější potraviny vyvážily dražší bydlení a další složky. Ve světě inflace zpomaluje, ale zůstává vysoká, a Fed proto 9. prosince zvýšil sazby a ECB je zřejmě zvýší také.
+Perex: Inflace v Česku v listopadu zůstala na 2,4 % a patří k nejnižším v Evropě. Pomalejší růst cen dopravy a dál levnější potraviny vyvážily dražší bydlení a další složky. Ve světě inflace zpomaluje, ale zůstává zvýšená, a Fed proto 9. prosince zvýšil sazby a ECB je zřejmě zvýší také.
 
 ## Poznámky pro redakci
 - **USA za listopad ještě nevyšly.** Text uvádí očekávání z náhledu TE (3,7 %, meziměsíčně -0,1 %, jádro 2,9 %) v podmiňovacím způsobu. Náhled TE je z dnešního rána, data pravděpodobně vyjdou ještě dnes odpoledne (termín jsem neověřil, kalendář TE vrátil chybu 403). Pokud zprávu vydáš až po zveřejnění, aktualizuj odstavce o USA.

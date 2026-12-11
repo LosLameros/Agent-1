@@ -1,0 +1,19 @@
+{
+  "cislo": "26069",
+  "rezim": "CZ",
+  "datum_vystaveni": "2026-12-11",
+  "duzp": "2026-12-11",
+  "splatnost_dni": 7,
+  "odberatel": {
+    "nazev": "JETI model s.r.o.",
+    "adresa": ["Lomená 1530", "74258 Příbor", "Česká republika"],
+    "ico": "26825147",
+    "dic": "CZ26825147"
+  },
+  "polozky": [
+    {"pocet": 1200, "jednotka": "ks", "popis": "Tlačítko trim", "cena": "9.00"},
+    {"pocet": 150, "jednotka": "ks", "popis": "Koncovka pitot", "cena": "47.00"},
+    {"pocet": 150, "jednotka": "ks", "popis": "Trubka pitot", "cena": "18.00"},
+    {"pocet": 160, "jednotka": "ks", "popis": "Klíč V-2", "cena": "32.00"}
+  ]
+}

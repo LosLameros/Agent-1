@@ -45,6 +45,11 @@ Mezivýsledky (CSV s položkami z faktur apod.) ukládej do scratchpadu/pracovn�
 - Částečně lze maloobchodní ceny zjišťovat přes vyhledávač/jiné e-shopy. Takový výsledek je neúplný a **nepoužívej ho jako podklad pro rozhodnutí**, jen jako orientaci a řekni to.
 - Pro srovnání vždy zapisuj: **e-shop, datum, měna, cena s/bez DPH, odkaz**. EUR/GBP/USD/PLN přepočítej a uveď kurz (ČNB) a datum.
 
+### Pravidlo pro screenshoty z e-shopů (zadal uživatel)
+- Uživatel pošle screenshoty e-shopů **Hannants** (v řeči píše „Henance“, „Hanans“) a **Super Hobby**, např. ~900 produktů Master Modelu nebo Aberu. **My jich vyrábíme mnohem míň.** Do interního Sheetu zapisuj **jen ceny produktů, které vyrábíme i my** (párování podle kódu, názvu a měřítka s naším ceníkem). Ostatní produkty konkurence **ignoruj, nepřepisuj je a nepřidávej řádky navíc**. Platí pro oba e-shopy.
+- Nejasné nebo nejisté párování (podobný díl, jiný počet kusů v setu) nezapisuj naslepo: dej ho uživateli na konci jako seznam k potvrzení.
+- Zapisuj jen to, co je na screenshotu čitelné; nečitelnou cenu nech prázdnou a napiš to. U každé dávky uveď e-shop, měnu a datum screenshotu.
+
 ## 4. Stav analýzy (k 13. 12. 2026) a opravy, které uživatel udělal
 
 Podklady z rozpracované analýzy (data z faktur 2023–2024, poznámky 2025–2026; **nové ověřování nutné, než je použiješ pro další rozhodnutí**).

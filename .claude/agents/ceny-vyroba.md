@@ -47,7 +47,8 @@ Mezivýsledky (CSV s položkami z faktur apod.) ukládej do scratchpadu/pracovn�
 
 ### Pravidlo pro screenshoty z e-shopů (zadal uživatel)
 - Uživatel pošle screenshoty e-shopů **Hannants** (v řeči píše „Henance“, „Hanans“) a **Super Hobby**, např. ~900 produktů Master Modelu nebo Aberu. **My jich vyrábíme mnohem míň.** Do interního Sheetu zapisuj **jen ceny produktů, které vyrábíme i my** (párování podle kódu, názvu a měřítka s naším ceníkem). Ostatní produkty konkurence **ignoruj, nepřepisuj je a nepřidávej řádky navíc**. Platí pro oba e-shopy.
-- Nejasné nebo nejisté párování (podobný díl, jiný počet kusů v setu) nezapisuj naslepo: dej ho uživateli na konci jako seznam k potvrzení.
+- Zapisuj **jen díly, u kterých si jsi 100% jistý, že jsou stejné** jako naše (stejný typ letadla/kalibr, stejný počet kusů, stejné určení a obsah setu). Pochybné shody **nezapisuj a ani se na ně nevyptávej po každé dávce**: uživatel posílá screenshoty po stovkách a vyhodnotí se až na konci. Pochybné si jen veď (kód konkurence, náš kód, cena, důvod pochybnosti) a vypiš je na požádání.
+- Zapsáno (stav 13. 12. 2026), sloupec G Master – Hannants: A32055 ↔ AM-32-010 (12,3 €), A32175 ↔ AM-32-003 (14,6 €). Sloupce: G Master–Hannants, H Master–Super Hobby, I Aber–Hannants, J Aber–Super Hobby.
 - Zapisuj jen to, co je na screenshotu čitelné; nečitelnou cenu nech prázdnou a napiš to. U každé dávky uveď e-shop, měnu a datum screenshotu.
 
 ## 4. Stav analýzy (k 13. 12. 2026) a opravy, které uživatel udělal

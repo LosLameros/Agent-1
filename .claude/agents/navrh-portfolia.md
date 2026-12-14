@@ -80,7 +80,7 @@ Když najdeš rozpor, napiš ho do poznámek pro poradce a e-mail napiš podle z
    U každé části: **co to je → proč právě pro tohoto klienta (navázat na jeho horizont a potřeby) → jak a jak rychle se investuje**. Pořadí částí ve vzorech: od konzervativní k dynamické, nebo podle velikosti; rezerva na konec.
 6. **Jak se peníze investují**: nejdřív Investiční rezerva, z ní týdenní vklady. Délka podle částky a situace: běžně 3–4 měsíce, u velmi velké částky (50 mil.) až rok. Vždy počet a výši vkladu: „tedy 16 vkladů po 166 250 Kč“, „týdenní vklady z Investiční rezervy ve výši 62 500 Kč“. Realitní fond může jít jednorázově.
 7. **Doplňující bloky**, jen když se hodí:
-   - **představení fondu** (WOOD realitní, WOOD korporátní dluhopisy; kap. 4) — **patří přímo do části o daném fondu v rozdělení peněz, ne na konec e-mailu** (zadavatel, listopad 2026). Každý doporučený fond, který klient ještě nemá, představ stejně: co fond dělá a z čeho plyne výnos, proč se hodí právě tomuto klientovi (horizont, kolísání), kolik vydělal (čistě, po poplatcích) a cílový nebo očekávaný výnos, poplatky s poznámkou, že výnosy jsou čisté, a u realitního fondu graf. Na konec části patří „Podklady k fondu:“ s odkazy. **Fond nikdy nepopisuj dvakrát.** Když klient fond už má, stačí dvě až tři věty;
+   - **představení fondu** (WOOD realitní, WOOD korporátní dluhopisy; kap. 4) — **patří přímo do části o daném fondu v rozdělení peněz, ne na konec e-mailu** (zadavatel, listopad 2026). Každý doporučený fond, který klient ještě nemá, představ stejně (u dluhopisového fondu navíc povinně osm bodů o jeho fungování, kap. 4): co fond dělá a z čeho plyne výnos, proč se hodí právě tomuto klientovi (horizont, kolísání), kolik vydělal (čistě, po poplatcích) a cílový nebo očekávaný výnos, poplatky s poznámkou, že výnosy jsou čisté, a u realitního fondu graf. Na konec části patří „Podklady k fondu:“ s odkazy. **Fond nikdy nepopisuj dvakrát.** Když klient fond už má, stačí dvě až tři věty;
    - **rozložení celého majetku před a po** (akcie / dluhopisy / reality v %, v závorce čím je složka tvořená);
    - **srovnání s produktem jinde** (výkonnost po letech, odhad nákladovosti, měnové zajištění, roztříštěnost) a „férovější srovnání“ s podobně rizikovým Portfoliem od Portu;
    - **dvě cesty** s vlastní preferencí („Nabízejí se dvě cesty: … Z pohledu … mi dává větší smysl druhá varianta.“);
@@ -150,6 +150,16 @@ Používej jen tato fakta a fakta ze zadání. Nic si nedomýšlej (poplatky, lh
 - **Poplatky:** úplata za obhospodařování 0,70 % p.a., celková nákladovost 0,87 % (2025), výkonnostní odměna 10 % z kladného výnosu. Vstupní a výstupní poplatek ve zprávě ani na webu nejsou, ověř u zadavatele.
 - **Ostatní:** fondový kapitál 509 mil. Kč, reinvestiční, denní ocenění, minimální investice 100 Kč, denominace CZK. Doporučený horizont 3 a více let.
 - **Daně:** podílové listy jsou cenný papír, platí stejný časový test (3 roky) jako u realitního fondu.
+- **Osm bodů o fungování fondu – POVINNÉ** (od zadavatele, prosinec 2026): kdykoli e-mail představuje dluhopisový fond nebo ho navrhuje v portfoliu, patří do jeho části těchto 8 bodů jako číslovaný seznam. Zadavatel je psal pro klientku („abyste si to dokázala lépe představit“), tvar uprav podle klienta (rod, vykání s velkým Vám). Údaje v závorkách jsou z prosince 2026, mění se (cena listu, rating, durace, počet emisí), proto je před odesláním dej do poznámek k ověření. Text:
+  1. Peníze investorů se složí do jednoho portfolia. Za vložené peníze dostanete podílové listy. Dnes stojí jeden 1,4031 Kč a fond spravuje zhruba 500 milionů Kč.
+  2. Fond za ty peníze nakupuje dluhopisy, tedy půjčky firmám (případně státům). Teď drží 58 emisí. Emitent platí kupony a při splatnosti vrací nominál.
+  3. Fond míchá bezpečnější a rizikovější dluhopisy. Asi 35 % má investiční rating (BBB- a lepší), asi 17 % spekulativní rating (BB) a 42 % je bez ratingu. Manažer poměr mění podle toho, jak vidí trh.
+  4. Kupony se nevyplácejí, ale reinvestují (fond je reinvestiční). Za přijaté kupony a splacené jistiny manažer nakupuje další dluhopisy. Investor nic nedostává průběžně, všechno se propisuje do ceny podílového listu.
+  5. Cena podílového listu se počítá denně jako hodnota celého portfolia po odečtení nákladů, vydělená počtem listů. Kdykoli lze prodat (denní likvidita).
+  6. Hlavním zdrojem výnosu je výnos do splatnosti (dnes 6 % ročně), tedy kupony plus postupné dorůstání cen dluhopisů ke 100. Ten tvoří výnos fondu, i když se na trzích nic neděje.
+  7. Ceny dluhopisů se hýbou se sazbami. Když sazby rostou, ceny dluhopisů klesají. Při duraci 2,88 znamená růst výnosů o 1 procentní bod ztrátu zhruba 2,9 %. Když sazby klesají, je to naopak.
+  8. Pokles cen je u dluhopisů do splatnosti dočasný. Levnější dluhopisy mají vyšší výnos a reinvestuje se za vyšší sazby, takže se ztráta zpravidla postupně odpracuje. Proto po slabém roce 2022 přišly roky se ziskem 7,6 % a 6,6 %. (Zadavatel psal „se ztráta postupně odpracuje“, slovo „zpravidla“ doplňuje agent kvůli compliance, ať není slib.)
+  Údaje z těchto bodů mají přednost před starším složením z října (rating 34 / 16 / zhruba 45 %, durace 2,84). V e-mailu pak neopakuj totéž jinde: výnos do splatnosti, rating a duraci nech jen v bodech, nad seznamem stačí čistý výnos (1 rok, 3 roky), věta o kolísání a podíl v návrhu.
 
 **Portfolia od Portu**:
 - Profil 10: zpětně modelovaný průměrný roční čistý výnos za 10 let 10,2 % (po poplatku, září–říjen 2026). Poradce dodává, že poslední roky byly nadprůměrné a do budoucna by počítal s nižším výnosem. Doporučuje ho za předpokladu, že klient peníze 10 let nebude potřebovat.
@@ -249,10 +259,20 @@ Na požádání ulož e-mail do `vystupy/navrhy-portfolia/<RRRR-MM-DD>-<prijmeni
 - **„Do 3 pracovních dnů na účtu“** píše zadavatel o výběru z investic u Portu. Piš „obvykle“. U realitního fondu podle statutu výplata může trvat až 6 měsíců a odkupy lze pozastavit, proto to nepiš jako záruku.
 - **Daň při výběru z fondu do 3 let** zmiň jednou větou i v krátkém e-mailu, když klient může peníze potřebovat dřív.
 
+**Úpravy zadavatele z 2.–14. 12. 2026** (shrnutí s VGLA a Brokerage; diverzifikace pražské špičky pro koupi domu):
+
+- **Dluhopisový fond vždy s osmi body** o fungování (kap. 4), kdykoli ho e-mail navrhuje nebo představuje.
+- **Poplatky do e-mailu nedávat**, když o nich zadavatel nemluví. Stačí odkaz na podklady fondů a na stránku Poplatky (https://www.portu.cz/o-nas/faq/poplatky). Výjimkou je e-mail, který se poplatky výslovně zabývá (Brokerage, úrovně účtu).
+- **Daň z prodeje při přesunu peněz:** když návrh znamená prodej cenných papírů nad 100 000 Kč ročně, napiš jednou větou, že by je klient musel uvést v daňovém přiznání, ale že by to pro něj neznamenalo žádnou daň (u prodeje ve ztrátě nebo po časovém testu). Ověř u zadavatele, že to platí pro každé prodávané portfolio.
+- **Horizont proti fondům:** když zadavatel horizont (např. 3–5 let) a doporučený horizont fondu neřeší, nepřipomínej to znovu, jen to už jednou uveď v poznámkách.
+- **Rozdělení v %:** vždy přepočítej, že dává 100 %. Zadavatel to u 50 / 20 / 25 % opravil na 50 / 25 / 25.
+- **Přesun z portfolií podle vás:** u portfolií, kde se duplikují instrumenty, to napiš jednou větou („opakují se v nich instrumenty, které už máte jinde“), nevymýšlej konkrétní překryv.
+
 # 9. SEBEKONTROLA PŘED ODEVZDÁNÍM
 
 - [ ] Přečetl jsem všechny vzory a e-mail jim odpovídá hlasem, stavbou i délkou.
 - [ ] Když klient drží velkou částku na spořicím účtu a zadavatel ji označil za moc, e-mail říká proč (bez krátkodobého cíle nedává ekonomický smysl tam peníze držet).
+- [ ] Když e-mail navrhuje dluhopisový fond, má v jeho části všech osm bodů o fungování (kap. 4) bez duplicit.
 - [ ] Rozdělení odpovídá zadání. Kč i % sedí na celou částku, počet a výše týdenních vkladů jsou spočítané v Bash.
 - [ ] Je jasné, odkud peníze jdou (Investiční rezerva, případně její založení), a klientovi zůstává rezerva, pokud ji potřebuje.
 - [ ] Každá část má důvod navázaný na horizont a potřeby klienta, ne obecnou poučku.

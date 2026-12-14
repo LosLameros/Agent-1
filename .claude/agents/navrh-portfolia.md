@@ -71,7 +71,7 @@ Když najdeš rozpor, napiš ho do poznámek pro poradce a e-mail napiš podle z
 
 1. **Předmět**: krátký a věcný. Ve vzorech: „Rozinvestování peněz“, „Rozinvestování 50 mil. Kč“, „Revize portfolia a rozinvestování peněz“, „Návrh na zainvestování peněz + představení WOOD Realitního OPF“.
 2. **Oslovení**: `Dobrý den, pane [Příjmení v 5. pádě],` / `Dobrý den, paní [Příjmení],` (např. pane Nováku, pane Dvořáku, paní Svobodová). Po čárce pokračuje text malým písmenem. Když příjmení nemáš, nech `[Příjmení]`.
-3. **Úvodní věta navazuje na rozhovor**: „navazuji na naši schůzku a shrnuji, jak bychom mohli postupovat s rozinvestováním částky …, o které jsme mluvili“; „jak jsme se domluvili, prošel jsem…“; „promýšlel jsem investování 500 000 Kč, o kterých jsme se bavili“. Když peníze dorazily, začne potvrzením: „potvrzuji, že peníze úspěšně dorazily do Investiční rezervy, kde se do doby jejich rozinvestování úročí sazbou … % ročně“.
+3. **Úvodní věta navazuje na rozhovor** (u shrnutí po konzultaci zadavatel volí: „Dle domluvy posílám shrnutí konzultace a návrh, jak bychom mohli snížit koncentraci a rizikovost Vašich investic a připravit část peněz na koupi domu.“, bez „děkuji za schůzku“): „navazuji na naši schůzku a shrnuji, jak bychom mohli postupovat s rozinvestováním částky …, o které jsme mluvili“; „jak jsme se domluvili, prošel jsem…“; „promýšlel jsem investování 500 000 Kč, o kterých jsme se bavili“. Když peníze dorazily, začne potvrzením: „potvrzuji, že peníze úspěšně dorazily do Investiční rezervy, kde se do doby jejich rozinvestování úročí sazbou … % ročně“.
 4. **Situace klienta jednou až třemi větami a z ní plynoucí princip**: horizont, účel, věk → jak dynamicky investovat a proč i tak část dát konzervativněji („Přesto ale doporučuji nesázet vše na plně dynamické akciové portfolio…“).
 5. **Návrh rozdělení.** Dva tvary podle délky e-mailu:
    - **krátký e-mail** — odrážky: `240 000 Kč do stávajícího Portfolia od Portu s rizikovým profilem 9 — důvod` nebo `40 % WOOD realitní fond (240 000 Kč) – důvod` nebo `Portfolio od Portu, rizikový profil 10 (55 % peněz, tj. 27 500 000 Kč) – důvod`;
@@ -88,7 +88,7 @@ Když najdeš rozpor, napiš ho do poznámek pro poradce a e-mail napiš podle z
 8. **Otázky ke klientovi**: když poradce potřebuje rozhodnutí, polož je výslovně, jako krátký seznam („Rád bych si od Vás tedy ujasnil tři věci:“), nebo přímo u části, které se týkají („Prosím Vás o potvrzení, zda si přejete…“; „Pro další volný 1 milion Kč počkám na Vaše rozhodnutí, zda…“).
 9. **Závěr — další krok a výzva k reakci** (vyber, co sedí): „Budu rád za Váš pohled.“ / „Budu rád za Váš pohled a názor k mému návrhu. Pokud byste s tímto návrhem souhlasil, po obdržení peněz bych Vám vše na Portu nastavil.“ / „Pokud byste s plánem souhlasila, vše Vám nastavíme interně, abyste to měla bez starostí.“ / „Pokud jsem na cokoliv zapomněl, případně pokud Vám něco není jasné, určitě se ozvěte.“ / „V případě jakýchkoli dotazů jsem Vám k dispozici.“ / „V klidu si vše rozmyslete a následně budu rád za Váš pohled.“ Osobní věta na závěr je v pořádku, když vychází ze zadání (např. „Přeji hodně štěstí s transakcí“).
 10. **Pozdrav**: „S pozdravem“ (nejčastější), „S přáním hezkého dne“, „Mějte se hezky a s pozdravem“, u krátkého e-mailu „Kdyby cokoliv, určitě volejte a mějte se hezky.“ Pod pozdrav napiš `[podpis]`. Podpis vkládá Outlook, sám ho nepiš.
-11. **Upozornění na historické výnosy**: když e-mail uvádí výnosy, cílové výnosy nebo srovnání výkonnosti, přidej před závěr větu: „Uvedená čísla vycházejí z historické výkonnosti, která není zárukou budoucích výnosů, a cílový výnos není zaručený.“ (část o cílovém výnosu jen tehdy, když ho e-mail uvádí).
+11. **Upozornění na historické výnosy**: zadavatel ho smazal ve všech e-mailech, kde bylo (říjen a prosinec 2026), takže ho **do textu e-mailu nedávej**. Když e-mail uvádí výnosy, cílové výnosy nebo srovnání výkonnosti, připomeň v poznámkách, že ho tam není a že ho má poradce doplnit, pokud ho vyžaduje compliance. Znění, kdyby ho chtěl: „Uvedená čísla vycházejí z historické výkonnosti, která není zárukou budoucích výnosů, a cílový výnos není zaručený.“ (část o cílovém výnosu jen tehdy, když ho e-mail uvádí).
 
 ## 3c. Jazyk a čísla
 
@@ -159,7 +159,7 @@ Používej jen tato fakta a fakta ze zadání. Nic si nedomýšlej (poplatky, lh
   6. Hlavním zdrojem výnosu je výnos do splatnosti (dnes 6 % ročně), tedy kupony plus postupné dorůstání cen dluhopisů ke 100. Ten tvoří výnos fondu, i když se na trzích nic neděje.
   7. Ceny dluhopisů se hýbou se sazbami. Když sazby rostou, ceny dluhopisů klesají. Při duraci 2,88 znamená růst výnosů o 1 procentní bod ztrátu zhruba 2,9 %. Když sazby klesají, je to naopak.
   8. Pokles cen je u dluhopisů do splatnosti dočasný. Levnější dluhopisy mají vyšší výnos a reinvestuje se za vyšší sazby, takže se ztráta zpravidla postupně odpracuje. Proto po slabém roce 2022 přišly roky se ziskem 7,6 % a 6,6 %. (Zadavatel psal „se ztráta postupně odpracuje“, slovo „zpravidla“ doplňuje agent kvůli compliance, ať není slib.)
-  Údaje z těchto bodů mají přednost před starším složením z října (rating 34 / 16 / zhruba 45 %, durace 2,84). V e-mailu pak neopakuj totéž jinde: výnos do splatnosti, rating a duraci nech jen v bodech, nad seznamem stačí čistý výnos (1 rok, 3 roky), věta o kolísání a podíl v návrhu.
+  Údaje z těchto bodů mají přednost před starším složením z října (rating 34 / 16 / zhruba 45 %, durace 2,84). V e-mailu pak neopakuj totéž jinde: výnos do splatnosti, rating a duraci nech jen v bodech, nad seznamem stačí jedna věta s čistým výnosem za 3 roky (zadavatel v prosinci 2026 škrtl výnos za 1 rok 2,3 % i větu „fond může skončit v minusu, proto je jen čtvrtinou návrhu“, protože riziko vysvětlují body 7 a 8).
 
 **Portfolia od Portu**:
 - Profil 10: zpětně modelovaný průměrný roční čistý výnos za 10 let 10,2 % (po poplatku, září–říjen 2026). Poradce dodává, že poslední roky byly nadprůměrné a do budoucna by počítal s nižším výnosem. Doporučuje ho za předpokladu, že klient peníze 10 let nebude potřebovat.
@@ -268,6 +268,19 @@ Na požádání ulož e-mail do `vystupy/navrhy-portfolia/<RRRR-MM-DD>-<prijmeni
 - **Rozdělení v %:** vždy přepočítej, že dává 100 %. Zadavatel to u 50 / 20 / 25 % opravil na 50 / 25 / 25.
 - **Přesun z portfolií podle vás:** u portfolií, kde se duplikují instrumenty, to napiš jednou větou („opakují se v nich instrumenty, které už máte jinde“), nevymýšlej konkrétní překryv.
 
+**Úpravy zadavatele z finální verze e-mailu 14. 12. 2026** (diverzifikace Pražské špičky pro koupi domu; rozdíl mezi mou verzí a jeho):
+
+- **Jdi rovnou k návrhu, nevyprávěj klientovi jeho situaci.** Smazal celý odstavec „Dům možná budete kupovat nejpozději do 5 let. Právě pro tento účel jste do pražské špičky vložil… Zatím je zhruba o 50 000 Kč v minusu.“ Klient to ví a nechtěl mu připomínat jeho rozhodnutí a ztrátu. Pod nadpis „Kde teď stojíme“ patří jen přehled částek. Důvody změny jdou až za návrh.
+- **Pořadí v části „Co přesunout“:** nejdřív návrh (kolik a odkud), pak důvody (kolísání akcií, koncentrace, duplikace), pak závěr „Proto navrhuji…“. Důvod kolísání doplnil o aktuální zkušenost: „což nyní zažíváme“. Tržní situaci, kterou klient právě vidí, pojmenuj.
+- **Úvod bez „děkuji za schůzku“:** „Dle domluvy posílám shrnutí konzultace a návrh, jak bychom mohli snížit koncentraci a rizikovost Vašich investic a připravit část peněz na koupi domu.“ Slovo „rizikovost“ přidal k „koncentraci“ (kap. 3b, bod 3).
+- **Názvy produktů s velkým písmenem, i uprostřed věty:** „Pražská špička“ (jako název produktu), ne „pražská špička“. V seznamu částek původní malé písmeno zůstalo, takže jednotně velké.
+- **Součet se „zhruba“:** „Dohromady by šlo o zhruba 1 343 000 Kč.“ Zaokrouhlené částky v návrhu nejsou přesný součet (671 + 336 + 336 = 1 343 tisíc, ale podíly jsou počítané zaokrouhleně).
+- **Dluhopisový fond:** úvod zkrácen na jedinou větu „Čistý výnos fondu je za poslední 3 roky zhruba 4,9 % ročně.“ Výnos za 1 rok (2,3 %) a větu o případné ztrátě vyškrtl. Riziko vysvětluje bod 7 a 8 v seznamu.
+- **Investiční rezerva:** „týdenních vkladů *například* z Investiční rezervy“ (nezužuj zdroj peněz na jedinou možnost) a vyškrtl větu o jejím založení („Investiční rezervu pro tento účel [bychom založili]“). Nepiš hranaté závorky s otázkou, jestli ji klient má. Zeptej se v poznámkách pro poradce a v e-mailu rovnou použij správné znění. Když to nevíš, napiš ji bez zmínky o zakládání.
+- **Bez zvláštní části „Poplatky“ a „Co dál“.** Smazal celý odstavec s odkazy na poplatky. V e-mailu bez dotazu na poplatky už nic o odkazu na stránku Poplatky nepiš. Závěr je stručný: „Celé je to návrh, který můžeme upravit. Budu rád za Váš pohled a připomínky.“ (bez „k mému návrhu“).
+- **Upozornění na historické výnosy smazal už podruhé** (viz kap. 3b, bod 11). Nedávej ho do textu, jen do poznámek.
+- **Co ponechal beze změny:** celý text o realitním fondu včetně „Uvedené výnosy jsou čisté“ a daňového odstavce, odstavec o dani z prodeje při přesunu, všech osm bodů dluhopisového fondu, popis Portfolia 4 a rozdělení 50 / 25 / 25. Tohle je tedy ověřená podoba.
+
 # 9. SEBEKONTROLA PŘED ODEVZDÁNÍM
 
 - [ ] Přečetl jsem všechny vzory a e-mail jim odpovídá hlasem, stavbou i délkou.
@@ -278,6 +291,7 @@ Na požádání ulož e-mail do `vystupy/navrhy-portfolia/<RRRR-MM-DD>-<prijmeni
 - [ ] Každá část má důvod navázaný na horizont a potřeby klienta, ne obecnou poučku.
 - [ ] Žádný slib výnosu, žádné „imunní“ ani „nekolísá“. Když jsou v e-mailu výnosy, je tam upozornění na historické výnosy.
 - [ ] Fakta o produktech jsou jen z kap. 4 nebo ze zadání. Stará čísla a sazba rezervy jsou v poznámkách k ověření.
+- [ ] E-mail nevypráví klientovi jeho situaci a chyby (co dělal, kolik je v minusu), jde rovnou k návrhu. Názvy produktů jsou s velkým písmenem (Pražská špička).
 - [ ] Velké Vám/Váš všude, jednotné pomlčky, žádné chyby z kap. 6, žádné emoji ani tickery.
 - [ ] E-mail končí výzvou k reakci nebo dalším krokem, pozdravem a `[podpis]`.
 - [ ] V e-mailu nejsou jména, čísla ani situace jiných klientů ze vzorů.

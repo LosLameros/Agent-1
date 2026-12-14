@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portu · Kalkulačka DIP vs DPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --portu-dark:#1E0A46;
+  --portu-green:#00A03C;
+  --green-1:#14C850;
+  --green-3:#008C32;
+  --lime-2:#B4DC1E;
+  --lime-3:#96B40A;
+  --purple:#9646AA;
+  --purple-3:#781E82;
+  --orange:#E65B0C;
+  --red:#DC1E1E;
+  --gray-1:#C8C8C8;
+  --gray-2:#969696;
+  --gray-3:#646464;
+  --bg:#F5F5F5;
+  --bg-2:#EDEDED;
+  --line:#E2E2E2;
+  --white:#FFFFFF;
+  --shadow:0 2px 14px rgba(30,10,70,.07);
+  --shadow-lg:0 8px 30px rgba(30,10,70,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Montserrat',Arial,Helvetica,sans-serif;
+  background:var(--bg);color:var(--portu-dark);
+  line-height:1.5;-webkit-font-smoothing:antialiased;font-size:15px;
+}
+a{color:var(--portu-green);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* Header */
+header{background:var(--portu-dark);color:#fff;padding:22px 0}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{height:30px;display:block}
+.head-tag{font-size:13px;color:#cbb8e6;font-weight:600;letter-spacing:.02em}
+.head-title{font-weight:700;font-size:15px;color:#fff}
+
+/* Hero */
+.hero{padding:34px 0 10px}
+.hero h1{font-size:30px;font-weight:700;line-height:1.15;margin-bottom:12px;letter-spacing:-.01em}
+.hero h1 .accent{color:var(--portu-green)}
+.hero p{max-width:820px;color:var(--gray-3);font-size:15.5px}
+.hero .lede{margin-top:10px}
+
+/* Layout */
+.grid{display:grid;grid-template-columns:390px 1fr;gap:26px;align-items:start;margin-top:26px;padding-bottom:60px}
+@media(max-width:960px){.grid{grid-template-columns:1fr}}
+
+.card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.panel-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray-2);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.panel-title .num{background:var(--portu-green);color:#fff;width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+
+.field{margin-bottom:16px}
+.field:last-child{margin-bottom:0}
+label.lab{display:block;font-weight:600;font-size:13.5px;margin-bottom:6px;color:var(--portu-dark)}
+.hint{font-size:12px;color:var(--gray-2);font-weight:400;margin-top:4px}
+input[type=number],select{
+  width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:14.5px;font-weight:600;color:var(--portu-dark);background:#fff;
+  transition:border-color .15s,box-shadow .15s;
+}
+input[type=number]:focus,select:focus{outline:none;border-color:var(--portu-green);box-shadow:0 0 0 3px rgba(0,160,60,.13)}
+.inline{display:flex;gap:10px}
+.inline>div{flex:1}
+.suffix{position:relative}
+.suffix input{padding-right:44px}
+.suffix .u{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--gray-2);font-size:13px;font-weight:600;pointer-events:none}
+
+/* segmented */
+.seg{display:flex;background:var(--bg-2);border-radius:10px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;padding:9px 6px;border-radius:8px;font-family:inherit;font-weight:600;font-size:12.5px;color:var(--gray-3);cursor:pointer;transition:.15s;line-height:1.2}
+.seg button.on{background:#fff;color:var(--portu-dark);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.seg.green button.on{background:var(--portu-green);color:#fff}
+
+/* range */
+.range-row{display:flex;align-items:center;gap:12px}
+input[type=range]{-webkit-appearance:none;appearance:none;height:6px;border-radius:5px;background:var(--bg-2);flex:1;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--portu-green);cursor:pointer;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--portu-green);cursor:pointer;border:3px solid #fff}
+.range-val{min-width:58px;text-align:right;font-weight:700;font-size:15px}
+
+/* toggle */
+.toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px;background:var(--bg);border-radius:10px;margin-bottom:9px}
+.toggle .t-lab{font-size:13px;font-weight:600}
+.toggle .t-sub{font-size:11.5px;color:var(--gray-2);font-weight:400}
+.sw{position:relative;width:44px;height:25px;flex:none}
+.sw input{opacity:0;width:0;height:0}
+.sw .sl{position:absolute;inset:0;background:var(--gray-1);border-radius:25px;transition:.2s;cursor:pointer}
+.sw .sl:before{content:"";position:absolute;width:19px;height:19px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.sw input:checked+.sl{background:var(--portu-green)}
+.sw input:checked+.sl:before{transform:translateX(19px)}
+
+.divider{height:1px;background:var(--line);margin:18px 0}
+
+.ret-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(0,160,60,.1);color:var(--green-3);font-weight:700;font-size:12px;padding:3px 9px;border-radius:20px;margin-top:6px}
+.ret-edit{display:flex;align-items:center;gap:8px;margin-top:8px}
+.ret-edit label{font-size:12px;color:var(--gray-3);font-weight:600}
+.ret-edit .suffix{width:110px}
+.ret-edit input{padding:8px 10px;font-size:13px}
+
+/* Results */
+.result-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:4px}
+.result-head h2{font-size:21px;font-weight:700}
+.result-sub{color:var(--gray-3);font-size:13.5px;margin-bottom:18px}
+
+.winner{border-radius:var(--radius);padding:18px 20px;margin-bottom:20px;color:#fff;background:linear-gradient(120deg,var(--portu-green),var(--green-3));box-shadow:var(--shadow)}
+.winner .wl{font-size:12px;text-transform:uppercase;letter-spacing:.08em;opacity:.85;font-weight:700}
+.winner .wm{font-size:19px;font-weight:700;margin:3px 0 2px}
+.winner .wd{font-size:13.5px;opacity:.95}
+
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.scn{border:1.5px solid var(--line);border-radius:14px;padding:16px;position:relative;transition:.2s;background:#fff}
+.scn.best{border-color:var(--portu-green);box-shadow:0 0 0 3px rgba(0,160,60,.12)}
+.scn .badge-best{position:absolute;top:-11px;left:16px;background:var(--portu-green);color:#fff;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}
+.scn h3{font-size:14.5px;font-weight:700;margin-bottom:2px}
+.scn .scn-dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:middle}
+.scn .big{font-size:23px;font-weight:700;margin:8px 0 2px;letter-spacing:-.01em}
+.scn .big-lab{font-size:11px;color:var(--gray-2);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.scn .rows{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.rrow{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:3px 0}
+.rrow .rk{color:var(--gray-3);display:flex;align-items:center;gap:6px}
+.rrow .rv{font-weight:700}
+.rrow .sq{width:9px;height:9px;border-radius:2px;display:inline-block}
+.rrow.tot{border-top:1px dashed var(--line);margin-top:6px;padding-top:7px;font-size:13px}
+
+.chart-card{margin-bottom:22px}
+.chart-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.chart-head h3{font-size:16px;font-weight:700}
+.legend{display:flex;gap:16px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--gray-3)}
+.legend i{width:14px;height:4px;border-radius:2px;display:inline-block}
+#chart,#barchart{width:100%;display:block}
+.chart-note{font-size:11.5px;color:var(--gray-2);margin-top:8px}
+
+.tip{position:fixed;pointer-events:none;background:var(--portu-dark);color:#fff;padding:9px 12px;border-radius:9px;font-size:12px;box-shadow:var(--shadow-lg);opacity:0;transition:opacity .12s;z-index:50;max-width:230px}
+.tip b{color:var(--lime-2)}
+.tip .tl{display:flex;justify-content:space-between;gap:14px;margin:2px 0}
+.tip .tl i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:5px}
+
+/* pros cons */
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:760px){.pc{grid-template-columns:1fr}}
+.pc-card{border-radius:14px;padding:16px;border:1.5px solid var(--line)}
+.pc-card h4{font-size:15px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.pc-card h4 .pill{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;color:#fff}
+.pc-list{font-size:12.5px}
+.pc-list .h{font-weight:700;margin:10px 0 4px;color:var(--gray-3);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+.pc-list li{list-style:none;padding-left:20px;position:relative;margin-bottom:5px;line-height:1.4}
+.pc-list li.plus:before{content:"+";position:absolute;left:4px;color:var(--portu-green);font-weight:700}
+.pc-list li.minus:before{content:"–";position:absolute;left:5px;color:var(--red);font-weight:700}
+
+.acc{border:1px solid var(--line);border-radius:12px;margin-top:12px;overflow:hidden}
+.acc summary{cursor:pointer;padding:14px 16px;font-weight:600;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"+";font-size:20px;color:var(--gray-2)}
+.acc[open] summary:after{content:"–"}
+.acc .acc-body{padding:0 16px 16px;font-size:13px;color:var(--gray-3)}
+.acc .acc-body p{margin-bottom:8px}
+.acc .acc-body strong{color:var(--portu-dark)}
+
+.disclaimer{font-size:11.5px;color:var(--gray-2);margin-top:20px;line-height:1.55;border-top:1px solid var(--line);padding-top:16px}
+.warn{background:#FFF4E5;border:1px solid #F5C689;color:#8a5200;border-radius:10px;padding:10px 12px;font-size:12.5px;margin-top:10px;display:none}
+.warn.show{display:block}
+.badge-mini{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--bg-2);color:var(--gray-3);margin-left:6px}
+
+footer{background:var(--portu-dark);color:#b9a6d8;font-size:12px;padding:22px 0;text-align:center}
+footer a{color:var(--lime-2)}
+
+.section-title{font-size:20px;font-weight:700;margin:36px 0 4px}
+.section-sub{color:var(--gray-3);font-size:14px;margin-bottom:6px}
+h2.blk{font-size:22px;font-weight:700;margin-bottom:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head-in">
+    <img class="logo" src="https://portu.visualbook.pro/assets/img/logos/portu-logo-na-tmave-pozadi-rgb.svg" alt="Portu" onerror="this.style.display='none';document.getElementById('logofb').style.display='block'">
+    <span id="logofb" style="display:none;font-weight:700;font-size:22px;color:#fff">Portu</span>
+    <span class="head-title">Investiční konzultace · DIP vs DPS</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Vyplatí se klientovi <span class="accent">DIP</span>, <span style="color:var(--purple)">DPS</span>, nebo kombinace?</h1>
+  </div>
+
+  <div class="grid">
+    <!-- ============ INPUTS ============ -->
+    <div>
+      <div class="card" style="margin-bottom:20px">
+        <div class="panel-title"><span class="num">1</span> Klient a vklad</div>
+
+        <div class="field">
+          <label class="lab">Celkový měsíční vklad klienta</label>
+          <div class="suffix"><input type="number" id="monthly" value="3000" min="0" step="100"><span class="u">Kč / měs</span></div>
+          <div class="hint">Vlastní peníze klienta. V každém scénáři se posílá stejná částka – jen jinam.</div>
+        </div>
+
+        <div class="field">
+          <label class="lab">Investiční horizont</label>
+          <div class="range-row">
+            <input type="range" id="horizon" min="1" max="40" value="25">
+            <span class="range-val"><span id="horizonV">25</span> let</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="lab">Věk klienta <span class="hint" style="display:inline">(nepovinné – hlídá podmínky výběru)</span></label>
+          <div class="suffix"><input type="number" id="age" value="35" min="15" max="70" step="1"><span class="u">let</span></div>
+        </div>
+
+        <div class="field">
+          <label class="lab">Druh příjmu klienta</label>
+          <div class="seg" id="income">
+            <button data-v="zamestnanec" class="on">Zaměstnanec</button>
+            <button data-v="osvc">OSVČ</button>
+            <button data-v="bez">Bez zdanit. příjmu</button>
+          </div>
+          <div class="hint">Daňový odpočet lze uplatnit jen proti zdanitelnému příjmu (zaměstnanec i OSVČ). „Bez příjmu“ = bez daňové úspory.</div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div class="panel-title"><span class="num">2</span> Příspěvek zaměstnavatele</div>
+        <div class="field">
+          <div class="toggle">
+            <div><div class="t-lab">Zaměstnavatel přispívá</div><div class="t-sub">Osvobozeno do 50 000 Kč/rok, bez státního příspěvku</div></div>
+            <label class="sw"><input type="checkbox" id="empOn"><span class="sl"></span></label>
+          </div>
+        </div>
+        <div id="empBox" style="display:none">
+          <div class="field">
+            <label class="lab">Výše příspěvku zaměstnavatele</label>
+            <div class="suffix"><input type="number" id="empAmt" value="1000" min="0" step="100"><span class="u">Kč / měs</span></div>
+          </div>
+          <div class="field">
+            <label class="lab">Kam zaměstnavatel může přispívat</label>
+            <div class="seg" id="empDest">
+              <button data-v="dps" class="on">Jen do DPS</button>
+              <button data-v="dip">Jen do DIP</button>
+              <button data-v="volba">Klient si volí</button>
+            </div>
+            <div class="hint">Zaměstnavatel přispívá jen do svého produktu. Ve scénáři, který tento produkt nevyužívá (např. „Vše do DPS“ při příspěvku jen do DIP), se příspěvek nezapočítá – klient by o něj přišel. „Klient si volí“ = příspěvek jde tam, kam i vlastní peníze.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div class="panel-title"><span class="num">3</span> Volba produktů</div>
+        <div class="field">
+          <label class="lab" style="color:var(--purple)">DPS – účastnický fond</label>
+          <select id="dpsFund"></select>
+          <div class="ret-edit">
+            <label>Předpokládané zhodnocení</label>
+            <div class="suffix"><input type="number" id="dpsRet" step="0.1"><span class="u">% p.a.</span></div>
+          </div>
+          <div class="hint" id="dpsHint"></div>
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <label class="lab" style="color:var(--portu-green)">DIP – Portfolio od Portu</label>
+          <select id="dipProf"></select>
+          <div class="ret-edit">
+            <label>Předpokládané zhodnocení</label>
+            <div class="suffix"><input type="number" id="dipRet" step="0.1"><span class="u">% p.a.</span></div>
+          </div>
+          <div class="hint" id="dipHint"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="panel-title"><span class="num">4</span> Kombinace a předpoklady</div>
+        <div class="field">
+          <label class="lab">Rozdělení vkladu ve scénáři „Kombinace“</label>
+          <div class="range-row">
+            <input type="range" id="split" min="0" max="100" value="50" step="5">
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-top:4px">
+            <span style="color:var(--portu-green)"><span id="splitDip">50</span>% DIP</span>
+            <span style="color:var(--purple)"><span id="splitDps">50</span>% DPS</span>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <label class="lab">Roční poplatek DPS (penzijní společnost)</label>
+          <div class="seg" id="dpsFeeSeg">
+            <button data-v="0" class="on">Žádný</button>
+            <button data-v="0.5">0,5 %</button>
+            <button data-v="1">1 %</button>
+          </div>
+        </div>
+        <div class="toggle">
+          <div><div class="t-lab">Roční poplatek DIP 0,3 %</div></div>
+          <label class="sw"><input type="checkbox" id="dipFee" checked><span class="sl"></span></label>
+        </div>
+        <div class="divider"></div>
+        <div class="toggle" style="background:rgba(150,70,170,.07);border:1px solid rgba(150,70,170,.25)">
+          <div><div class="t-lab" style="color:var(--purple)">Nová pravidla DPS (od 2027)</div><div class="t-sub">40 % státní podpora do 29 let (strop 680 Kč/měs) + výběr 1/3 před 36. rokem</div></div>
+          <label class="sw"><input type="checkbox" id="newRules" checked><span class="sl"></span></label>
+        </div>
+        <div class="divider"></div>
+        <div class="toggle">
+          <div><div class="t-lab">Reinvestovat daňovou úsporu</div><div class="t-sub">15 % z odečtu se každý rok vloží zpět (jako státní příspěvek)</div></div>
+          <label class="sw"><input type="checkbox" id="reinv" checked><span class="sl"></span></label>
+        </div>
+        <div class="toggle">
+          <div><div class="t-lab">Zdanit výnos při výplatě</div><div class="t-sub">15 % daň z výnosové složky (jednorázová výplata)</div></div>
+          <label class="sw"><input type="checkbox" id="taxout"><span class="sl"></span></label>
+        </div>
+        <div class="warn" id="empWarn"></div>
+      </div>
+    </div>
+
+    <!-- ============ RESULTS ============ -->
+    <div>
+      <div class="result-head"><h2>Výsledek modelace</h2></div>
+      <div class="result-sub" id="resSub"></div>
+
+      <div class="winner" id="winner"></div>
+
+      <div class="cols" id="cols"></div>
+
+      <div id="flexNote"></div>
+
+      <div class="card chart-card">
+        <div class="chart-head">
+          <h3>Vývoj hodnoty v čase</h3>
+          <div class="legend">
+            <span><i style="background:#00A03C"></i> Vše do DIP</span>
+            <span><i style="background:#9646AA"></i> Vše do DPS</span>
+            <span><i style="background:#E65B0C"></i> Kombinace</span>
+          </div>
+        </div>
+        <svg id="chart" viewBox="0 0 720 340" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="chart-note" id="chartNote"></div>
+      </div>
+
+      <div class="card chart-card">
+        <div class="chart-head"><h3>Z čeho se skládá konečná hodnota</h3></div>
+        <div class="legend" style="margin-bottom:10px">
+          <span><i style="width:12px;height:12px;border-radius:3px;background:#1E0A46"></i> Vlastní vklady</span>
+          <span><i style="width:12px;height:12px;border-radius:3px;background:#0075FF"></i> Zaměstnavatel</span>
+          <span><i style="width:12px;height:12px;border-radius:3px;background:#B4DC1E"></i> Státní příspěvek</span>
+          <span><i style="width:12px;height:12px;border-radius:3px;background:#96B40A"></i> Daňová úspora</span>
+          <span><i style="width:12px;height:12px;border-radius:3px;background:#00A03C"></i> Zhodnocení</span>
+        </div>
+        <svg id="barchart" viewBox="0 0 720 260" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+
+      <div class="card">
+        <h2 class="blk">Výhody a nevýhody produktů</h2>
+        <div class="pc">
+          <div class="pc-card" style="border-color:rgba(0,160,60,.4)">
+            <h4><span class="pill" style="background:var(--portu-green)">DIP</span> Dlouhodobý investiční produkt</h4>
+            <ul class="pc-list">
+              <div class="h">Výhody</div>
+              <li class="plus">Volnost investice – ETF, akcie, fondy (u Portu hotová portfolia 1–10).</li>
+              <li class="plus">Historicky vyšší výnosový potenciál než regulované penzijní fondy.</li>
+              <li class="plus">Daňový odpočet z celého vkladu (až 48 000 Kč/rok, společně s DPS).</li>
+              <li class="plus">Příspěvek zaměstnavatele osvobozen do 50 000 Kč/rok.</li>
+              <div class="h">Nevýhody</div>
+              <li class="minus">Žádný státní příspěvek.</li>
+              <li class="minus">Vázanost delší: min. 10 let a zároveň věk 60 let.</li>
+              <li class="minus">Tržní riziko a kolísání hodnoty nese klient.</li>
+            </ul>
+          </div>
+          <div class="pc-card" style="border-color:rgba(150,70,170,.4)">
+            <h4><span class="pill" style="background:var(--purple)">DPS</span> Doplňkové penzijní spoření</h4>
+            <ul class="pc-list">
+              <div class="h">Výhody</div>
+              <li class="plus">Státní příspěvek až 340 Kč/měs (4 080 Kč/rok).</li>
+              <li class="plus"><strong>Nově od 2027:</strong> pro spořící do 29 let dvojnásobná podpora 40 % (až 680 Kč/měs).</li>
+              <li class="plus"><strong>Nově od 2027:</strong> jednorázový výběr až 1/3 před 36. rokem bez ztráty podpory a daně.</li>
+              <li class="plus">Daňový odpočet z části vkladu nad 1 700 Kč/měs.</li>
+              <li class="plus">Kratší vázanost: min. 5 let a věk 60 let.</li>
+              <li class="plus">Nižší, zákonem regulované poplatky; konzervativní fond chrání jistinu.</li>
+              <div class="h">Nevýhody</div>
+              <li class="minus">Užší výběr fondů, obvykle nižší dlouhodobý výnos.</li>
+              <li class="minus">Státní příspěvek jen z vlastních vkladů (ne od zaměstnavatele).</li>
+              <li class="minus">Odpočet až z částky nad 1 700 Kč/měs, ne z celého vkladu.</li>
+            </ul>
+          </div>
+        </div>
+
+        <details class="acc"><summary>Jak nástroj počítá (metodika a legislativa 2025/2026)</summary>
+          <div class="acc-body">
+            <p><strong>Státní příspěvek (jen DPS):</strong> 20 % z měsíčního vlastního vkladu v pásmu 500–1 700 Kč, tj. 100–340 Kč/měs. Vklad pod 500 Kč = 0 Kč, nad 1 700 Kč = strop 340 Kč/měs (4 080 Kč/rok). Počítá se jen z vkladů klienta, ne od zaměstnavatele.</p>
+            <p><strong>Schválené změny DPS (účinnost od 2027, přepínatelné):</strong> pro spořící <strong>do 29 let</strong> se podpora zvyšuje na <strong>40 %</strong> vkladu (strop 680 Kč/měs) – modelace ji počítá jen po dobu, kdy je klientovi méně než 29 let, a dál přechází na 20 %. Nově lze také <strong>jednorázově vybrat až 1/3</strong> naspořeného <strong>před dovršením 36 let</strong> bez ztráty podpory a bez zdanění (nástroj ji ukazuje jako dostupnou likviditu, neodečítá ji z akumulace). U dětí klesá minimální vklad pro nárok na podporu na 100 Kč. Transformované fondy skončí k 31. 12. 2036. Změny procházejí legislativním procesem.</p>
+            <p><strong>Daňový odpočet (DIP i DPS):</strong> společný roční limit 48 000 Kč, úspora 15 % (max 7 200 Kč/rok). U DIP se odečítá celý vklad, u DPS jen část nad 1 700 Kč/měs (tj. roční vklad − 20 400 Kč). Uplatní jen klient se zdanitelným příjmem.</p>
+            <p><strong>Příspěvek zaměstnavatele:</strong> osvobozen od daně a odvodů do 50 000 Kč/rok (společně DIP+DPS). Nezakládá nárok na státní příspěvek a nevstupuje do osobního limitu 48 000 Kč. Od 1/2026 navíc povinný příspěvek u rizikových profesí (kategorie 3).</p>
+            <p><strong>Podmínky výběru se zachováním výhod:</strong> DPS min. 60 měsíců a věk 60 let; DIP min. 120 měsíců (10 let) a věk 60 let.</p>
+            <p><strong>Zhodnocení a poplatky:</strong> u DPS fondů se používá <strong>10letý průměr p.a.</strong> (geometrický, 2016–2025) ze zveřejněné výkonnosti fondů; u portfolií Portu <strong>čistá 10letá p.a. z tabulky + 1 %</strong> (poplatek zpět) jako hrubý srovnatelný základ. Volitelný roční poplatek – DPS 0,5 nebo 1 %, DIP 0,3 % – snižuje výnos každý rok po celý horizont. Vše lze ručně přepsat. Počítá se měsíční složené úročení, vklad konstantní. Pozn.: publikovaná výkonnost fondů je již po jejich vlastních nákladech, poplatek DPS je proto citlivostní vrstva navíc.</p>
+            <p><strong>Zdanění výplaty:</strong> volitelně 15 % z výnosové složky (zjednodušený model jednorázové výplaty). Anuitní penze či jiné formy výplaty mohou být daňově výhodnější.</p>
+            <p style="color:var(--gray-2)">Nástroj je orientační pomůcka poradce, nenahrazuje daňové ani investiční poradenství. Minulé výnosy nejsou zárukou budoucích.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="disclaimer">
+        Modelace je orientační a vychází ze zadaných předpokladů a historických průměrů zhodnocení, které nejsou zárukou budoucích výnosů. Investice na kapitálových trzích nejsou bez rizika, hodnota kolísá. Nástroj nezohledňuje individuální daňovou situaci klienta ani všechny formy výplaty. Zdroje výnosů: portu.cz, veřejná srovnání účastnických fondů (penize.cz, banky.cz) k roku 2025. Legislativa dle stavu 2025/2026.
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">Portu · interní pomůcka pro investiční poradce · <a href="https://www.portu.cz/investicni-konzultace" target="_blank">portu.cz/investicni-konzultace</a></div>
+</footer>
+
+<div class="tip" id="tip"></div>
+
+<script>
+/* ============================ DATA ============================ */
+const DPS_FUNDS = [
+  {id:'cs_kons',    label:'ČS Povinný konzervativní fond', comp:'Česká spořitelna', cat:'Konzervativní', ret:1.26},
+  {id:'conseq_dl',  label:'Conseq Dluhopisový (konzervativní)', comp:'Conseq', cat:'Konzervativní', ret:2.85},
+  {id:'cs_vyv',     label:'ČS Vyvážený fond', comp:'Česká spořitelna', cat:'Vyvážený', ret:5.19},
+  {id:'csob_vyv',   label:'ČSOB Vyvážený fond', comp:'ČSOB', cat:'Vyvážený', ret:4.49},
+  {id:'conseq_akc', label:'Conseq Globální akciový fond', comp:'Conseq', cat:'Dynamický', ret:8.59},
+  {id:'cs_dyn',     label:'ČS Dynamický fond', comp:'Česká spořitelna', cat:'Dynamický', ret:8.51},
+];
+// Portu: ret = hrubý základ (10letá čistá p.a. + 1 % zpět za poplatek); net = původní čistá 10letá p.a.
+const PORTU = [
+  {id:'p1',  label:'Portfolio 1 – konzervativní', ret:3.47, net:2.47},
+  {id:'p5',  label:'Portfolio 5 – vyvážené', ret:7.44, net:6.44},
+  {id:'p10', label:'Portfolio 10 – dynamické', ret:11.07, net:10.07},
+];
+const COLORS = {dip:'#00A03C', dps:'#9646AA', combo:'#E65B0C'};
+
+/* ============================ STATE ============================ */
+const S = {
+  monthly:3000, horizon:25, age:35, income:'zamestnanec',
+  empOn:false, empAmt:1000, empDest:'dps',
+  dpsFund:'cs_vyv', dpsRet:5.19, dipProf:'p5', dipRet:7.44,
+  split:50, reinv:true, taxout:false,
+  dpsFee:0,        // roční poplatek penzijní společnosti: 0 / 0.5 / 1 (%)
+  dipFee:true,     // roční poplatek DIP 0,3 % zapnut/vypnut
+  newRules:true    // schválené změny DPS od 2027 (40 % do 29 let, výběr 1/3 před 36)
+};
+// efektivní roční zhodnocení po odečtení modelovaného poplatku
+const dipNet = () => S.dipRet - (S.dipFee ? 0.3 : 0);
+const dpsNet = () => S.dpsRet - S.dpsFee;
+
+/* ============================ HELPERS ============================ */
+const fmt = n => Math.round(n).toLocaleString('cs-CZ').replace(/\s/g,' ');
+const fmtK = n => fmt(n)+' Kč';
+
+// state contribution per month from own DPS monthly contribution.
+// Od 2027 (newRules): 40 % pro spořící do 29 let, jinak 20 %. Strop 1700 Kč základu.
+function stateMonthlyAt(ownDpsMonthly, ageNow){
+  if(ownDpsMonthly < 500) return 0;
+  const base = Math.min(ownDpsMonthly, 1700);
+  const young = S.newRules && S.age >= 15 && ageNow < 29;
+  return (young ? 0.40 : 0.20) * base; // young: 200..680, jinak 100..340
+}
+
+/* Core engine: given monthly own->DIP, own->DPS, employer->DIP, employer->DPS,
+   returns yearly series + breakdown. */
+function simulate(ownDip, ownDps, empDip, empDps){
+  const months = S.horizon*12;
+  const rD = Math.pow(1+dipNet()/100, 1/12)-1;
+  const rP = Math.pow(1+dpsNet()/100, 1/12)-1;
+  const stM0 = stateMonthlyAt(ownDps, S.age); // reprezentativní (1. rok) pro popisky
+
+  // annual tax deduction base (combined DIP + DPS-above-1700)
+  let taxRefundAnnual = 0;
+  if(S.income !== 'bez'){
+    const dipAnnual = ownDip*12;
+    const dpsAnnual = ownDps*12;
+    const base = Math.min(dipAnnual + Math.max(0, dpsAnnual - 20400), 48000);
+    taxRefundAnnual = 0.15*base;
+  }
+  // where reinvested refund goes: follow own-money split
+  const ownTot = ownDip+ownDps;
+  const refDipShare = ownTot>0 ? ownDip/ownTot : 0;
+
+  let potDip=0, potDps=0;
+  let cOwn=0, cEmp=0, cState=0, cRefundInvested=0, refundCash=0;
+  let dpsAt36=null;                            // hodnota DPS potu v okamžiku dovršení 36 let
+  const series=[{y:0,v:0}];
+
+  for(let m=1;m<=months;m++){
+    const ageNow = S.age + Math.floor((m-1)/12);  // věk v daném roce
+    // grow
+    potDip*=(1+rD); potDps*=(1+rP);
+    // contributions
+    potDip+=ownDip+empDip; potDps+=ownDps+empDps;
+    cOwn+=ownDip+ownDps; cEmp+=empDip+empDps;
+    // state contribution (credited into DPS) – věkově citlivé dle pravidel
+    const stM = stateMonthlyAt(ownDps, ageNow);
+    potDps+=stM; cState+=stM;
+    // zachytit hodnotu DPS potu v roce dovršení 36 let (pro likviditu 1/3)
+    if(dpsAt36===null && S.age>=15 && S.age<36 && ageNow>=36) dpsAt36 = potDps;
+    // end of year: tax refund
+    if(m%12===0 && taxRefundAnnual>0){
+      if(S.reinv){
+        potDip+=taxRefundAnnual*refDipShare;
+        potDps+=taxRefundAnnual*(1-refDipShare);
+        cRefundInvested+=taxRefundAnnual;
+      } else {
+        refundCash+=taxRefundAnnual;
+      }
+    }
+    if(m%12===0) series.push({y:m/12, v:potDip+potDps});
+  }
+
+  const gross = potDip+potDps;
+  const principal = cOwn+cEmp+cState+cRefundInvested; // money that entered pots
+  const gains = Math.max(0, gross-principal);
+  const tax = S.taxout ? 0.15*gains : 0;
+  const netValue = gross - tax;                 // value inside products after payout tax
+  const totalBenefit = netValue + refundCash;   // + tax refund taken as cash (if not reinvested)
+
+  return {
+    series, gross, netValue, totalBenefit, tax,
+    own:cOwn, emp:cEmp, state:cState,
+    refundInvested:cRefundInvested, refundCash,
+    gains: netValue - principal - (S.reinv?0:0), // net gains shown
+    grossGains: gains,
+    stM0, dpsAt36
+  };
+}
+
+/* Build the three scenarios from current state */
+function scenarios(){
+  const own = S.monthly;
+  const emp = S.empOn ? S.empAmt : 0;
+  /* Příspěvek zaměstnavatele podle scénáře.
+     Klíčové pravidlo: zaměstnavatel přispívá jen do svého produktu. Když daný
+     scénář tento produkt nevyužívá, klient by neměl kam příspěvek dostat, takže
+     se v tom scénáři nezapočítá (klient by o něj přišel).
+     scn: 'A' = vše DIP, 'B' = vše DPS, 'C' = kombinace (využívá oba dle poměru). */
+  function empFor(scn){
+    if(!S.empOn) return {eDip:0, eDps:0};
+    if(S.empDest==='dip'){
+      // zaměstnavatel jen do DIP -> jen ve scénářích, které DIP využívají (A, C)
+      return (scn==='B') ? {eDip:0, eDps:0} : {eDip:emp, eDps:0};
+    }
+    if(S.empDest==='dps'){
+      // zaměstnavatel jen do DPS -> jen ve scénářích, které DPS využívají (B, C)
+      return (scn==='A') ? {eDip:0, eDps:0} : {eDip:0, eDps:emp};
+    }
+    // 'volba' -> zaměstnavatel jde tam, kam v daném scénáři míří i vlastní peníze
+    if(scn==='A') return {eDip:emp, eDps:0};
+    if(scn==='B') return {eDip:0, eDps:emp};
+    const f=S.split/100; return {eDip:emp*f, eDps:emp*(1-f)};
+  }
+  let e=empFor('A'); const A=simulate(own,0,e.eDip,e.eDps);
+  e=empFor('B');     const B=simulate(0,own,e.eDip,e.eDps);
+  const f=S.split/100; e=empFor('C'); const C=simulate(own*f, own*(1-f), e.eDip, e.eDps);
+  return {A,B,C};
+}
+
+/* ============================ RENDER ============================ */
+function renderScenarioCards(sc){
+  const items=[
+    {key:'A',data:sc.A,title:'Vše do DIP',color:COLORS.dip,desc:'100 % vkladu → Portu DIP'},
+    {key:'B',data:sc.B,title:'Vše do DPS',color:COLORS.dps,desc:'100 % vkladu → penzijní fond'},
+    {key:'C',data:sc.C,title:'Kombinace',color:COLORS.combo,desc:`${S.split}% DIP · ${100-S.split}% DPS`},
+  ];
+  const best=[...items].sort((a,b)=>b.data.totalBenefit-a.data.totalBenefit)[0].key;
+  const el=document.getElementById('cols'); el.innerHTML='';
+  items.forEach(it=>{
+    const d=it.data;
+    const refundRow = d.refundInvested>0
+      ? `<div class="rrow"><span class="rk"><span class="sq" style="background:#96B40A"></span>Daňová úspora (reinv.)</span><span class="rv">${fmtK(d.refundInvested)}</span></div>`
+      : (d.refundCash>0 ? `<div class="rrow"><span class="rk"><span class="sq" style="background:#96B40A"></span>Daňová úspora (hotově)</span><span class="rv">${fmtK(d.refundCash)}</span></div>`:'');
+    el.insertAdjacentHTML('beforeend',`
+      <div class="scn ${it.key===best?'best':''}">
+        ${it.key===best?'<span class="badge-best">Nejvýhodnější</span>':''}
+        <h3><span class="scn-dot" style="background:${it.color}"></span>${it.title}</h3>
+        <div class="big-lab">${it.desc}</div>
+        <div class="big" style="color:${it.color}">${fmtK(d.totalBenefit)}</div>
+        <div class="big-lab">${S.taxout?'čistá hodnota po zdanění':'celkový přínos'}${d.refundCash>0?' vč. daň. úspory':''}</div>
+        <div class="rows">
+          <div class="rrow"><span class="rk"><span class="sq" style="background:#1E0A46"></span>Vlastní vklady</span><span class="rv">${fmtK(d.own)}</span></div>
+          ${d.emp>0?`<div class="rrow"><span class="rk"><span class="sq" style="background:#0075FF"></span>Zaměstnavatel</span><span class="rv">${fmtK(d.emp)}</span></div>`:''}
+          ${d.state>0?`<div class="rrow"><span class="rk"><span class="sq" style="background:#B4DC1E"></span>Státní příspěvek</span><span class="rv">${fmtK(d.state)}</span></div>`:''}
+          ${refundRow}
+          <div class="rrow"><span class="rk"><span class="sq" style="background:#00A03C"></span>Zhodnocení${S.taxout?' (po dani)':''}</span><span class="rv">${fmtK(d.netValue - d.own - d.emp - d.state - d.refundInvested)}</span></div>
+          <div class="rrow tot"><span class="rk">Celkem</span><span class="rv" style="color:${it.color}">${fmtK(d.totalBenefit)}</span></div>
+        </div>
+      </div>`);
+  });
+  return best;
+}
+
+function renderWinner(sc,best){
+  const map={A:{t:'Vše do DIP',c:COLORS.dip},B:{t:'Vše do DPS',c:COLORS.dps},C:{t:'Kombinace',c:COLORS.combo}};
+  const vals={A:sc.A.totalBenefit,B:sc.B.totalBenefit,C:sc.C.totalBenefit};
+  const sorted=Object.entries(vals).sort((a,b)=>b[1]-a[1]);
+  const win=sorted[0], second=sorted[1];
+  const diff=win[1]-second[1];
+  const w=document.getElementById('winner');
+  w.style.background=`linear-gradient(120deg, ${map[best].c}, ${shade(map[best].c,-18)})`;
+  w.innerHTML=`
+    <div class="wl">Doporučení modelace</div>
+    <div class="wm">${map[best].t} — ${fmtK(win[1])}</div>
+    <div class="wd">O <strong>${fmtK(diff)}</strong> více než druhá nejlepší varianta (${map[second[0]].t}) na horizontu ${S.horizon} let.</div>`;
+}
+
+function shade(hex,pct){
+  const n=parseInt(hex.slice(1),16);let r=(n>>16)&255,g=(n>>8)&255,b=n&255;
+  r=Math.max(0,Math.min(255,r+pct/100*255));g=Math.max(0,Math.min(255,g+pct/100*255));b=Math.max(0,Math.min(255,b+pct/100*255));
+  return `#${((1<<24)+(Math.round(r)<<16)+(Math.round(g)<<8)+Math.round(b)).toString(16).slice(1)}`;
+}
+
+/* ---------- Line chart (SVG) ---------- */
+let chartData=null;
+function renderChart(sc){
+  const W=720,H=340,pad={l:64,r:16,t:16,b:34};
+  const series={A:sc.A.series,B:sc.B.series,C:sc.C.series};
+  const maxV=Math.max(...['A','B','C'].flatMap(k=>series[k].map(p=>p.v)),1);
+  const yrs=S.horizon;
+  const X=y=>pad.l+(y/yrs)*(W-pad.l-pad.r);
+  const Y=v=>H-pad.b-(v/maxV)*(H-pad.t-pad.b);
+  const svg=document.getElementById('chart');
+  let g='';
+  // gridlines + y labels
+  const steps=5;
+  for(let i=0;i<=steps;i++){
+    const v=maxV*i/steps, y=Y(v);
+    g+=`<line x1="${pad.l}" y1="${y}" x2="${W-pad.r}" y2="${y}" stroke="#EDEDED" stroke-width="1"/>`;
+    g+=`<text x="${pad.l-8}" y="${y+4}" text-anchor="end" font-size="11" fill="#969696">${fmtShort(v)}</text>`;
+  }
+  // x labels
+  const xt=niceTicks(yrs);
+  xt.forEach(t=>{ g+=`<text x="${X(t)}" y="${H-pad.b+18}" text-anchor="middle" font-size="11" fill="#969696">${t}</text>`; });
+  g+=`<text x="${(pad.l+W-pad.r)/2}" y="${H-2}" text-anchor="middle" font-size="11" fill="#646464" font-weight="600">roky</text>`;
+  // lines
+  const cols={A:COLORS.dip,B:COLORS.dps,C:COLORS.combo};
+  ['A','B','C'].forEach(k=>{
+    const pts=series[k].map(p=>`${X(p.y)},${Y(p.v)}`).join(' ');
+    g+=`<polyline points="${pts}" fill="none" stroke="${cols[k]}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+  });
+  // end dots
+  ['A','B','C'].forEach(k=>{const p=series[k][series[k].length-1];g+=`<circle cx="${X(p.y)}" cy="${Y(p.v)}" r="4.5" fill="${cols[k]}"/>`;});
+  // hover overlay
+  g+=`<rect id="hoverLayer" x="${pad.l}" y="${pad.t}" width="${W-pad.l-pad.r}" height="${H-pad.t-pad.b}" fill="transparent"/>`;
+  g+=`<line id="hoverLine" x1="0" y1="${pad.t}" x2="0" y2="${H-pad.b}" stroke="#1E0A46" stroke-width="1" stroke-dasharray="4 3" opacity="0"/>`;
+  svg.innerHTML=g;
+  chartData={series,X,Y,pad,W,H,yrs,maxV,cols};
+  attachHover();
+}
+function fmtShort(v){ if(v>=1e6)return (v/1e6).toFixed(1).replace('.',',')+' M'; if(v>=1e3)return Math.round(v/1e3)+' tis.'; return Math.round(v);}
+function niceTicks(yrs){const out=[];const step=yrs<=10?2:(yrs<=20?5:10);for(let t=0;t<=yrs;t+=step)out.push(t);if(out[out.length-1]!==yrs)out.push(yrs);return out;}
+
+function attachHover(){
+  const svg=document.getElementById('chart');
+  const layer=document.getElementById('hoverLayer');
+  const line=document.getElementById('hoverLine');
+  const tip=document.getElementById('tip');
+  const names={A:'Vše do DIP',B:'Vše do DPS',C:'Kombinace'};
+  function move(evt){
+    const r=svg.getBoundingClientRect();
+    const sx=(evt.clientX-r.left)/r.width*chartData.W;
+    const {pad,W,yrs,X}=chartData;
+    let yr=Math.round(((sx-pad.l)/(W-pad.l-pad.r))*yrs);
+    yr=Math.max(0,Math.min(yrs,yr));
+    const px=X(yr);
+    line.setAttribute('x1',px);line.setAttribute('x2',px);line.setAttribute('opacity','1');
+    let rows='';
+    ['A','B','C'].forEach(k=>{
+      const p=chartData.series[k][yr];
+      if(p)rows+=`<div class="tl"><span><i style="background:${chartData.cols[k]}"></i>${names[k]}</span><b>${fmtK(p.v)}</b></div>`;
+    });
+    tip.innerHTML=`<div style="font-weight:700;margin-bottom:3px">Rok ${yr}</div>${rows}`;
+    tip.style.opacity='1';
+    let tx=evt.clientX+16, ty=evt.clientY-10;
+    if(tx+240>window.innerWidth)tx=evt.clientX-240;
+    tip.style.left=tx+'px';tip.style.top=ty+'px';
+  }
+  layer.addEventListener('mousemove',move);
+  layer.addEventListener('mouseleave',()=>{tip.style.opacity='0';line.setAttribute('opacity','0');});
+}
+
+/* ---------- Stacked bar chart ---------- */
+function renderBars(sc){
+  const W=720,H=260,pad={l:64,r:16,t:10,b:34};
+  const data=[
+    {k:'Vše do DIP',d:sc.A},{k:'Vše do DPS',d:sc.B},{k:'Kombinace',d:sc.C}
+  ];
+  const parts=d=>[
+    {v:d.own,c:'#1E0A46'},
+    {v:d.emp,c:'#0075FF'},
+    {v:d.state,c:'#B4DC1E'},
+    {v:(S.reinv?d.refundInvested:d.refundCash),c:'#96B40A'},
+    {v:Math.max(0,d.netValue - d.own - d.emp - d.state - d.refundInvested),c:'#00A03C'},
+  ];
+  const totals=data.map(x=>x.d.totalBenefit);
+  const maxV=Math.max(...totals,1)*1.1;
+  const Y=v=>H-pad.b-(v/maxV)*(H-pad.t-pad.b);
+  const bw=68, gap=(W-pad.l-pad.r-bw*3)/2;
+  let g='';
+  const steps=4;
+  for(let i=0;i<=steps;i++){const v=maxV*i/steps,y=Y(v);g+=`<line x1="${pad.l}" y1="${y}" x2="${W-pad.r}" y2="${y}" stroke="#EDEDED"/><text x="${pad.l-8}" y="${y+4}" text-anchor="end" font-size="11" fill="#969696">${fmtShort(v)}</text>`;}
+  data.forEach((x,i)=>{
+    const cx=pad.l+i*(bw+gap);
+    let acc=0;
+    parts(x.d).forEach(p=>{
+      if(p.v<=0)return;
+      const y0=Y(acc), y1=Y(acc+p.v);
+      g+=`<rect x="${cx}" y="${y1}" width="${bw}" height="${Math.max(0,y0-y1)}" fill="${p.c}"><title>${fmtK(p.v)}</title></rect>`;
+      acc+=p.v;
+    });
+    g+=`<text x="${cx+bw/2}" y="${Y(acc)-7}" text-anchor="middle" font-size="12" font-weight="700" fill="#1E0A46">${fmtShort(acc)}</text>`;
+    g+=`<text x="${cx+bw/2}" y="${H-pad.b+18}" text-anchor="middle" font-size="11.5" fill="#646464" font-weight="600">${x.k}</text>`;
+  });
+  document.getElementById('barchart').innerHTML=g;
+}
+
+/* ============================ ORCHESTRATION ============================ */
+function recalc(){
+  const sc=scenarios();
+  const best=renderScenarioCards(sc);
+  renderWinner(sc,best);
+  renderChart(sc);
+  renderBars(sc);
+  // subtitle
+  const pc=x=>x.toFixed(2).replace('.',',');
+  document.getElementById('resSub').innerHTML=
+    `Vklad <strong>${fmtK(S.monthly)}/měs</strong> po dobu <strong>${S.horizon} let</strong>${S.empOn?` · zaměstnavatel <strong>${fmtK(S.empAmt)}/měs</strong>`:''} · čisté zhodnocení po poplatku: DPS <strong>${pc(dpsNet())} %</strong> · DIP <strong>${pc(dipNet())} %</strong>`;
+  document.getElementById('chartNote').textContent=
+    `Konečná hodnota za ${S.horizon} let: Vše DIP ${fmtK(sc.A.totalBenefit)} · Vše DPS ${fmtK(sc.B.totalBenefit)} · Kombinace ${fmtK(sc.C.totalBenefit)}.`;
+  renderFlexNote(sc);
+  // warnings
+  checkWarnings();
+}
+
+function renderFlexNote(sc){
+  const el=document.getElementById('flexNote');
+  const box=(html)=>`<div class="card" style="background:rgba(150,70,170,.06);border:1px solid rgba(150,70,170,.28);margin-bottom:22px;padding:16px 18px">${html}</div>`;
+  if(!S.newRules){ el.innerHTML=''; return; }
+  let parts=[];
+  const young = S.age>=15 && S.age<29;
+  if(young) parts.push(`<div style="font-size:13.5px;margin-bottom:6px"><strong style="color:var(--purple)">Vyšší podpora pro mladé (do 29 let):</strong> dokud je klientovi méně než 29 let, počítá modelace <strong>40 % státní podporu</strong> (až 680 Kč/měs místo 340 Kč). Po 29. roce přechází na 20 %.</div>`);
+  // liquidity 1/3 before 36 – use all-DPS scenario value at age 36
+  if(S.age>=15 && S.age<36){
+    const v=sc.B.dpsAt36;
+    if(v){
+      parts.push(`<div style="font-size:13.5px"><strong style="color:var(--purple)">Flexibilita DPS:</strong> před 36. rokem lze jednorázově vybrat <strong>až 1/3</strong> naspořeného v DPS bez ztráty podpory a bez daně. Ve scénáři „Vše do DPS“ by k 36 letům byla dostupná rezerva cca <strong>${fmtK(v/3)}</strong> (z ${fmtK(v)}). DIP je vázán až do 60 let.</div>`);
+    } else {
+      parts.push(`<div style="font-size:13.5px"><strong style="color:var(--purple)">Flexibilita DPS:</strong> před 36. rokem lze jednorázově vybrat až 1/3 naspořeného v DPS bez ztráty podpory a daně. DIP je vázán až do 60 let.</div>`);
+    }
+  }
+  el.innerHTML = parts.length ? box(parts.join('')) : '';
+}
+
+function checkWarnings(){
+  const w=document.getElementById('empWarn'); let msgs=[];
+  if(S.empOn && S.empAmt*12>50000) msgs.push(`Příspěvek zaměstnavatele ${fmtK(S.empAmt*12)}/rok přesahuje osvobozený limit 50 000 Kč – část nad limit by u zaměstnance podléhala dani a odvodům (model to nepromítá).`);
+  if(S.age){
+    const endAge=S.age+S.horizon;
+    if(endAge<60) msgs.push(`Klientovi bude na konci horizontu ${endAge} let – pro zachování daňových výhod je nutný věk 60 let. Zvažte delší horizont.`);
+    if(S.horizon<10) msgs.push(`Horizont ${S.horizon} let nesplňuje podmínku DIP (min. 10 let) pro zachování daňové podpory.`);
+    else if(S.horizon<5) msgs.push(`Horizont pod 5 let nesplňuje ani podmínku DPS.`);
+  }
+  if(msgs.length){w.classList.add('show');w.innerHTML=msgs.join('<br><br>');}
+  else w.classList.remove('show');
+}
+
+/* ============================ UI WIRING ============================ */
+function initSelects(){
+  const dps=document.getElementById('dpsFund');
+  DPS_FUNDS.forEach(f=>{const o=document.createElement('option');o.value=f.id;o.textContent=`${f.label} · ${f.cat} · ${f.ret.toString().replace('.',',')} % p.a. (10 let)`;dps.appendChild(o);});
+  dps.value=S.dpsFund;
+  const dip=document.getElementById('dipProf');
+  PORTU.forEach(p=>{const o=document.createElement('option');o.value=p.id;o.textContent=`${p.label} · ${p.ret.toString().replace('.',',')} % p.a. (hrubě)`;dip.appendChild(o);});
+  dip.value=S.dipProf;
+  syncProductHints();
+}
+function syncProductHints(){
+  document.getElementById('dpsRet').value=S.dpsRet;
+  document.getElementById('dpsHint').innerHTML='';
+  document.getElementById('dipRet').value=S.dipRet;
+  document.getElementById('dipHint').innerHTML='';
+}
+
+function bind(){
+  document.getElementById('monthly').addEventListener('input',e=>{S.monthly=+e.target.value||0;recalc();});
+  document.getElementById('horizon').addEventListener('input',e=>{S.horizon=+e.target.value;document.getElementById('horizonV').textContent=S.horizon;recalc();});
+  document.getElementById('age').addEventListener('input',e=>{S.age=+e.target.value||0;recalc();});
+  document.getElementById('empAmt').addEventListener('input',e=>{S.empAmt=+e.target.value||0;recalc();});
+  document.getElementById('empOn').addEventListener('change',e=>{S.empOn=e.target.checked;document.getElementById('empBox').style.display=e.target.checked?'block':'none';recalc();});
+  document.getElementById('dipFee').addEventListener('change',e=>{S.dipFee=e.target.checked;recalc();});
+  document.getElementById('newRules').addEventListener('change',e=>{S.newRules=e.target.checked;recalc();});
+  document.getElementById('reinv').addEventListener('change',e=>{S.reinv=e.target.checked;recalc();});
+  document.getElementById('taxout').addEventListener('change',e=>{S.taxout=e.target.checked;recalc();});
+  document.getElementById('split').addEventListener('input',e=>{S.split=+e.target.value;document.getElementById('splitDip').textContent=S.split;document.getElementById('splitDps').textContent=100-S.split;recalc();});
+  document.getElementById('dpsFund').addEventListener('change',e=>{S.dpsFund=e.target.value;S.dpsRet=DPS_FUNDS.find(x=>x.id===S.dpsFund).ret;syncProductHints();recalc();});
+  document.getElementById('dipProf').addEventListener('change',e=>{S.dipProf=e.target.value;S.dipRet=PORTU.find(x=>x.id===S.dipProf).ret;syncProductHints();recalc();});
+  document.getElementById('dpsRet').addEventListener('input',e=>{S.dpsRet=+e.target.value||0;recalc();});
+  document.getElementById('dipRet').addEventListener('input',e=>{S.dipRet=+e.target.value||0;recalc();});
+  // segmented controls
+  document.querySelectorAll('.seg').forEach(seg=>{
+    seg.addEventListener('click',e=>{
+      const b=e.target.closest('button');if(!b)return;
+      seg.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+      const id=seg.id, v=b.dataset.v;
+      if(id==='income')S.income=v; if(id==='empDest')S.empDest=v;
+      if(id==='dpsFeeSeg')S.dpsFee=parseFloat(v);
+      recalc();
+    });
+  });
+}
+
+initSelects();
+bind();
+recalc();
+</script>
+</body>
+</html>

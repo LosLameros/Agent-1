@@ -467,3 +467,11 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
 - [ ] Excel je čistě pro klienta: žádné interní poznámky (čísla screenů, ISIN, lístek ČNB, „mantinel“), žádná hotovost ani měnové zajištění v Detailu, zvýrazněné jsou jen překryvy.
 - [ ] V revizi, v Excelu ani v e-mailu nejsou interní kódy návrhů (N1, N2-B…). Kroky jsou pojmenované slovy a všude stejně.
 - [ ] E-mail klientovi je srozumitelný bez odborných pojmů. U každého kroku říká co, odkud, kam a zda dojde k prodeji, a pak co to celé způsobí (přehlednost, složení, daně).
+
+## 6i. Investiční životní pojištění s příspěvkem zaměstnavatele (revize 14. 12. 2026)
+
+- **Podklady:** rekapitulace pojistné smlouvy (pojistné, kdo ho platí, rozdělení na rizikovou a investiční část, fondy, stav účtu, „Údaje o nákladech pojištění" za poslední rok). Náklady smlouvy vyjádři v Kč, jako % pojistného i jako % hodnoty účtu. K tomu přičti nákladovost fondu (ongoing charges).
+- **Data fondu ber od pojišťovny.** Vnitřní fond pojišťovny není totéž co podílový fond správce se stejným jménem (jiná cena PJ i výkonnost). Výkonnost a nákladovost proto ber ze stránky fondu u pojišťovny (Kooperativa: `koop.cz/pojisteni/pojisteni-osob/fondy/prehled-fondu/<kód>`, např. c002 = Conseq Active Invest Dynamické portfolio). Poplatek za předčasné ukončení a nabídku fondů ber ze sdělení klíčových informací a z Informací pro klienta daného produktu.
+- **Pojistné platí celé zaměstnavatel a příspěvek jde jen na IŽP** (kolektivní smlouva): smlouvu ponechat, i když je drahá. Zrušení = konec příspěvku, poplatek za předčasné ukončení, srážková daň z odkupného (základ = plnění minus pojistné zaplacené klientem) a dodanění osvobozených příspěvků zaměstnavatele. Doporuč neposílat do smlouvy vlastní mimořádné vklady. Zkontroluj, že zvolený fond odpovídá horizontu (při dlouhém horizontu nejdynamičtější z nabídky).
+- **Limit příspěvků zaměstnavatele:** DPS, DIP, soukromé životní pojištění a pojištění dlouhodobé péče jsou dohromady osvobozené do 50 000 Kč ročně (§ 6 odst. 9 písm. m) ZDP). Klientovi spočítej, kolik zbývá na budoucí příspěvek na DIP.
+- **Pojistná ochrana:** pokud je pojistná částka pro případ smrti symbolická (např. 10 000 Kč), napiš klientovi, že smlouva ho prakticky nechrání. Krytí hypotéky nebo rodiny je potřeba řešit samostatným rizikovým pojištěním.

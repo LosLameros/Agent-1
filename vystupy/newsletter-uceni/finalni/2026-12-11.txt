@@ -1,0 +1,68 @@
+﻿Červený čtvrtek // Fed ještě nekončí // Trh práce zakopl // Nvidia si čipy nechá // Nvidia ztratila kontrolu // Jedenáct dní za 20 milionů dolarů // Time vsadil na Amodeie // Účet za kouzla // Nscale dupla na brzdu // Wall Street nespí // Muskova megafúze krachla[a] // Zlato ztrácí lesk // Elektro do každé rodiny // Čipy předběhly ropu // Česká inflace stagnuje, důvodů k optimismu je málo 
+
+
+Týden se nesl ve znamení vystřízlivění. Fed znovu zvedl sazby a dal najevo, že s utahováním ještě nekončí. Trhy navíc začaly přepočítávat, kolik budou stát obří datacentra pro umělou inteligenci a kdo je zaplatí. Nejvíce to odnesly technologické akcie. Do toho se rozpadla Muskova megafúze a Nvidia nevychází z problémů. Klidno tak nebylo ani na Wall Street, která nově nespí téměř celý den.
+
+
+<Tabulka 15:30>
+Červený čtvrtek. Index Nasdaq ve čtvrtek klesl o 3 %, S&P 500 o 2,9 %. Oslabilo všech 11 sektorů, citelně opět technologie. Propad akcií doprovázelo výrazné posilování dolaru. V podobných situacích investoři obvykle začnou nakupovat dluhopisy, zejména ty dlouhodobé, ale tentokrát se to nestalo. I dluhopisy jsou teď totiž riskantní a lidé tak nejspíš proto sáhli spíše po směnkách, státních pokladničních poukázkách a dalších krátkodobých nástrojích peněžního trhu. Odpovídají tomu rekordní objemy peněz umístěných právě ve fondech, které se na takové nástroje zaměřují. Za výprodejem stály hlavně sílící pochyby, zda se obří investice do AI vyplatí, přiživené potížemi Nvidie i čerstvým zvýšením sazeb od Fedu.
+Fed se zvyšováním ještě nekončí. Americká centrální banka zvýšila sazby o 0,25 procentního bodu na pásmo 4,0 až 4,25 %. Udělala to navzdory tlaku Trumpa, který po ní dlouhodobě žádá naopak snižování, a pravidelně ji veřejně kritizuje. Další zvýšení a kritika patrně přijdou i příští rok. Fed zároveň zvedl odhad letošního růstu ekonomiky USA na 2,9 %. S poklesem sazeb počítá až od roku 2028, trhy ale po mírnějším tónu šéfa Warshe sázejí trhy na snížení už ve druhé polovině příštího roku. Listopadová inflace pak vyšla podle očekávání, meziročně ceny vzrostly o 3,7 %.
+
+
+  
+
+
+
+Nvidia si čipy nechá. Firma dlouhodobě čelí tlaku kvůli tomu, že její nejvýkonnější čipy opakovaně končí v Číně navzdory americkým exportním zákazům. Šéf Nvidie Jensen Huang teď představil nové opatření. Nvidia zůstane vlastníkem celých systémů s nejnovější generací čipů Vera Rubin, které dodává provozovatelům datacenter v jednotlivých zemích. Ti je nově nesmějí dál prodávat a Nvidia bude hlídat, kde fyzicky stojí. Má to zastavit únik čipů do Číny. Kritici ale míní, že je pozdě.
+
+
+Nvidia ztratila kontrolu. Minulý pátek po zavření burzy oznámila, že své kvartální výsledky zveřejní se zpožděním. Představenstvo totiž odhalilo závažné slabiny ve vnitřní kontrole a firma přiznala, že vedení nešlo dostatečně příkladem a nehlídalo dodržování pravidel. Dřívější výsledky ale zkreslené nebyly, přepisovat se nic nebude. Výkaz firma podala ve středu večer a varuje v něm investory, že jí hrozí vysoké pokuty od amerických úřadů za dodávky čipů neznámému zákazníkovi na Tchaj-wanu. Akcie za týden odepsaly 10 procent. 
+
+
+  
+
+
+
+Výdělečný záskok. Nvidia odmění finanční ředitelku Colette Kressovou za to, že po dobu 11 dní, kdy byl Jensen Huang mimo firmu, zastávala funkci dočasné CEO. Dostane akcie v cílové hodnotě 20 milionů dolarů a k tomu 250 tisíc dolarů v hotovosti. Dalších 15 milionů dolarů v akciích jí firma dá v následujících dvou letech jako odměnu za setrvání. Svými jedenáct dní slávy se pochlubila i na svém profilu na Linkedin, kde jako svou pozici uvedla CEO (Interim). Když si z ní začal internet utahovat, svůj výnosný záskok zase zaskočeně smazala.
+  
+
+
+Time vsadil na Amodeie. Časopis Time vybral osobností roku 2026 šéfa Anthropicu Daria Amodeiho za průkopnictví nové formy inteligence. Anthropic se 19. listopadu uvedl na burze Nasdaq s hodnotou 1,5 bilionu dolarů a jeho model Claude používá více než polovina firem z Fortune 500. Amodei tak navazuje na podnikatelské osobnosti roku jako Andy Grove, Jeff Bezos, Mark Zuckerberg nebo Elon Musk. Snad mezi ně nezapadne.
+
+
+Kouzelný účet. Vydavatel Bloomsbury, který stojí za knihami o Harrym Potterovi, dostal od Anthropicu první platbu 7,2 milionu liber, tedy zhruba 8,6 milionu eur. Jde o část rekordního vypořádání za 1,5 miliardy dolarů, největší hromadné žaloby na autorská práva v dějinách USA. Soud rozhodl, že Anthropic odpovídá za stahování pirátských knih, z nichž část sloužila k trénování chatbota Claude. Do vypořádání je zapsáno 14 087 titulů, zhruba po 3 000 dolarech za knihu.
+
+
+Nscale dupla na brzdu. Britská firma zastavila stavbu datacentra pro Anthropic v Západní Virginii, protože se jí nedaří dořešit financování. Jednalo se o jeden z hlavních důvodů včerejší nervozity na trzích navzdory tomu, že stavba má pokračovat už na začátku příštího roku. Negativně reagoval především sektor AI infrastruktury. Caterpillar za uplynulý týden klesl o 10 %, GE Vernova o 15 %. Nvidia o záruce pro projekt jednala, dohoda ale nepadla. Investoři tak řeší, kdo obří stavby v době dražšího financování nakonec zaplatí.
+
+
+Wall Street nespí. Nasdaq, NYSE Arca a další americké burzy přešly na obchodování 23 hodin denně, pět dní v týdnu. K hlavní seanci od 15.30 do 22.00 našeho času a k prodlouženému obchodování před ní a po ní nově přibyla noční seance zhruba od 3.00 do 10.00. Ta má usnadnit přístup investorům z Asie a Austrálie. Změna by také mohla posílit vliv asijských trhů na ceny amerických akcií, analytici ale varují před nižší likviditou a vyšší kolísavostí cen.
+
+
+Muskova megafúze krachla. Tesla a SpaceX ukončily jednání o spojení, o kterém se spekulovalo od konce listopadu. Dohromady měly mít hodnotu kolem 3,5 bilionu dolarů, mluvilo se tak o vůbec největší firemní fúzi v historii. Obě strany se ale podle všeho nedokázaly shodnout na ocenění, tedy na tom, kolik by jedna firma za druhou zaplatila. Trh to vzal špatně. Akcie Tesly v pondělí spadly o 10,4 % a SpaceX o 2,9 %. Sen o megafúzi tak skončil megasešupem.
+Zlato ztrácí lesk. Od lednového maxima nad 5 500 dolary se jeho cena propadla pod 3 800 dolarů, tedy o více než 30 %. Jde o jeden z historicky největších propadů drahého kovu. Za poklesem stojí především vyšší americké sazby a silnější dolar. Podle Světové rady pro zlato může cena klesnout o dalších 10 %, pokud bude Fed pokračovat ve zvyšování sazeb a dolar dál posílí. Naopak zpomalení ekonomiky a uvolnění měnové politiky by mohly zlatu pomoci o 10 až 20 %.
+  
+
+Elektro do každé rodiny. Čistě elektrických aut se v EU za dvanáct měsíců do října prodalo 2,63 milionu, benzínových jen 2,51 milionu. Elektrických se tak prodalo vůbec poprvé víc. Podíl na trhu je 23 % proti 22 %, ještě před rokem přitom vedl benzín o více než 1,36 milionu aut. Nejdál je Dánsko s 81 % elektromobilů, Německo jich zase registrovalo nejvíce v absolutních číslech, zhruba 809 tisíc. Nejoblíbenější jsou ale stále hybridy bez zástrčky s podílem 34,5 %.
+Čipy předběhly ropu. Hodnota světového vývozu polovodičů převýšila poprvé v historii vývoz ropy a zemního plynu. Analytici Deutsche Bank proto mluví o přesunu od petrodolaru k čipovému dolaru. Zisky asijských výrobců čipů mají podle nich mířit hlavně do amerických akcií, rizikového kapitálu a datových center, ne do státních dluhopisů.
+Česká inflace stagnuje, důvodů k optimismu je málo. V listopadu meziročně dosáhla 2,4 %, stejně jako v říjnu. Inflaci tlumí především příznivý vývoj cen energií a potravin. Jádrová inflace naopak vzrostla na 3,3 %, zejména kvůli zdražování služeb a nákladů vlastnického bydlení. V prosinci nám ČNB pravděpodobně nadělí sazby beze změny. Začátkem příštího roku ale inflace zřejmě překročí 3 % kvůli odeznění příznivých cenových vlivů a zdražení energií. Pokud by vyšší cenové tlaky přetrvávaly, zvýšení sazeb může přijít s novoroční kocovinou.
+
+
+Co nového v Portu?
+
+
+V noci z neděle na pondělí chystáme spuštění několika užitečných novinek.
+* Na dětských účtech bude nově možné kromě Portfolií od Portu investovat i do Portfolií podle vás a všech fondů v naší nabídce. Kromě přímého nákupu jednotlivých akcií a ETF tak už dětské účty umí vše, co ty dospělé.
+* U měnově nezajištěných portfolií bude možné snížit podíl hotovosti jen na 0,5 %. Pro investory to znamená více ETF a akcií za stejné peníze. Změnu zavedeme napřed u Portfolií podle vás, začátkem roku ji přidáme i do Portfolií od Portu. U těch pak chystáme i další úpravy ve složení.
+* Nově budeme úročit i peníze v Peněžence, aby neležely ladem ani když čekají na zainvestování. 
+Všechny novinky ještě podrobněji představíme. Kromě článků na našem Magazínu k nim chystáme již na příští středu v 18.00 webinář a Q&A na téma: Produktové novinky a jak je využít naplno? Připojit se k němu můžete pod tímto odkazem na našem Youtube kanálu.
+
+Martin a Kuba z produktového týmu projdou všechna vylepšení a nové funkce, které jsme do Portu během letošního roku přidali. Umožní vám nejen nahlédnout pod kapotu Portu, ale i doptat se na cokoliv, co vás bude k jednotlivým novinkám zajímat. Pokud se chcete naučit Portu využívat naplno a zajímají vás i třeba i složitější možnosti pro pokročilé, je tento webinář přesně pro vás. 
+
+
+A jestli máte nějaké otázky už teď,  můžete je rovnou napsat do Slido. Budeme se na vás těšit!
+
+
+Hezký víkend!
+[a]1 total reaction
+Martin Luňáček reacted with 👍 at 12/11/2026, 12:14 PM UTC

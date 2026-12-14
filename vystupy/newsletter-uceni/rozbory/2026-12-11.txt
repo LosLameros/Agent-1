@@ -1,0 +1,91 @@
+# Rozbor vydání 2026-12-11: 15 návrhů, 22 odstavců ve finále
+
+## [vyřazeno, shoda 0.04] 2026-12-07T08:35 makro: Trh práce zakopl. Americká ekonomika v listopadu nečekaně př…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.06] 2026-12-07T11:36 tip: Nvidia kontroluje sama sebe. Firma oznámila, že přezkoumává …
+   (v finále toto téma není)
+
+## [beze změny, shoda 1.00] 2026-12-10T08:35 tip: Anthropic platí Harrymu Potterovi. Vydavatel Bloomsbury, kte…
+   opener: „Anthropic platí Harrymu Potterovi.“ → „Kouzelný účet.“
+   délka: 489 → 469 znaků
+
+## [vyřazeno, shoda 0.28] 2026-12-10T08:35 tip: Muskova fúze krachla. Tesla a SpaceX ukončily jednání o spoj…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.01] 2026-12-10T08:35 patecni-uprava: Nvidia ztratila kontrolu / Fed ještě nekončí / Muskova fúze …
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.06] 2026-12-11T08:35 tip: Tento týden trhy zjistily, že umělá inteligence se musí také…
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.87] 2026-12-11T08:35 tip: Elektro porazilo benzín. Čistě elektrická auta se v EU za dv…
+   opener: „Elektro porazilo benzín.“ → „Elektro do každé rodiny.“
+   délka: 391 → 467 znaků
+   - „elektrická auta“ → „elektrických aut“
+   - „prodala“ → „prodalo“
+   - „benzínová“ → „benzínových“
+   - „∅“ → „Elektrických se tak prodalo vůbec poprvé víc.“
+   - „∅“ → „zase“
+   - „nejvíce,“ → „nejvíce v absolutních číslech,“
+   - „pořád“ → „stále“
+
+## [beze změny, shoda 1.00] 2026-12-11T08:35 tip: Čipy předběhly ropu. Hodnota světového vývozu polovodičů pře…
+   délka: 336 → 336 znaků
+
+## [vyřazeno, shoda 0.22] 2026-12-11T08:35 patecni-uprava: Nvidia ztratila kontrolu. Po pátečním zavření burzy oznámila…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.19] 2026-12-11T08:35 patecni-uprava: Fed ještě nekončí. Americká centrální banka zvýšila sazby o …
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.97] 2026-12-11T09:54 tip: Time vsadil na Amodeie. Časopis Time vybral osobností roku 2…
+   délka: 393 → 417 znaků
+   - „∅“ → „Snad mezi ně nezapadne.“
+
+## [přepsáno, shoda 0.51] 2026-12-11T09:57 tip: Jedenáct dní za 20 milionů. Nvidia odmění finanční ředitelku…
+   opener: „Jedenáct dní za 20 milionů.“ → „Výdělečný záskok.“
+   délka: 526 → 541 znaků
+   - „generální ředitelky.“ → „CEO.“
+   - „akciové jednotky“ → „akcie“
+   - „∅“ → „dolarů“
+   - „hotovosti, celkem tedy 20,25 milionu.“ → „hotovosti.“
+   - „dává“ → „dá v následujících dvou letech“
+   - „Dohromady tak Kressová získá 35,25 milionu dolarů, které“ → „Svými jedenáct dní slávy“
+   - „uvolňují postupně během dvou let. Jedenáct dní ve vedení se ukázalo“ → „pochlubila i na svém profilu na Linkedin, kde“
+   - „výhodný obchod.“ → „svou pozici uvedla CEO (Interim). Když si z ní začal internet utahovat, svůj výnosný záskok zase zaskočeně smazala.“
+
+## [vyřazeno, shoda 0.29] 2026-12-11T10:32 patecni-uprava: Wall Street nespí. Nasdaq, NYSE Arca a další americké burzy …
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.36] 2026-12-11T10:51 patecni-uprava: Nscale zatáhla brzdu. Britská firma Nscale zastavila stavbu …
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.03] 2026-12-11T10:41 tip: Nvidia si čipy nechá. Jensen Huang řekl před zpravodajským v…
+   (v finále toto téma není)
+
+## Odstavce ve finále, které v návrzích nebyly (psali kolegové nebo jiný zdroj)
+  * Červený čtvrtek // Fed ještě nekončí // Trh práce zakopl // Nvidia si čipy nechá // Nvidia ztratila kontrolu /
+  * Týden se nesl ve znamení vystřízlivění. Fed znovu zvedl sazby a dal najevo, že s utahováním ještě nekončí. Trh
+  * Červený čtvrtek. Index Nasdaq ve čtvrtek klesl o 3 %, S&P 500 o 2,9 %. Oslabilo všech 11 sektorů, citelně opět
+  * Fed se zvyšováním ještě nekončí. Americká centrální banka zvýšila sazby o 0,25 procentního bodu na pásmo 4,0 a
+  * Nvidia si čipy nechá. Firma dlouhodobě čelí tlaku kvůli tomu, že její nejvýkonnější čipy opakovaně končí v Čín
+  * Nvidia ztratila kontrolu. Minulý pátek po zavření burzy oznámila, že své kvartální výsledky zveřejní se zpoždě
+  * Nscale dupla na brzdu. Britská firma zastavila stavbu datacentra pro Anthropic v Západní Virginii, protože se 
+  * Wall Street nespí. Nasdaq, NYSE Arca a další americké burzy přešly na obchodování 23 hodin denně, pět dní v tý
+  * Muskova megafúze krachla. Tesla a SpaceX ukončily jednání o spojení, o kterém se spekulovalo od konce listopad
+  * Zlato ztrácí lesk. Od lednového maxima nad 5 500 dolary se jeho cena propadla pod 3 800 dolarů, tedy o více ne
+  * Česká inflace stagnuje, důvodů k optimismu je málo. V listopadu meziročně dosáhla 2,4 %, stejně jako v říjnu. 
+  * * Na dětských účtech bude nově možné kromě Portfolií od Portu investovat i do Portfolií podle vás a všech fond
+  * * U měnově nezajištěných portfolií bude možné snížit podíl hotovosti jen na 0,5 %. Pro investory to znamená ví
+  * * Nově budeme úročit i peníze v Peněžence, aby neležely ladem ani když čekají na zainvestování.
+  * Všechny novinky ještě podrobněji představíme. Kromě článků na našem Magazínu k nim chystáme již na příští stře
+  * Martin a Kuba z produktového týmu projdou všechna vylepšení a nové funkce, které jsme do Portu během letošního
+  * A jestli máte nějaké otázky už teď,  můžete je rovnou napsat do Slido. Budeme se na vás těšit!
+
+## Souhrn
+  beze změny: 2
+  drobné úpravy: 2
+  přepsáno: 1
+  vyřazeno: 10
+  průměrná délka návrhu 427 znaků, finální 446 znaků

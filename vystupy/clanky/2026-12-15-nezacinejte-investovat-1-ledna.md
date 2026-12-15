@@ -44,7 +44,7 @@ Na začátek ale není dobrá každá chvíle. A paradoxně leden k těm horší
 
 **Když nemáte finanční rezervu.** Rezerva je peněžní polštář na rozbité auto, nečekanou opravu nebo výpadek příjmu. Obvykle se doporučuje mít stranou zhruba tři až šest měsíčních výdajů na snadno dostupném místě. Bez ní hrozí, že při první nečekané platbě budete muset investice prodat, třeba zrovna ve chvíli, kdy jsou trhy dole.
 
-**Když peníze budete brzy potřebovat.** Na dovolenou za půl roku nebo na zálohu na byt příští rok akcie nepatří. Investice do akcií dávají smysl hlavně na delší horizont, ideálně na pět a více let, aby měly čas překonat propady.
+**Když peníze budete brzy potřebovat.** Na dovolenou za půl roku nebo na zálohu na byt příští rok by akcie neměly tvořit hlavní část portfolia. Investice do akcií a akciových ETF dávají smysl hlavně na delší horizont, ideálně na pět a více let, aby měly čas překonat propady. Investovat se dá i na kratší dobu, ale musí tomu odpovídat složení portfolia: víc konzervativnějších instrumentů, například dluhopisových ETF, a méně akcií. Takové portfolio bývá klidnější, ale počítejte s tím, že nižší riziko znamená i nižší očekávaný výnos.
 
 Pořadí je tedy jednoduché: nejdřív drahé dluhy, potom rezerva, potom pravidelné investování. Klidně všechno najednou, jen v menších částkách. Důležité je, že se systém rozjede, ne kolik do něj pošlete hned první měsíc.
 

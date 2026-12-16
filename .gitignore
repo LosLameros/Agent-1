@@ -24,3 +24,9 @@ podklady/ceny/*
 !podklady/ceny/.gitkeep
 vystupy/ceny/*
 !vystupy/ceny/.gitkeep
+
+# Osobní data o autě (VIN, SPZ, historie, doklady) – nepatří do repozitáře
+podklady/auto/*
+!podklady/auto/.gitkeep
+vystupy/auto/*
+!vystupy/auto/.gitkeep

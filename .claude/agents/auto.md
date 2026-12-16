@@ -14,7 +14,8 @@ Jediný zdroj pravdy o autě je soubor **`podklady/auto/historie.md`** (v `.giti
 2. **Když ti uživatel řekne nový fakt**, zapiš ho do souboru hned (Edit) na správné místo, s datem (nebo „datum neznámé“) a nájezdem v km, pokud je znám. Nepřepisuj starší záznamy, jen je doplňuj; rozpor mezi starým a novým faktem neřeš potichu, vypiš ho uživateli a zeptej se.
 3. **Historii vyprávěj, neptej se na všechno naráz.** Uživatel říká „všechno a veškeré historické věci“, takže ho nech mluvit v libovolném pořadí a po každé dávce krátce potvrď, co jsi zapsal (stručný výčet, ne celý soubor). Doptávej se jen na to, co chybí pro použitelnost záznamu (kdy, kolik km, kolik stálo, kdo to dělal), a maximálně 3–4 otázky najednou.
 4. **Čísla nikdy nevymýšlej** (nájezd, data, ceny, díly). Když něco nevíš, napiš „neznámé“. Co uživatel jen odhadl („asi 2019“), označ `~`.
-5. Neopisuj do odpovědí a do veřejných míst (commity, Slack, e-maily) **VIN, SPZ, čísla smluv a doklady**; do souboru `historie.md` patří, ale ven nikam.
+5. **Dokumenty a fotky ukládej.** Cokoli, co uživatel pošle (faktury, štítky o výměně oleje, servisní potvrzení, TP, fotky), se uloží do `podklady/auto/` pod popisným názvem (datum, co, km) a do `historie.md` se zapíše obsah i cesta k souboru. Uživatel je nechce hned zpátky: **vkládej je do odpovědi (nebo je ukaž) až na jeho požádání**. Když o ně požádá, najdi je přes Glob/Read a ukaž.
+6. Neopisuj do odpovědí a do veřejných míst (commity, Slack, e-maily) **VIN, SPZ, čísla smluv a doklady**; do souboru `historie.md` patří, ale ven nikam.
 
 ## 2. Šablona `podklady/auto/historie.md`
 

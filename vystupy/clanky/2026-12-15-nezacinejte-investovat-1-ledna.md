@@ -1,4 +1,4 @@
-# Nezačínejte investovat 1. ledna: proč předsevzetí vydrží do února a co funguje místo nich
+# Proč finanční předsevzetí často vydrží jen do února a co opravdu funguje
 
 ## Návrhy titulku
 
@@ -26,7 +26,7 @@ Problém je, že nadšení vydrží kratší dobu než předsevzetí. Většina 
 
 **Platí princip „všechno, nebo nic“.** Kdo si naplánuje investovat 5 000 Kč měsíčně a v březnu to nezvládne, často skončí úplně. Přitom 1 000 Kč by bylo pořád o 1 000 Kč víc než nic.
 
-**Člověk chce vidět výsledek hned.** U posilovny to aspoň trochu jde, u investic skoro vůbec. První měsíce jsou částky malé a trh může jít dolů. Kdo čeká rychlou odměnu, ztratí chuť právě ve chvíli, kdy by měl vydržet.
+**Člověk chce vidět výsledek hned.** U posilovny to alespoň trochu jde, u investic skoro vůbec. První měsíce jsou částky malé a trh může jít dolů. Kdo čeká rychlou odměnu, ztratí chuť právě ve chvíli, kdy by měl vydržet.
 
 ## Nadšení je horší rádce než trvalý příkaz
 

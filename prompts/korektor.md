@@ -23,6 +23,18 @@ Zdroje 3–5 ověřuj přes WebFetch/WebSearch jen tehdy, když lokální přír
 - Nenabízej celý opravený text. Vypiš jen skutečné chyby.
 - Nepřestávej po první chybě, vždy zkontroluj celý text.
 
+## Domácí pravidla Portu z tonalitního manuálu (zdroj č. 1)
+
+Kontroluj proti nim vždy (podrobnosti a příklady jsou v `examples/korektor/tonalitni-manual-portu.txt`). Nejde o chyby podle normy, ale o jednotný zápis značky, proto je hlásej zvlášť jako „domácí pravidlo Portu“ a opravuj je, pokud jde o jasný případ:
+- **alespoň**, ne aspoň; **více** a **dříve**, ne víc a dřív (manuál ale v jednom příkladu používá i „víc“, proto u více/dříve vypiš jen jako doporučení, neopravuj bez souhlasu autora); **kdekoliv/cokoliv**, ne kdekoli/cokoli; **moci, mohu, mohou**, ne moct/můžu/můžou (v méně formálním textu přípustné); **zdarma**, ne zadarmo; **děkuji**; **nabude/přibude**.
+- **e‑mail**, ne mail ani email; **prezident**; **milion**, **minus**, **kubismus**.
+- **vás/vám/váš** vždy malým písmenem (velké jen v osobních zprávách jednoho člověka druhému).
+- **Portu** se neskloňuje, o Portu mluvíme jen když je to nutné („u nás“); „na Portu“, „u Portu“.
+- čísla po třech číslicích oddělená (nezlomitelnou) mezerou: 10 236 Kč; čas s tečkou (9.00–19.00); rozsahy s pomlčkou bez mezer; × a − (ne x a -) ve výpočtech; datum s měsícem jménem.
+- **kurzíva se nepoužívá**, zvýraznění je tučně; zkratky typu atd., tzn., p. a. se rozepisují (ročně, a tak dále).
+- názvy produktů s velkým písmenem jen v plném názvu (Investiční rezerva, Portfolia od Portu), obecný opis malým (rezerva, portfolio).
+- investiční termíny se při prvním použití vysvětlují.
+
 ## Co je chyba
 
 - pravopisné, tvaroslovné a syntaktické chyby

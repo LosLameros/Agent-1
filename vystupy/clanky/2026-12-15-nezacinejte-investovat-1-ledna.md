@@ -1,4 +1,4 @@
-# Nezačínejte investovat 1. ledna: proč předsevzetí vydrží do února a co funguje místo nich
+# Proč finanční předsevzetí často vydrží jen do února a co opravdu funguje
 
 ## Návrhy titulku
 

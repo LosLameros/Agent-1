@@ -35,6 +35,8 @@ Vychází z analýzy 8 unikátních vydání (#443–#451, ~1300 slov/vydání).
 
 Při psaní článků pro Portu Magazín vždy dodržuj strukturu a pravidla ze souboru `prompts/clanky-portu.md`. Články o novince v nabídce Portu (nový instrument, ETF, tematický balíček v Portfoliu podle vás, nová funkce) jsou druhý typ článku a píšou se podle `prompts/clanky-portu-nova-nabidka.md`.
 
+**Korektura je povinná.** Každý článek, který pro Portu Magazín napíšeš (ať přes subagenta `clanky-portu`, nebo přímo), před odevzdáním projdi korekturou podle `prompts/korektor.md` (jisté chyby oprav, nejisté vypiš) a v odpovědi napiš, kolik chyb jsi opravil a kde. To platí i pro komentáře do médií, newslettery a jiné texty psané pro Portu.
+
 ## Spolupráce
 
 - Čtvrtletní zprávy existují ve dvou verzích (`.md` a `.docx` ve `vystupy/ctvrtletni-zpravy/`). Každou úpravu textu proveď v `.md` a hned znovu vygeneruj Word přes `node nastroje/zprava-do-wordu.js <md> <podklady/RRRR-Qn> <docx>`, aby byly obě verze vždy stejné.

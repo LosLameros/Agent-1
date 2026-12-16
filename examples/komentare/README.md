@@ -18,5 +18,6 @@ Texty jsou uložené **doslova**. Slouží k tomu, aby agent poznal, na jaké ty
 | `2026-10-vysledky-microsoft-1q-fy27.md` | komentář k výsledkům, schválený autorem (výhled doplněn později) | Microsoft 1Q FY27: Azure +48 %, závěr se dvěma scénáři pro akcie, navázání na minulé čtvrtletí |
 | `2026-11-vysledky-apple-4q-fy26.md` | komentář k výsledkům, finální verze autora | Apple 4Q FY26: kratší věty, méně čárek, občasný burzovní výraz, riziko dotažené k dopadu na akcie |
 | `2026-11-vyprodej-trhu-vix.md` | sada otázek k výprodeji na trzích, schválená po úpravách | korekce S&P 500, odraz Nvidie v premarketu, index strachu VIX |
+| `2026-12-vyhled-2027.md` | **vzor pro výhled na příští rok** (sada 8 otázek, HN), schválený po autorových úpravách v Google Docs a mých opravách | výhled trhů, S&P 500, technologie a paměti, IPO OpenAI a indexy, dluhopisy, dolar, PX a ČEZ Energy; rozbor změn obou stran |
 
 Nové hotové komentáře ukládá agent do `vystupy/komentare/`. Když uživatel potvrdí, že text odešel do redakce v dané podobě, přesuň nebo zkopíruj jeho finální verzi sem, aby archiv vzorů rostl.

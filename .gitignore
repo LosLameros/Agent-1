@@ -6,7 +6,21 @@ vystupy/revize-portfolii/*
 # E-maily s návrhy portfolia (klientská data)
 vystupy/navrhy-portfolia/*
 !vystupy/navrhy-portfolia/.gitkeep
+# Shrnutí schůzek s klienty (klientská data)
+podklady/schuzky/*
+!podklady/schuzky/.gitkeep
+vystupy/schuzky/*
+!vystupy/schuzky/.gitkeep
 __pycache__/
 
 # komerční písmo ZFP akademie (Fedra Sans Pro) – licencované, do repozitáře nepatří
 podklady/zfpa-pismo/
+
+# Prezentace s licencovanými daty (Bloomberg) – do repozitáře nepatří
+vystupy/prezentace/
+
+# Obchodní data z výroby (příjmy po zákaznících, ceny) – nepatří do repozitáře
+podklady/ceny/*
+!podklady/ceny/.gitkeep
+vystupy/ceny/*
+!vystupy/ceny/.gitkeep

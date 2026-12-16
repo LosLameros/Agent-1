@@ -26,6 +26,9 @@ const path = require('path');
     S.split = dipShare; document.getElementById('split').value = Math.round(dipShare / 5) * 5;
     document.getElementById('splitDip').textContent = Math.round(dipShare); document.getElementById('splitDps').textContent = 100 - Math.round(dipShare);
     recalc();
+    // štítek scénáře Kombinace: dlouhá desetinná čísla (kvůli posunu −0,01 p. b.) zaokrouhlit na celé procento
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) n.nodeValue = n.nodeValue.replace(/(\d+)\.(\d{4,})\s?%/g, (m, a, b) => Math.round(parseFloat(a + '.' + b)) + ' %');
     document.querySelector('details.acc').open = true;
     if (o.popis) document.querySelector('.hero h1').insertAdjacentHTML('afterend', `<p style="margin-top:6px;font-size:14px;color:#646464">${o.popis}</p>`);
   }, o);

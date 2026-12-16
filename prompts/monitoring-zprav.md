@@ -119,7 +119,9 @@ Příběhy se během týdne vyvíjejí (např. IPO Anthropicu: nejdřív rozpět
 8. **Aktualizuj řádek s návrhy na nadpis** (aspoň 10 návrhů, první je nejsilnější: zpráva týdne + emoce + narážka, např. „Buffettův poslední tanec“).
 9. **Co nového v Portu:** pokud v Slacku #newsletter nebo v kartě leží podklad pro tuto sekci (např. Július Bartók: „textaci nechám na vás“), napiš na konec svého bloku nadpis „Co nového v Portu?“ a pod něj hotový text. Piš genderově neutrálně („investující“, ne „investoři“), „najdete“, ne „naleznete“. Fakta ber jen z podkladu, nic si nedomýšlej.
 
-V odpovědi na konci běhu vyjmenuj i to, které odstavce jsi aktualizoval a co se v nich změnilo.
+10. **Korektura podle Mikulášova korektoru (od 16. 12. 2026, pokyn autora).** Až jsou hotové kroky 1–9, projdi **všechny odstavce, které jsem do karty napsal já** (odstavce pod nadpisem „Tipy na témata (Claude)“, návrh úvodního odstavce a případný text „Co nového v Portu?“) korekturou z `prompts/korektor-mikulas.md`. Přečti si tam instrukce celé (priorita zdrojů: tonalitní manuál Portu v `examples/korektor/`, Internetová jazyková příručka ÚJČ, hledání skriptem `python3 -I nastroje/prirucka-hledej.py "<výraz>"`). Opravuj **jen jisté chyby s dohledanou citací** (pravopis, překlepy, interpunkce, typografie čísel a značek, tvary z manuálu typu více, alespoň, e-mail). Nejisté body a stylistiku neměň. Úpravy kolegů zachovej (formulace, opener, pořadí) a opravuj jen jednotlivé chyby přes `replaceAllText` nebo úpravu rozsahu tak, aby zůstalo tučné písmo a odkazy. Před zápisem Slack kontrola jako vždy. Texty a poznámky kolegů nad nadpisem nekontroluj. V openerech a krátkých pointách jsou hovorové tvary v pořádku, korektura se týká těla odstavce. Po opravě archivuj nové znění odstavců jako `patecni-uprava`.
+
+V odpovědi na konci běhu vyjmenuj i to, které odstavce jsi aktualizoval a co se v nich změnilo. Přidej řádek „Korektura: N oprav“ a seznam oprav a nejistých bodů (ve formátu z `prompts/korektor-mikulas.md`, ale stručně), případně „Korektura: bez chyb“.
 
 ## Šetři tokeny
 

@@ -1,7 +1,7 @@
 // Vyrenderuje kalkulačku DIP vs DPS (nastroje/dip-dps-kalkulacka.html) s vloženými hodnotami do PDF pro klienta.
 // Použití: NODE_PATH=$(npm root -g) node nastroje/dip-dps-pdf.js '<json>' '<výstupní.pdf>'
 // JSON: {"monthly":1700,"horizon":18,"age":42,"income":"zamestnanec","dpsFund":"conseq_akc","dipProf":"p10",
-//        "dpsRet":9.8,"dipRet":10.0,"dpsOwn":500,"empOn":false,"empAmt":0,"empDest":"dip","popis":"text pod nadpisem"}
+//        "dpsRet":9.8 (hrubý výnos DPS před poplatky fondu) nebo "dpsNet":6.33 (čistý),"dipRet":10.0,"dpsOwn":500,"empOn":false,"empAmt":0,"empDest":"dip","popis":"text pod nadpisem"}
 // dpsOwn = kolik z vkladu jde ve scénáři „Kombinace“ do DPS (zbytek do DIP). dpsFund: cs_kons|conseq_dl|cs_vyv|csob_vyv|conseq_akc|cs_dyn,
 // dipProf: p1|p5|p10. Pokud kalkulačka na webu nemá váš fond, nastav dpsRet ručně (platí vždy hodnota dpsRet/dipRet).
 const { chromium } = require('playwright');
@@ -19,6 +19,8 @@ const path = require('path');
     set('monthly', o.monthly); set('horizon', o.horizon); set('age', o.age);
     seg('income', o.income || 'zamestnanec'); tog('newRules', !!o.newRules);
     if (o.dpsFund) set('dpsFund', o.dpsFund); if (o.dipProf) set('dipProf', o.dipProf);
+    const f = DPS_FUNDS.find(x => x.id === S.dpsFund);
+    if (o.dpsNet != null) o.dpsRet = Math.round((o.dpsNet + (o.newRules ? DPS_NEW_FEE : f.ret - f.net)) * 100) / 100; // dpsNet = čistý výnos po poplatcích fondu
     set('dpsRet', o.dpsRet); set('dipRet', o.dipRet);
     tog('empOn', !!o.empOn);
     if (o.empOn) { set('empAmt', o.empAmt); seg('empDest', o.empDest || 'dip'); }

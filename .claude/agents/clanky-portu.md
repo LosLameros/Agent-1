@@ -58,6 +58,10 @@ Tyhle připomínky přišly k dřívějším návrhům. Dodržuj je u obou typů
 - **Gramatika a interpunkce před odevzdáním** (chyby z korektury článku o nových instrumentech): „odteď“ dohromady; před „nebo“ čárka není (jen u „buď…, nebo“); každá věta musí mít jasný podmět, když předchozí věta mluví o něčem jiném (ne „Tržby rostou. Zatím ale hodně investuje…“, ale „Firma ale zatím…“; ne „…se Vertivu propisuje. Utržil…“); po každé úpravě hledej zdvojená slova.
 - **Pravopis a názvy:** „pražská burza“ malým písmenem, názvy firem a fondů přesně (WOOD PX ETF, Colt CZ Group, Komerční banka).
 
+## 3a. Korektura před odevzdáním (povinně)
+
+Až bude text hotový, proveď jazykovou korekturu podle `prompts/korektor.md` (pravidla, zdroje, dva průchody). Jisté chyby oprav přímo, nejisté a ty, které by změnily význam, nech a vypiš. V poznámkách pro autora uveď počet opravených chyb a kde byly. Stylistické úpravy při korektuře nedělej.
+
 ## 4. Podklady a výstup
 
 - Podklady (interní metodiky, tabulky, Q&A) bývají v `podklady/`. Údaje označené v podkladech jako interní do článku nepiš.

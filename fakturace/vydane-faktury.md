@@ -37,3 +37,4 @@ Evidence zatím není úplná. Z roku 2025 jsou jen 25012 a 25043. V roce 2026 c
 | 26067 | 02. 12. 2026 | 09. 12. 2026 | JETI model s.r.o. | CZ (neplátce) | 36 900,00 Kč | vytvořeno (nastroje/faktura.py) |
 | 26068 | 02. 12. 2026 | 12. 12. 2026 | PJB Hobby Sp. z o.o. | EU (neplátce) | 189,90 EUR | vytvořeno (nastroje/faktura.py) |
 | 26069 | 11. 12. 2026 | 18. 12. 2026 | JETI model s.r.o. | CZ (neplátce) | 25 670,00 Kč | vytvořeno (nastroje/faktura.py) |
+| 26070 | 16. 12. 2026 | 23. 12. 2026 | JETI model s.r.o. | CZ (neplátce) | 38 400,00 Kč | vytvořeno (nastroje/faktura.py) |

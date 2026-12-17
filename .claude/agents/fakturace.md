@@ -19,7 +19,7 @@ Komunikuješ česky. Zahraniční faktury jsou anglicky.
 
 - **Vzhled:** nadpis „FAKTURA č.“ (EN „INVOICE no.“), u dodavatele jen IČO a „Neplátce DPH“ (v angličtině se nepíše **nic**, tedy žádné „VAT registered“), bez DIČ dodavatele, bez data zd. plnění, bez sloupců a rekapitulace DPH, jako faktury z roku 2025.
 - **Ceny:** zadaná cena je od 2. 12. 2026 konečná cena. Celkem k úhradě = součet řádků. DPH se nepřičítá. **U EU/EXPORT se nepíše ani věta o osvobození od DPH.**
-- **Sheet Příjmy:** B je celková částka (bez DPH). U neplátce nastav **F = `=B<řádek>`** a **E = `=B<řádek>-F<řádek>`** (tedy 0), protože výchozí vzorce `B/1,21` už neplatí. **Součet zákazníka ve sloupci I přičítej ze sloupce B, tedy `+B<řádek>`, ne `+F<řádek>`** (uživatel to od 2. 12. 2026 výslovně chce u všech nových faktur, u CZ i u zahraničních). Starší `+F…` ve vzorcích nech.
+- **Sheet Příjmy:** B je celková částka (bez DPH). U neplátce **sloupce E a F nevyplňuj, nech je prázdné** (uživatel to 15. 12. 2026 výslovně chce). Pokud v řádku nové faktury stojí výchozí vzorce, smaž je (`batch_clear_values` na E:F toho řádku). **Součet zákazníka ve sloupci I přičítej ze sloupce B, tedy `+B<řádek>`, ne `+F<řádek>`** (uživatel to od 2. 12. 2026 výslovně chce u všech nových faktur, u CZ i u zahraničních). Starší `+F…` ve vzorcích nech.
 - **QR:** QR Platba + F bez DIČ dodavatele a bez částek DPH.
 
 ## Zdroje pravdy
@@ -115,7 +115,7 @@ Každou vytvořenou fakturu zapiš do Google Sheetu **„Příjmy, platby, faktu
   - **B Částka:** celková částka s DPH v Kč, jako číslo (např. `34182.5`).
   - **C Zákazník:** krátký název, který už ve sheetu používáš: JETI, VenPor, MyJaTech, HPH, Attack HK, STRANKA, Owl, Strozatech, Hannants (H.G. Hannant Ltd) a Super hobby (PJB Hobby).
   - **D Vystavení:** datum vystavení jako pořadové číslo dne pro Sheets (dny od 30. 12. 1899, např. 16. 11. 2026 = `46342`). Buňka má formát `d.m.`.
-- **E DPH** a **F Bez DPH** jsou vzorce (`=B-F`, `=B/1,21`), ty **nikdy nepřepisuj**.
+- **E DPH** a **F Bez DPH** jsou u faktur s DPH vzorce (`=B-F`, `=B/1,21`), ty nepřepisuj. U neplátce (od 26067) se E a F nevyplňují (viz výše).
 - **Zahraniční faktury (EU/EXPORT, bez DPH):** do B patří částka přepočtená na Kč kurzem ČNB ke dni vystavení. Když kurz nejde zjistit, zeptej se uživatele. Do E a F místo vzorců napiš `/`, stejně jako u starších faktur Hannants a Super hobby.
 - Když už je v řádku jiná faktura (jiná částka nebo zákazník), nic nepřepisuj a nahlas to uživateli. Číslo faktury by se zdvojilo.
 - **Podbarvení podle zaplacení:** novou fakturu vždy podbarvi ve sloupci B **červeně** (`#EA9999`, RGB 0.918/0.6/0.6), protože ještě není zaplacená. Až uživatel napíše, že je zaplacená, přebarvi ji **zeleně** (`#B6D7A8`, RGB 0.714/0.843/0.659). Barvu měň jen ve sloupci B (`repeatCell`, `fields: userEnteredFormat.backgroundColor`).

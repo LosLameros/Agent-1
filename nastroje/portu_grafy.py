@@ -142,14 +142,36 @@ def _zalom_podnadpis(podnadpis, sirka_px: float):
     return radky, mezera
 
 
+POZNAMKA_RADEK_PX = 34  # výška jednoho řádku poznámky pod grafem
+PISMO_POZNAMKA = PISMO_ZDROJ * 0.88  # poznámka pod grafem je o něco menší než zdroj
+
+
+def _zalom_poznamku(text: str, sirka_px: float):
+    """Poznámka pod grafem (písmo jako zdroj) zalomená na šířku grafu; vrací seznam řádků."""
+    px = PISMO_POZNAMKA * PT
+    radky, radek = [], ""
+    for w in text.split(" "):
+        zkus = f"{radek} {w}" if radek else w
+        if radek and _sirka_textu(zkus, px, _REGULAR) > sirka_px:
+            radky.append(radek)
+            radek = w
+        else:
+            radek = zkus
+    if radek:
+        radky.append(radek)
+    return radky
+
+
 def _platno(dolni_px: float, horni_px: float = GRAF_HORNI, nadpis: str | None = None, navic: int = 0,
-            podnadpis=None):
+            podnadpis=None, poznamka: str | None = None):
     """navic = další výška hlavičky pod nadpisem (např. pro velké číslo, viz _hlavicka_cislo).
     podnadpis = šedý popis pod nadpisem, sám se zalomí na víc řádků. Buď text („Čtvrtletní údaje v mld. USD“),
     nebo (tučný úvod, pokračování) – vzor: („Týdenní uzavírací ceny v USD za akcii.“, „Za posledních 10 let…“)."""
     radky_pod, mezera = _zalom_podnadpis(podnadpis, GRAF_PRAVA - (GRAF_LEVA - 80)) if (nadpis and podnadpis) else ([], 0)
     posun = (70 if nadpis else 0) + (len(radky_pod) * PODNADPIS_RADEK_PX + 14 if radky_pod else 0) + navic
-    vyska = VYSKA_PX + posun
+    radky_pozn = _zalom_poznamku(poznamka, GRAF_PRAVA - (GRAF_LEVA - 80)) if poznamka else []
+    dole = len(radky_pozn) * POZNAMKA_RADEK_PX + 50 if radky_pozn else 0  # poznámka pod legendou
+    vyska = VYSKA_PX + posun + dole
     fig = plt.figure(figsize=(SIRKA_PX / DPI, vyska / DPI), dpi=DPI, facecolor=POZADI)
 
     def fy(px):
@@ -163,6 +185,9 @@ def _platno(dolni_px: float, horni_px: float = GRAF_HORNI, nadpis: str | None = 
     ax.grid(axis="y", color=MRIZKA, linewidth=1.0 * 72 / DPI * 1.4)
     ax.set_axisbelow(True)
     fig._portu = {"fy": fy, "vyska": vyska}
+    for k, radek in enumerate(radky_pozn):
+        fig.text(_fx(GRAF_LEVA - 80), fy(LEGENDA_STRED_Y + 62 + k * POZNAMKA_RADEK_PX), radek, fontsize=PISMO_POZNAMKA,
+                 color=TEXT_SEDY, ha="left", va="center_baseline")
     if nadpis:
         for k, radek in enumerate(radky_pod):
             x = GRAF_LEVA - 80
@@ -358,7 +383,7 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
                format_x="%m/%Y", interval_mesicu=6, interval_let=1, anotace=None, nadpis=None,
                rozsah_x=None, schody=(), popisky_konec=False, mista_konec=None, jednotka_konec=None,
                jazyk="cs", hlavicka=None, vypln=None, prvni_mesic=None,
-               tloustka_cary=3.5, podnadpis=None, vrchol=False, hladina=None):
+               tloustka_cary=3.5, podnadpis=None, vrchol=False, hladina=None, poznamka=None):
     """Časové řady (styl „Ropa WTI a Brent“, „Forward P/E“).
 
     x            – seznam datumů (datetime/date) společný všem řadám
@@ -373,6 +398,7 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
     tloustka_cary – v px (výchozí 3,5); u hustých denních řad za více let 2,5, aby se čára neslévala
     hlavicka     – (velké číslo, změna, popis[, barva změny]) pod nadpisem, např. kurz a změna za rok
     vypln        – jemný přechod pod čarou první řady; None = u jediné řady ano, u více řad ne
+    poznamka     – drobný šedý text pod legendou (např. „* Výkonnost portfolií klientů se může lišit …“), zalomí se sám
     hladina      – (hodnota, popisek[, 'pod'|'vlevo'|'vlevo-pod']): vodorovná přerušovaná čára s popiskem nad ní vpravo (např. upisovací cena IPO)
     vrchol       – u jediné řady vyznačit maximum: bod, nad ním tučně hodnota a pod ní šedě datum
     interval_let – u format_x='%Y' popisek každý n-tý rok (u řad přes 10 let 2)
@@ -384,7 +410,8 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
     jednotka_konec – jednotka koncového popisku, když se liší od osy (např. 'b.' u indexu – mezeru před ní doplní cislo())
     """
     barvy = barvy or BARVY
-    fig, ax = _platno(GRAF_DOLNI_1RADEK, nadpis=nadpis, navic=HLAVICKA_PX if hlavicka else 0, podnadpis=podnadpis)
+    fig, ax = _platno(GRAF_DOLNI_1RADEK, nadpis=nadpis, navic=HLAVICKA_PX if hlavicka else 0, podnadpis=podnadpis,
+                      poznamka=poznamka)
     if hlavicka:
         _hlavicka_cislo(fig, *hlavicka)
     _osa_y(ax, osa_y, jednotka, mista_osa)
@@ -465,7 +492,7 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
     if format_x == "den":  # řady o pár dnech (např. první týden po IPO): popisek každý obchodní den „19. 11.“
         ax.xaxis.set_major_locator(matplotlib.ticker.FixedLocator(mdates.date2num(
             sorted({d for xs_ in ([v[0] for v in rady.values() if isinstance(v, tuple)] or [x]) for d in xs_}))))
-    elif format_x == "mesic":
+    elif format_x in ("mesic", "mesic-kratce"):
         ax.xaxis.set_major_locator(mdates.MonthLocator(interval=interval_mesicu, bymonthday=1))
     elif format_x == "%Y":
         ax.xaxis.set_major_locator(mdates.YearLocator(interval_let))
@@ -480,12 +507,16 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
     elif format_x == "mesic":
         ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
             lambda v, _: f"{MESICE[jazyk][mdates.num2date(v).month - 1]} {mdates.num2date(v).year % 100:02d}"))
+    elif format_x == "mesic-kratce":  # jen zkratka měsíce („led“, „úno“), s krátkou značkou na ose
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
+            lambda v, _: MESICE[jazyk][mdates.num2date(v).month - 1]))
+        ax.tick_params(axis="x", length=10 / PT, width=1.5 / PT, color=TEXT_SEDY)
     else:
         ax.xaxis.set_major_formatter(mdates.DateFormatter(format_x))
     for t in ax.get_xticklabels():
         t.set_fontsize(PISMO_OSA)
         t.set_color(TEXT_SEDY)
-    ax.tick_params(axis="x", pad=29 / PT)
+    ax.tick_params(axis="x", pad=(19 if format_x == "mesic-kratce" else 29) / PT)
     rozsah = osa_y[1] - osa_y[0]
     vyska_px = GRAF_DOLNI_1RADEK - GRAF_HORNI
     for datum, hodnota, text, smer in anotace or []:

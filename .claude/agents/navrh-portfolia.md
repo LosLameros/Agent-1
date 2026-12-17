@@ -183,6 +183,11 @@ Používej jen tato fakta a fakta ze zadání. Nic si nedomýšlej (poplatky, lh
 
 **Výběry z investic na Portu** (FAQ, 2. 12. 2026): pokyn zadaný do 8:00 se zpracuje týž pracovní den. Peníze jsou na účtu „zpravidla do 2–4 pracovních dnů“, u realitního fondu stejně a bez výstupního poplatku. Piš „zpravidla“, ne jako záruku.
 
+**Investiční dotazník** (od zadavatele, prosinec 2026, vzor jeho textu klientovi):
+- **Kde ho klient najde:** „přímo ve svém profilu, v sekci Nastavení účtu → Dotazníky Portu.“ Systém poté odpovědi znovu objektivně vyhodnotí a určí, zda navržený rizikový profil odpovídá aktuální situaci a zkušenostem klienta.
+- **Proč na něm záleží:** nejvyšší rizikový profil, který klient může mít, určuje jeho dotazník. Portu dostupnost profilů podle legislativy sám neměnit nemůže. Například klient s nejvyšším dostupným profilem 9 si musí dotazník aktualizovat, aby si mohl založit Portfolio s profilem 10 (ten vyžaduje dlouhý investiční horizont, vyšší znalosti a dynamický přístup k riziku).
+- **Kdy ho lze vyplnit znovu:** nejdřív za 3 měsíce od předchozího vyplnění při zásadní změně, jinak je klient k novému vyplnění vyzván po 2 letech (FAQ Jak začít, portu.cz, 2. 12. 2026): https://www.portu.cz/o-nas/faq/jak-zacit . V e-mailu napiš konkrétní datum (3 měsíce od posledního vyplnění), ověř ho u zadavatele.
+
 **DIP (dlouhodobý investiční produkt)** — od zadavatele, říjen 2026: dlouhodobá investice na důchod s daňovým zvýhodněním, Portu u něj snížilo poplatek na 0,3 %. Co klient do DIP vloží, si může odečíst od základu daně, a to až 48 000 Kč ročně dohromady s doplňkovým penzijním spořením (DPS) a životním pojištěním. Daňovou výhodu si klient udrží, jen když peníze vybere nejdříve po 60. roce věku a nejdříve po 10 letech. Klienta, který o DIP nemluvil, se poradce ptá, jestli má DPS, a nabízí, že posoudí, zda ho ponechat, zrušit, nebo kombinovat s DIP. U klienta, který potřebuje mít peníze po ruce, uveď, že dřívější výběr znamená ztrátu daňové výhody.
 
 **DPS vs. DIP – pravidla pro e-mail** (ověřeno, platí od roku 2024, říjen 2026):

@@ -1,4 +1,5 @@
-"""Čistá výkonnost modelových portfolií Portu (1, 5, 10; CZK) v jednotném vzhledu Portu (podle vzor-take-two.png), CZ + SK.
+"""Čistá výkonnost modelových portfolií Portu (1, 5, 10; CZK) v jednotném vzhledu Portu (podle vzor-take-two.png), jen CZ,
+bez podnadpisu a bez zdroje (na přání uživatele; nadpis a legenda zůstávají).
 
 1) „v roce 2026“: výkonnost od 31. 12. 2025 (přepočteno z kumulativní řady od 1. 1. 2018 jako (1+x)/(1+základ)−1),
 2) „od roku 2018“: kumulativní výkonnost od 1. 1. 2018.
@@ -50,11 +51,6 @@ TEXTY = {
                uvod="Zhodnocení modelových portfolií v CZK po poplatcích.",
                vety=lambda od, k: f"Od {od} do {datum(KONEC)} vzrostlo Portfolio 10 o {pct(k[2])}, Portfolio 5 o {pct(k[1])} "
                                   f"a Portfolio 1 o {pct(k[0])}."),
-    "sk": dict(jazyk="sk", pripona="-sk", rady=("Portfólio 1", "Portfólio 5", "Portfólio 10"),
-               n2026="Čistá výkonnosť portfólií od Portu v roku 2026", n2018="Čistá výkonnosť portfólií od Portu od roku 2018",
-               uvod="Zhodnotenie modelových portfólií v CZK po poplatkoch.",
-               vety=lambda od, k: f"Od {od} do {datum(KONEC)} vzrástlo Portfólio 10 o {pct(k[2])}, Portfólio 5 o {pct(k[1])} "
-                                  f"a Portfólio 1 o {pct(k[0])}."),
 }
 for t in TEXTY.values():
     for rok, serie, osa, od in ((2026, ytd, (-5, 20, 5), dt.date(2025, 12, 31)), (2018, data, (-40, 140, 20), dt.date(2018, 1, 1))):
@@ -64,6 +60,6 @@ for t in TEXTY.values():
         kw = dict(format_x="mesic-kratce", interval_mesicu=1) if rok == 2026 else dict(format_x="%Y", interval_let=1)
         fig = pg.spojnicovy(
             d, rady, osa_y=osa, jednotka="%", rozsah_x=(d[0], d[-1]), barvy=BARVY, popisky_konec=True, mista_konec=1,
-            jednotka_konec="%", tloustka_cary=2.5, jazyk=t["jazyk"], zdroj="Graf: Portu",
-            nadpis=t[f"n{rok}"], podnadpis=(t["uvod"], t["vety"](datum(od), kon)), **kw)
+            jednotka_konec="%", tloustka_cary=2.5, jazyk=t["jazyk"], zdroj="",
+            nadpis=t[f"n{rok}"], **kw)
         print(pg.uloz(fig, f"{ZAKLAD}-{rok}{t['pripona']}.png", zvetseni=2))

@@ -8,6 +8,7 @@ Pravidla zde **doplňují** pravidla v `prompts/monitoring-zprav.md`, nepřebíj
 
 Autor po #469: „Opět jsme hodně předělávali, aby byl newsletter záživnější, poutavější, údernější a aby tam byla nějaká emoce. Byl jsi až moc suchý a korektní.“ Na textu to znamená:
 
+- **Aktuální zdroj, nikdy konkurence (vytknuto 18. 12. u ropy).** Odstavec o ropě jsem postavil na týden starém článku Patrie. Trh se mezitím otočil a Patria je konkurence. Před psaním ověř datum zdroje (u pohybů trhů max. 1–2 dny) a nikdy neodkazuj na Patrii ani XTB. Fakta si z nich ověřit smíš, odkaz ale dej na jiný zdroj.
 - **Zpráva týdne nesmí chybět.** Smrt Warrena Buffetta (úterý 1. 12.) jsem tři dny nezachytil a odstavec vznikl až na pokyn uživatele. Kolegové z ní udělali nadpis vydání, první větu úvodu i první odstavec.
 - **Emoce a nadsázka místo korektního popisu.** Opener je obraz nebo narážka („Huang na grilu“, „Buffettův poslední tanec“), ne popis děje („Huang se hájí před Senátem“, „Zemřel Věštec z Omahy“). Zhruba každý třetí odstavec končí krátkou glosou.
 - **Jedno „proč je to zajímavé“ místo výčtu čísel.** Paradox, kontrast s konkurentem, lidský rozměr. Drobné tržní pohyby se škrtají.

@@ -4,6 +4,7 @@
 Čísla převzata z předloh od uživatele. Spouštěj z kořene repozitáře: python3 vystupy/grafy/2026-12-18-datova-centra-oracle.py
 """
 import csv
+import re
 import sys
 
 sys.path.insert(0, "nastroje")
@@ -12,6 +13,11 @@ import portu_grafy as pg  # noqa: E402
 Z = "vystupy/grafy/2026-12-18-"
 NB = pg.NBSP
 FIOLA = pg.FIALOVA
+
+
+def sp(text):
+    """Jednopísmenné předložky a spojky (v, o, a, z, k, s, u, i) pevnou mezerou k dalšímu slovu – žádné osamělé „v“ na konci řádku."""
+    return re.sub(r"(?<!\w)([vVoOaAzZkKsSuUiI]) ", "\\1\u00a0", text)
 
 # ---- 1) Elektrárny pro datová centra ---------------------------------------------------------------
 HODNOTY = [864, 768, 674, 348, 100, 39]
@@ -25,7 +31,7 @@ EL = {
         podnadpis=("Roční emise skleníkových plynů, v milionech tun CO₂.",
                    f"V USA je naplánováno nejméně 130 nových plynových elektráren, které mají napájet datová centra. Pokud by "
                    f"běžely naplno, vypustily by 864{NB}milionů tun ročně, tedy více než Německo i Kanada. Od dubna jejich "
-                   f"počet stoupl ze 74, o 76{NB}%."),
+                   f"počet stoupl ze 74 na 130 (o 76{NB}%)."),
         kat=["Plánované plynové elektrárny\npro datová centra v USA", "Kanada", "Německo", "Polsko", "Česko", "Slovensko"],
         leg=[("Plánované elektrárny", FIOLA), ("Celé země (2024)", pg.ZELENA)],
         zdroj="Graf: Portu, zdroje: EIP, EDGAR", pripona=""),
@@ -34,14 +40,14 @@ EL = {
         podnadpis=("Ročné emisie skleníkových plynov, v miliónoch ton CO₂.",
                    f"V USA je naplánovaných najmenej 130 nových plynových elektrární, ktoré majú napájať dátové centrá. Ak by "
                    f"bežali naplno, vypustili by 864{NB}miliónov ton ročne, teda viac ako Nemecko aj Kanada. Od apríla ich "
-                   f"počet stúpol zo 74, o 76{NB}%."),
+                   f"počet stúpol zo 74 na 130 (o 76{NB}%)."),
         kat=["Plánované plynové elektrárne\npre dátové centrá v USA", "Kanada", "Nemecko", "Poľsko", "Česko", "Slovensko"],
         leg=[("Plánované elektrárne", FIOLA), ("Celé krajiny (2024)", pg.ZELENA)],
         zdroj="Graf: Portu, zdroje: EIP, EDGAR", pripona="-sk"),
 }
 for t in EL.values():
     fig = pg.vodorovny(t["kat"], HODNOTY, osa_x=(0, 1000, 250), jednotka="", mista=0, zdroj=t["zdroj"],
-                       barvy_sloupcu=[FIOLA] + [pg.ZELENA] * 5, nadpis=t["nadpis"], podnadpis=t["podnadpis"],
+                       barvy_sloupcu=[FIOLA] + [pg.ZELENA] * 5, nadpis=t["nadpis"], podnadpis=tuple(sp(x) for x in t["podnadpis"]),
                        legenda=t["leg"], zvyraznit=(4, 5), bez_osy=True, levy_okraj=400)
     print(pg.uloz(fig, f"{Z}elektrarny-datova-centra{t['pripona']}.png", zvetseni=2))
 
@@ -70,5 +76,5 @@ OR = {
 }
 for t in OR.values():
     fig = pg.sloupcovy(t["mesice"], {t["rada"]: TRZBY}, osa_y=(0, 12, 2), jednotka="", mista=1, zdroj=t["zdroj"],
-                       barvy=[FIOLA], nadpis=t["nadpis"], podnadpis=t["podnadpis"], cil=(5, 9.1, t["cil"]))
+                       barvy=[FIOLA], nadpis=t["nadpis"], podnadpis=tuple(sp(x) for x in t["podnadpis"]), cil=(5, 9.1, t["cil"]))
     print(pg.uloz(fig, f"{Z}oracle-oci{t['pripona']}.png", zvetseni=2))

@@ -288,20 +288,24 @@ def _legenda_a_zdroj(fig, polozky, zdroj):
 
 # --- Sloupcový graf (svislé sloupce, seskupené řady) --------------------------
 def sloupcovy(kategorie, rady: dict, osa_y, jednotka="%", mista=1, mista_osa=0,
-              zdroj=ZDROJ, barvy=None, nadpis=None, sirka_zalomeni=None, legenda=True):
+              zdroj=ZDROJ, barvy=None, nadpis=None, sirka_zalomeni=None, legenda=True,
+              podnadpis=None, cil=None):
     """Seskupené svislé sloupce s hodnotami nad/pod sloupcem (styl „Zhodnocení tříd aktiv“).
 
     kategorie  – popisky pod sloupci (dlouhé se zalomí na 2 řádky)
     rady       – {název řady: [hodnoty v pořadí kategorií]}, max. 2–3 řady
     osa_y      – (min, max, krok)
     sirka_zalomeni – max. znaků na řádek popisku; None = podle šířky sloupce
+    podnadpis      – šedý popis pod nadpisem, text nebo (tučný úvod, pokračování), jen spolu s nadpisem
+    cil            – (index kategorie, hodnota, popisek): tmavá přerušovaná čára přes sloupec s popiskem vlevo
+                     (např. očekávání analytiků u výsledku firmy)
     """
     barvy = barvy or BARVY
     if sirka_zalomeni is None:  # kolik znaků se vejde pod jeden sloupec (≈ 11,5 px na znak)
         sirka_zalomeni = max(6, int((GRAF_PRAVA - GRAF_LEVA) / len(kategorie) * 0.92 / 11.5))
     zalomene = [textwrap.fill(k, sirka_zalomeni) for k in kategorie]
     dva_radky = any("\n" in k for k in zalomene)
-    fig, ax = _platno(GRAF_DOLNI_2RADKY if dva_radky else GRAF_DOLNI_1RADEK, nadpis=nadpis)
+    fig, ax = _platno(GRAF_DOLNI_2RADKY if dva_radky else GRAF_DOLNI_1RADEK, nadpis=nadpis, podnadpis=podnadpis)
     _osa_y(ax, osa_y, jednotka, mista_osa)
 
     n_kat, n_rad = len(kategorie), len(rady)
@@ -326,6 +330,13 @@ def sloupcovy(kategorie, rady: dict, osa_y, jednotka="%", mista=1, mista_osa=0,
                     ha="center", va="bottom" if h >= 0 else "top", fontsize=PISMO_HODNOTA, color=TEXT_TMAVY)
     if osa_y[0] < 0 < osa_y[1]:
         ax.axhline(0, color=NULOVA_CARA, linewidth=2 * 72 / DPI, zorder=3)
+    if cil:
+        k, v, popisek = cil
+        presah = 0.5 * sloupec + 0.12
+        ax.plot([k - presah, k + presah], [v, v], color="#1B1340", linewidth=1.8 * 72 / DPI * 1.4,
+                linestyle=(0, (5, 4)), zorder=4)
+        ax.text(k - presah - 0.03, v, popisek, ha="right", va="center", fontsize=PISMO_OSA, color="#1B1340",
+                bbox=dict(facecolor="white", edgecolor="none", pad=2), zorder=5)
     ax.set_xticks(range(n_kat))
     ax.set_xticklabels(zalomene, fontsize=PISMO_OSA, color=TEXT_SEDY, linespacing=1.3)
     ax.tick_params(axis="x", pad=(580 - GRAF_DOLNI_2RADKY) / PT if dva_radky else 27 / PT)
@@ -338,14 +349,19 @@ def sloupcovy(kategorie, rady: dict, osa_y, jednotka="%", mista=1, mista_osa=0,
 
 # --- Vodorovný sloupcový graf (pořadí, žebříčky) -------------------------------
 def vodorovny(kategorie, hodnoty, osa_x, jednotka="%", mista=1, mista_osa=0, zdroj=ZDROJ,
-              barva=FIALOVA, barvy_sloupcu=None, nazev_rady=None, nadpis=None):
+              barva=FIALOVA, barvy_sloupcu=None, nazev_rady=None, nadpis=None,
+              podnadpis=None, legenda=None, zvyraznit=(), bez_osy=False, levy_okraj=300):
     """Vodorovné sloupce seřazené shora dolů (žebříčky sektorů, akcií, zemí).
 
     osa_x         – (min, max, krok); nech rezervu, aby se hodnota u nejdelšího sloupce vešla
     barvy_sloupcu – volitelně barva pro každý sloupec (např. zvýraznění jedné položky zelenou)
+    podnadpis     – šedý popis pod nadpisem, text nebo (tučný úvod, pokračování), jen spolu s nadpisem
+    legenda       – [(název, barva), …] místo nazev_rady (víc položek)
+    zvyraznit     – indexy řádků (shora od 0) se světle fialovým pruhem za řádkem a fialovým popiskem (např. Česko, Slovensko)
+    bez_osy       – bez popisků a mřížky osy x; hodnoty u sloupců mají barvu sloupce a jsou tučně
     """
-    levy_okraj, pravy_okraj = 300, GRAF_PRAVA - 30
-    fig, ax = _platno(GRAF_DOLNI_1RADEK, nadpis=nadpis)
+    pravy_okraj = GRAF_PRAVA - 30  # levy_okraj = místo pro popisky řádků (u dlouhých popisků zvětši)
+    fig, ax = _platno(GRAF_DOLNI_1RADEK, nadpis=nadpis, podnadpis=podnadpis)
     fy = fig._portu["fy"]
     ax.set_position([_fx(levy_okraj), fy(GRAF_DOLNI_1RADEK), _fx(pravy_okraj - levy_okraj),
                      fy(GRAF_HORNI) - fy(GRAF_DOLNI_1RADEK)])
@@ -364,17 +380,28 @@ def vodorovny(kategorie, hodnoty, osa_x, jednotka="%", mista=1, mista_osa=0, zdr
     n = len(kategorie)
     ys = list(range(n))[::-1]
     barvy = barvy_sloupcu or [barva] * n
+    if bez_osy:
+        ax.grid(axis="x", visible=False)
+        ax.set_xticks([])
+    for i in zvyraznit:
+        sirka_plochy = pravy_okraj - levy_okraj
+        ax.axhspan(ys[i] - 0.5, ys[i] + 0.5, xmin=-(levy_okraj - 20) / sirka_plochy, xmax=1 + 30 / sirka_plochy,
+                   color="#EEECFA", zorder=0, clip_on=False, linewidth=0)
     ax.barh(ys, hodnoty, height=0.62, color=barvy, zorder=2, linewidth=0)
     ax.set_yticks(ys)
     ax.set_yticklabels(kategorie, fontsize=PISMO_OSA, color=TEXT_SEDY)
+    for i, t in enumerate(ax.get_yticklabels()):
+        if i in zvyraznit:  # popisky řádků ve stejném pořadí jako kategorie
+            t.set_color(FIALOVA)
     ax.tick_params(axis="y", pad=20 / PT)
     odsazeni = (horni - dolni) * 0.008
-    for y, h in zip(ys, hodnoty):
+    for y, h, b in zip(ys, hodnoty, barvy):
         ax.text(h + (odsazeni if h >= 0 else -odsazeni), y, cislo(h, mista, jednotka),
-                ha="left" if h >= 0 else "right", va="center", fontsize=PISMO_HODNOTA, color=TEXT_TMAVY)
+                ha="left" if h >= 0 else "right", va="center", fontsize=PISMO_HODNOTA,
+                color=b if bez_osy else TEXT_TMAVY, fontproperties=_TUCNE if bez_osy else _REGULAR)
     if dolni < 0 < horni:
         ax.axvline(0, color=NULOVA_CARA, linewidth=2 * 72 / DPI, zorder=3)
-    _legenda_a_zdroj(fig, [(nazev_rady, barvy[0])] if nazev_rady else [], zdroj)
+    _legenda_a_zdroj(fig, legenda if legenda else ([(nazev_rady, barvy[0])] if nazev_rady else []), zdroj)
     return fig
 
 

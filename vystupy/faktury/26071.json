@@ -1,0 +1,15 @@
+{
+  "cislo": "26071",
+  "rezim": "CZ",
+  "datum_vystaveni": "2026-12-18",
+  "splatnost_dni": 10,
+  "odberatel": {
+    "nazev": "MyJa Tech s.r.o.",
+    "adresa": ["Libomyšl 55", "26723 Libomyšl", "Česká republika"],
+    "ico": "02566435",
+    "dic": "CZ02566435"
+  },
+  "polozky": [
+    {"pocet": 400, "jednotka": "ks", "popis": "Pouzdro bronz 15x14x10", "cena": "45.00"}
+  ]
+}

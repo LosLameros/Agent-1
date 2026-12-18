@@ -13,6 +13,7 @@ Ceny z vydaných faktur. Všechny ceny jsou **bez DPH**. Když uživatel zadá j
 | Čep L131 | 27,00 | MyJa Tech s.r.o. | 26054 |
 | Rolna | 24,00 | MyJa Tech s.r.o. | 26054 |
 | Pouzdro L18 | 18,00 | MyJa Tech s.r.o. | 26058 |
+| Pouzdro bronz 15x14x10 | 45,00 | MyJa Tech s.r.o. | 26071 |
 | Me 410 | 452,00 | HPH models, s.r.o. | 26009 |
 | FW 189 | 183,00 | HPH models, s.r.o. | 26009 |
 | Ta 154 | 306,00 | HPH models, s.r.o. | 26009 |

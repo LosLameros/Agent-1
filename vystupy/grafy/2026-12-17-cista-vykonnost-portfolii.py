@@ -3,8 +3,8 @@ bez podnadpisu a bez zdroje (na přání uživatele; nadpis a legenda zůstávaj
 
 1) „v roce 2026“: výkonnost od 31. 12. 2025 (přepočteno z kumulativní řady od 1. 1. 2018 jako (1+x)/(1+základ)−1),
 2) „od roku 2018“: kumulativní výkonnost od 1. 1. 2018.
-Data: `podklady/portfolia/cz-model-portfolia-1-5-10-2018-2026.csv` (dodal uživatel). Poslední den 17. 12. 2026 je u všech
-tří portfolií shodný s 16. 12., proto grafy končí 16. 12. 2026.
+Data: `podklady/portfolia/cz-model-portfolia-1-5-10-2018-2026.csv` z XLSX od uživatele (PortuCZK_ModelPortfolios_40.xlsx,
+list Cumulative return) k 17. 12. 2026. Řádek 18. 12. je zatím shodný s 17. 12., proto grafy končí 17. 12. 2026.
 Spouštěj z kořene repozitáře: python3 vystupy/grafy/2026-12-17-cista-vykonnost-portfolii.py
 """
 import csv
@@ -15,7 +15,7 @@ sys.path.insert(0, "nastroje")
 import portu_grafy as pg  # noqa: E402
 
 ZAKLAD = "vystupy/grafy/2026-12-17-cista-vykonnost-portfolii"
-KONEC = dt.date(2026, 12, 16)
+KONEC = dt.date(2026, 12, 17)
 BARVY = [pg.SVETLE_FIALOVA, pg.FIALOVA, pg.ZELENA]  # Portfolio 1, 5, 10
 NBSP = pg.NBSP
 

@@ -1,0 +1,16 @@
+{
+  "cislo": "26072",
+  "rezim": "CZ",
+  "datum_vystaveni": "2026-12-21",
+  "splatnost_dni": 7,
+  "odberatel": {
+    "nazev": "JETI model s.r.o.",
+    "adresa": ["Lomená 1530", "74258 Příbor", "Česká republika"],
+    "ico": "26825147",
+    "dic": "CZ26825147"
+  },
+  "polozky": [
+    {"pocet": 600, "jednotka": "ks", "popis": "Tlačítko univerzál", "cena": "10.00"},
+    {"pocet": 3600, "jednotka": "ks", "popis": "Tlačítko trim", "cena": "9.00"}
+  ]
+}

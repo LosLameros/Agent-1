@@ -30,3 +30,9 @@ podklady/auto/*
 !podklady/auto/.gitkeep
 vystupy/auto/*
 !vystupy/auto/.gitkeep
+
+# Osobní daně, sociální a zdravotní OSVČ (příjmy, dluhy, doklady) – nepatří do repozitáře
+podklady/dane/*
+!podklady/dane/.gitkeep
+vystupy/dane/*
+!vystupy/dane/.gitkeep

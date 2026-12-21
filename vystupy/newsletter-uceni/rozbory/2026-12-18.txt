@@ -1,0 +1,117 @@
+# Rozbor vydání 2026-12-18: 16 návrhů, 19 odstavců ve finále
+
+## [vyřazeno, shoda 0.05] 2026-12-12T08:35 tip: Ropa ztratila dech. Ceny ropy v pátek klesly zhruba o 6 % a …
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.99] 2026-12-15T08:34 tip: Věštírna věští růst. Oracle ve čtvrtletí zvýšil tržby z clou…
+   délka: 370 → 371 znaků
+   - „(9,06“ → „(9,1“
+   - „aspoň“ → „alespoň“
+
+## [drobné úpravy, shoda 0.96] 2026-12-15T14:34 tip: Rozdané karty. Buffett v závěti odkázal na charitu akcie Ber…
+   opener: „Rozdané karty.“ → „Poslední přídavek.“
+   délka: 395 → 426 znaků
+   - „ze“ → „z jeho“
+   - „nic.“ → „nic, což je téměř biblické.“
+
+## [přepsáno, shoda 0.67] 2026-12-16T14:34 tip: AI na plyn. Stavitelé datových center ve Spojených státech p…
+   opener: „AI na plyn.“ → „AI na plný plyn.“
+   délka: 336 → 360 znaků
+   - „je“ → „∅“
+   - „zásobovat“ → „zajistit zásobování“
+   - „mohly ročně vypustit“ → „to za rok mohlo znamenat“
+   - „∅“ → „už“
+   - „∅“ → „plný“
+
+## [beze změny, shoda 1.00] 2026-12-16T14:34 tip: Fahrenheit 451 od Mety. Meta plánovala během několika měsíců…
+   opener: „Fahrenheit 451 od Mety.“ → „Krmivo pro modely.“
+   délka: 407 → 402 znaků
+
+## [drobné úpravy, shoda 0.97] 2026-12-17T14:04 tip: Větší než dotcom. Investice největších technologických firem…
+   opener: „Větší než dotcom.“ → „Dotcom byla rozcvička.“
+   délka: 405 → 406 znaků
+   - „přitom“ → „se“
+   - „zjišťují,“ → „teď řeší,“
+
+## [vyřazeno, shoda 0.05] 2026-12-17T14:09 makro: Lagardeová balí kufry. Novým šéfem ECB se stal Španěl Pablo …
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.11] 2026-12-17T14:09 tip: Čtvrtina světa bez cel. EU a Indie podepsaly dohodu o volném…
+   (v finále toto téma není)
+
+## [přepsáno, shoda 0.66] 2026-12-17T14:30 patecni-uprava: Indie plácla dvakrát. Dohodu s USA podepsala na summitu G20 …
+   opener: „Indie plácla dvakrát.“ → „Indie si plácla dvakrát.“
+   délka: 502 → 562 znaků
+   - „podepsala“ → „indové podepsali“
+   - „pokryje dvě miliardy“ → „se bude týkat dvou miliard“
+   - „čtvrtinu“ → „čtvrtiny“
+   - „EU a“ → „EU,“
+   - „∅“ → „dokonce na 10 %“
+   - „∅“ → „původních“
+   - „% na 10 %, evropské“ → „%. Evropské“
+   - „Ta americká“ → „Na rozdíl od americké dohody“
+   - „zatím spíš plácnutí než pečeť.“ → „ta evropská už potvrzená oběma stranami.“
+
+## [drobné úpravy, shoda 0.84] 2026-12-18T08:37 patecni-uprava: Čtyřka platí. ČNB ponechala základní sazbu na 4 %, jak trh č…
+   délka: 369 → 408 znaků
+   - „hlasovalo pro stabilitu,“ → „∅“
+   - „listopadu.“ → „listopadu tentokrát hlasovalo pro stabilitu.“
+   - „zemi.“ → „zemi – a ten o tom musí něco vědět.“
+
+## [vyřazeno, shoda 0.06] 2026-12-18T08:37 patecni-uprava: Bailey přibrzdil. Bank of England nechala sazby na 4 %, přes…
+   (v finále toto téma není)
+
+## [vyřazeno, shoda 0.13] 2026-12-18T08:37 patecni-uprava: Tento týden patřil umělé inteligenci a centrálním bankám. Or…
+   (v finále toto téma není)
+
+## [drobné úpravy, shoda 0.95] 2026-12-18T11:01 patecni-uprava: Rekord nestačil. Micron ve čtvrtletí utržil rekordních 63,6 …
+   opener: „Rekord nestačil.“ → „Paměť vyprodaná, akcie ne.“
+   délka: 382 → 392 znaků
+   - „∅“ → „paměť HBM“
+   - „paměť HBM“ → „∅“
+
+## [přepsáno, shoda 0.60] 2026-12-18T11:31 patecni-uprava: Čipová úleva. Nasdaq včera vyskočil o 4,1 %, S&P 500 o 3,2 %…
+   opener: „Čipová úleva.“ → „Čipy dostaly křídla.“
+   délka: 404 → 436 znaků
+   - „nejvíce ale“ → „nejčiperněji pak“
+   - „model,“ → „model fungování,“
+   - „si ponechá vlastnictví serverů“ → „bude servery“
+   - „zahraničí,“ → „zahraničí vlastnit a jen pronajímat,“
+   - „∅“ → „s Nvidií“
+   - „Nvidie“ → „∅“
+
+## [drobné úpravy, shoda 0.87] 2026-12-18T11:31 patecni-uprava: Čipové příměří. Náladu zvedly i naděje na otevření čínského …
+   opener: „Čipové příměří.“ → „Náladu zvedly i naděje na otevření čínského trhu.“
+   délka: 480 → 485 znaků
+   - „Náladu zvedly i naděje na otevření čínského trhu.“ → „∅“
+   - „∅“ → „v oblasti čipů“
+   - „spolupráci v oblasti čipů.“ → „spolupráci.“
+   - „∅“ → „nového předělování“
+   - „∅“ → „za které“
+   - „z nich“ → „∅“
+
+## [drobné úpravy, shoda 0.88] 2026-12-18T11:33 patecni-uprava: Ropa chytila druhý dech. Brent ještě na začátku týdne spadl …
+   opener: „Ropa chytila druhý dech.“ → „8 tankerů, 8 %.“
+   délka: 506 → 525 znaků
+   - „∅“ → „se“
+   - „skončilo“ → „stalo“
+   - „∅“ → „tak“
+   - „výš a levnější ropa inflaci“ → „výš. Levnější ropa, která by ulevila inflaci, se tak“
+   - „neuleví.“ → „nekoná.“
+
+## Odstavce ve finále, které v návrzích nebyly (psali kolegové nebo jiný zdroj)
+  * Třikrát a dost? // Ropa chytila druhý dech // Čipové příměří // Ban pro Čínu // Indie si plácla dvakrát // Nák
+  * Vánoční nadílka přišla na burzu o něco dřív. Po týdnech nervozity kolem financování umělé inteligence se inves
+  * Ban pro Čínu. Americký Senát schválil zákaz dovozu, prodeje i výroby čínských automobilů v USA na 15 let. Záko
+  * Třikrát a dost? ECB ve čtvrtek zvýšila depozitní sazbu o čtvrt bodu na 2,75 %, což je nejvyšší úroveň od březn
+  * Drahé scrollování.. Evropská komise uložila TikToku rekordní pokutu ve výši 1,91 miliardy eur za to, že neposo
+  * Merry Chipmas. V Texasu přišel čipový Santa Claus o něco dříve. Samsung ztrojnásobí své tamní investice z více
+  * Vylepšili jsme dětské účty a zjednodušili převody, abyste u nás měli vše ještě pohodlněji. Obojí jsme nedávno 
+  * Další newsletter vám pošleme až za čtrnáct dní, protože si i my dáme malou vánoční pauzu. Chceme vám popřát kl
+
+## Souhrn
+  beze změny: 1
+  drobné úpravy: 7
+  přepsáno: 3
+  vyřazeno: 5
+  průměrná délka návrhu 414 znaků, finální 433 znaků

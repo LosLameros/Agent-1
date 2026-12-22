@@ -547,3 +547,4 @@ Poznatky z první revize podle tohoto standardu (Penzijní společnost České s
 - **Příspěvek nad 1 700 Kč do DPS** (banky ho doporučují) stát nedotuje; zbytek patří do DIPu.
 - **Reforma DPS 2027** (poplatek max. 0,5 % bez výkonnostní složky, 40 % do 30 let): k 22. 12. 2026 prošla Sněmovnou a čeká na Senát. Kalkulačka v4 ji uvádí jako schválenou. Klientovi ji nepiš jako hotovou, modeluj `newRules:false`; při každé revizi ověř stav a po vyhlášení ve Sbírce použij `newRules:true` a `"reformaPlati":true`.
 - **PDF z v4:** report se staví až při tisku, proto se popis předává jako poznámka reportu (`popis`) a skript opravuje texty v `beforeprint`. PDF před odesláním vždy zobraz a zkontroluj.
+- **Verdikt v e-mailu patří až na konec** (připomínka zadavatele, 22. 12. 2026): po úvodu rovnou čísla a vysvětlení, „Moje doporučení“ s kroky až před závěrečnou větou. Neopakuj ho tučně na začátku.

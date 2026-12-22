@@ -1,7 +1,7 @@
 // Vyrenderuje kalkulačku DIP vs DPS (nastroje/dip-dps-kalkulacka.html) s vloženými hodnotami do PDF pro klienta.
 // Použití: NODE_PATH=$(npm root -g) node nastroje/dip-dps-pdf.js '<json>' '<výstupní.pdf>'
 // JSON: {"monthly":1700,"horizon":18,"age":42,"income":"zamestnanec","dpsFund":"conseq_akc","dipProf":"p10",
-//        "dpsRet":9.8 (hrubý výnos DPS před poplatky fondu) nebo "dpsNet":6.33 (čistý),"dipRet":10.0,"dpsOwn":500,"empOn":false,"empAmt":0,"empDest":"dip","popis":"text pod nadpisem"}
+//        "dpsRet":9.8 (hrubý výnos DPS před poplatky fondu) nebo "dpsNet":6.33 (čistý),"dipRet":10.0,"dpsOwn":500,"empOn":false,"empAmt":0,"empDest":"dip","popis":"poznámka v reportu (předpoklady)","reformaPlati":false,"zdroje":"Zdroje výnosů: …"}
 // dpsOwn = kolik z vkladu jde ve scénáři „Kombinace“ do DPS (zbytek do DIP). dpsFund: cs_kons|conseq_dl|cs_vyv|csob_vyv|conseq_akc|cs_dyn,
 // dipProf: p1|p5|p10. Pokud kalkulačka na webu nemá váš fond, nastav dpsRet ručně (platí vždy hodnota dpsRet/dipRet).
 const { chromium } = require('playwright');
@@ -28,13 +28,25 @@ const path = require('path');
     S.split = dipShare; document.getElementById('split').value = Math.round(dipShare / 5) * 5;
     document.getElementById('splitDip').textContent = Math.round(dipShare); document.getElementById('splitDps').textContent = 100 - Math.round(dipShare);
     recalc();
-    // štítek scénáře Kombinace: dlouhá desetinná čísla (kvůli posunu −0,01 p. b.) zaokrouhlit na celé procento
-    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    for (let n = w.nextNode(); n; n = w.nextNode()) n.nodeValue = n.nodeValue.replace(/(\d+)\.(\d{4,})\s?%/g, (m, a, b) => Math.round(parseFloat(a + '.' + b)) + ' %');
-    document.querySelector('details.acc').open = true;
-    if (o.popis) document.querySelector('.hero h1').insertAdjacentHTML('afterend', `<p style="margin-top:6px;font-size:14px;color:#646464">${o.popis}</p>`);
+    // v4 staví tiskový report (#report) až při události beforeprint → popis předáme jako poznámku reportu
+    // a úpravy textu děláme ve vlastním posluchači, který běží až po něm.
+    if (o.popis) pendingReportOpts = { note: o.popis };
+    window.addEventListener('beforeprint', () => {
+      const rep = document.getElementById('report');
+      // Změny DPS od 2027 nejsou (k 22. 12. 2026) schválené Senátem → nepsat je klientovi jako hotové. Po vyhlášení ve Sbírce dej "reformaPlati":true.
+      if (!o.reformaPlati) rep.querySelectorAll('li').forEach((li) => {
+        const t = li.textContent;
+        if (/do 30 let|do 36 let/.test(t)) li.remove();
+        else if (/^\s*Od 2027 poplatek/.test(t)) li.textContent = 'Připravovaný zákon počítá s poplatkem nejvýše 0,5 % ročně bez výkonnostní složky (zatím neschváleno Senátem).';
+        else if (/Do konce roku 2026 poplatky/.test(t)) li.textContent = 'Dnes poplatky až 1 % + 15 % z výnosu, u dynamických fondů zhruba 2,2 p. b. ročně.';
+      });
+      const w = document.createTreeWalker(rep, NodeFilter.SHOW_TEXT);
+      for (let n = w.nextNode(); n; n = w.nextNode()) n.nodeValue = n.nodeValue
+        .replace(/(\d+)\.(\d{4,})\s?%/g, (m, a, b) => Math.round(parseFloat(a + '.' + b)) + ' %') // dlouhá desetinná čísla v podílu Kombinace
+        .replace(/Zdroje výnosů:.*$/s, o.zdroje || 'Zdroje výnosů: penzijní společnost (klíčové informace fondu) a portu.cz.'); // výnosy dosazujeme z oficiálních zdrojů
+    });
   }, o);
   await p.waitForTimeout(800);
-  await p.pdf({ path: out, format: 'A4', printBackground: true, margin: { top: '10mm', bottom: '10mm', left: '8mm', right: '8mm' }, scale: 0.62 });
+  await p.pdf({ path: out, printBackground: true, preferCSSPageSize: true, scale: 0.9 }); // okraje a patičku řídí @page v kalkulačce
   await b.close();
 })();

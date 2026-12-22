@@ -488,7 +488,7 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
 - **Technická pozornost:** státní příspěvek se počítá od vlastního příspěvku 500 Kč. Při rozdělení vkladu přes procenta dej DPS raději o chlup nad 500 Kč, jinak kalkulačka kvůli zaokrouhlení příspěvek ztratí (skript `dip-dps-pdf.js` to řeší sám).
 - **Až zaměstnavatel začne přispívat na DIP:** modelaci spusť znovu. DIP pak obvykle vychází lépe (příspěvek zaměstnavatele je osvobozen a nejde do limitu 48 000 Kč). Vlastní příspěvek do DPS ponech tam, kde vychází státní příspěvek (do 1 700 Kč), pokud zaměstnavatel nepřispívá i do DPS a nepodmiňuje to vlastním příspěvkem. Až pak dává smysl snížit DPS na minimum.
 
-## 6k. Úpravy zadavatele v e-mailu pro Jiřího Němce (14. 12. 2026) – styl příště
+## 6k. Úpravy zadavatele v e-mailu (14. 12. 2026) – styl příště
 
 Co zadavatel změnil oproti mému návrhu a proč (platí pro další e-maily):
 1. **Úvod:** „děkuji za zaslané info a podklady. Vše jsem prošel a níže zasílám můj pohled.“ Bez výčtu produktů v první větě (e-mail stejně prochází produkt po produktu pod nadpisy). Děkovat za info i za podklady.
@@ -519,7 +519,7 @@ Co zadavatel změnil oproti mému návrhu a proč (platí pro další e-maily):
 Chyba: v e-mailu jsem radil „smlouvu ponechat“ jen kvůli státnímu příspěvku, bez výpočtu. Cíl revize je klientovi spočítat, co je výhodnější. Doporučení smí přijít až po číslech:
 
 1. **Zůstatek a jeho složení** z výpisu: vlastní vklady, příspěvky zaměstnavatele (i z převedené smlouvy), státní příspěvky, zhodnocení. Podíl státních příspěvků v %.
-2. **Kolik by stálo zrušení:** ztráta státních příspěvků i s jejich výnosem (poměrná část zhodnocení), daň z příspěvků zaměstnavatele za 10 let (15 % z částky, při nízkém základu může být nižší, ověřit u penzijní společnosti), případně dodanění uplatněných odpočtů. Dřívější termín než 24 měsíců od uzavření nejde. Porovnej v čase (10/15/20 let): zůstat × zrušit a vložit do DIP (rozdíl dělá jen poplatek, výkonnost dosazuj z jednoho zdroje; DPS čistá výkonnost fondu proti DIP profilu +1 % − 0,3 %).
+2. **Kolik by stálo zrušení:** ztráta státních příspěvků **v nominální hodnotě** (smluvní podmínky ČS, čl. 24; výnosy z nich klientovi zůstávají, ale zdaní se), daň z výnosů, daň z příspěvků zaměstnavatele za 10 let (15 % z částky, při nízkém základu může být nižší, ověřit u penzijní společnosti), případně dodanění uplatněných odpočtů. Dřívější termín než 24 měsíců od uzavření nejde. Porovnej v čase (10/15/20 let): zůstat × zrušit a vložit do DIP (rozdíl dělá jen poplatek, výkonnost dosazuj z jednoho zdroje; DPS čistá výkonnost fondu proti DIP profilu +1 % − 0,3 %).
 3. **Zda snížit příspěvek na minimum:** minimum pro státní příspěvek je 500 Kč. Je-li klient na 500 Kč, už na minimu je. Porovnej nový vklad 500 Kč v DPS × DIP (kalkulačka, stejná období výkonnosti).
 4. **Příspěvek zaměstnavatele:** zjisti, jestli a kolik přispívá a kam smí (DPS/DIP/obojí). OSVČ ho nemá.
 5. **Modelace všech variant** a vyber nejvýhodnější: pro celkový vklad M porovnej Vše DIP, Vše DPS, 500 DPS + zbytek DIP, 1 700 DPS + zbytek DIP. Spusť dvakrát: **bez daňového efektu** (OSVČ s nízkým základem, paušální režim) a **se zdanitelným základem** (druh příjmu OSVČ/zaměstnanec). Zjištěné zákonitosti: bez daňového efektu vychází nejlépe DPS 1 700 Kč (státní příspěvek 340 Kč); se zdaněním a vkladem ≥ 5 700 Kč měsíčně vychází nejlépe **1 700 Kč do DPS + 4 000 Kč do levnějšího DIPu** (celý odpočet 48 000 Kč ročně; v DPS se odečítá jen část nad 1 700 Kč). Obě varianty pošli jako samostatné PDF (A a B).
@@ -530,3 +530,20 @@ Chyba: v e-mailu jsem radil „smlouvu ponechat“ jen kvůli státnímu přísp
 - Věrnostní program a podobné volitelné věci formuluj jako **jednu z možností** („Jednou z možností je… Můžete se přihlásit“), ne jako pokyn („Přihlaste se“).
 - Poplatek Portfolia od Portu napiš **konkrétně pro klienta** („ve Vaší aktuální úrovni účtu byste měla 0,6 % ročně, který můžete snížit fixací“), ne jako rozpětí. Úroveň zjisti od zadavatele.
 - Nepřidávej srovnání výkonnosti a propadu Portfolia s fondem penzijní společnosti do e-mailu (jen do rozboru pro zadavatele) a nekonči e-mail doptávacím dotazem „podle toho modelaci upřesním“, když to zadavatel nechce.
+
+## 6m. POVINNÝ STANDARD PRO KAŽDÉ DPS (pokyn zadavatele, 22. 12. 2026)
+
+Kdykoli zadavatel pošle DPS (výpis, smlouvu, nabídku nebo jen screen), udělej **vždy a bez vyzvání** všechno:
+1. **Revize DPS:** fondy a jejich složení (srozumitelně, „do čeho to investuje“), výkonnost, poplatky, nastavení příspěvku.
+2. **Jasný verdikt: ponechat / zrušit / kombinovat s DIPem**, podložený výpočtem podle 6l-2.
+3. **PDF z modelačního nástroje s nejlepší variantou** (`dip-dps-pdf.js`), poslané přes SendUserFile.
+4. **E-mail klientovi** vložený do chatu.
+
+Poznatky z první revize podle tohoto standardu (Penzijní společnost České spořitelny):
+- **Období výnosů:** zbývá-li 10 a více let, základ modelace jsou kalendářní roky za 10 let (blíž horizontu, víc propadů), stejné u obou produktů. Vždy spočítej i 5 let a řekni zadavateli, zda se pořadí mění. ČS dynamický: 10 let 8,51 %, 5 let 10,47 % p.a.; Portfolio 10: 9,48 % a 9,67 % čistě. Za 5 let vychází Vše DPS a Kombinace prakticky stejně, za 10 let vede Kombinace.
+- **Chybí-li zůstatek** (nabídka místo výpisu), cenu zrušení nevymýšlej: popiš, o co klient přijde, a zadavateli napiš, co chybí (zůstatek, státní příspěvky, příspěvky zaměstnavatele, uplatněné odpočty, datum smlouvy). Orientačně spočítej, jak velkou ztrátu by výnosový rozdíl za zbývající roky dohnal.
+- **Zdroje ČS:** `csps.cz/cs/ke-stazeni` → `klicove-informace-*-fond.pdf` (roční výnosy, TER), `ctvrtletni-report-*-fond.pdf` (složení), `csps_sazebnik.pdf`, `OP-DPS-smlouvy-uzavrene-od-01-2024.pdf`. Celková nákladovost 2025: dynamický 2,53 %, vyvážený 2,07 %. Změna strategie zdarma. Služba Garance neplatí, jakmile byla část peněz v Dynamickém fondu.
+- **Smlouvy od 1. 1. 2024:** řádná výplata v 60 letech až po 120 měsících spoření (starší 60 měsíců). DIP: 60 let a 120 měsíců, proto klientovi nad 48 let počítej, zda 10 let do 60 stihne.
+- **Příspěvek nad 1 700 Kč do DPS** (banky ho doporučují) stát nedotuje; zbytek patří do DIPu.
+- **Reforma DPS 2027** (poplatek max. 0,5 % bez výkonnostní složky, 40 % do 30 let): k 22. 12. 2026 prošla Sněmovnou a čeká na Senát. Kalkulačka v4 ji uvádí jako schválenou. Klientovi ji nepiš jako hotovou, modeluj `newRules:false`; při každé revizi ověř stav a po vyhlášení ve Sbírce použij `newRules:true` a `"reformaPlati":true`.
+- **PDF z v4:** report se staví až při tisku, proto se popis předává jako poznámka reportu (`popis`) a skript opravuje texty v `beforeprint`. PDF před odesláním vždy zobraz a zkontroluj.

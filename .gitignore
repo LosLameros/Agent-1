@@ -3,3 +3,36 @@ podklady/revize-portfolii/*
 !podklady/revize-portfolii/README.md
 vystupy/revize-portfolii/*
 !vystupy/revize-portfolii/.gitkeep
+# E-maily s návrhy portfolia (klientská data)
+vystupy/navrhy-portfolia/*
+!vystupy/navrhy-portfolia/.gitkeep
+# Shrnutí schůzek s klienty (klientská data)
+podklady/schuzky/*
+!podklady/schuzky/.gitkeep
+vystupy/schuzky/*
+!vystupy/schuzky/.gitkeep
+__pycache__/
+
+# komerční písmo ZFP akademie (Fedra Sans Pro) – licencované, do repozitáře nepatří
+podklady/zfpa-pismo/
+
+# Prezentace s licencovanými daty (Bloomberg) – do repozitáře nepatří
+vystupy/prezentace/
+
+# Obchodní data z výroby (příjmy po zákaznících, ceny) – nepatří do repozitáře
+podklady/ceny/*
+!podklady/ceny/.gitkeep
+vystupy/ceny/*
+!vystupy/ceny/.gitkeep
+
+# Osobní data o autě (VIN, SPZ, historie, doklady) – nepatří do repozitáře
+podklady/auto/*
+!podklady/auto/.gitkeep
+vystupy/auto/*
+!vystupy/auto/.gitkeep
+
+# Osobní daně, sociální a zdravotní OSVČ (příjmy, dluhy, doklady) – nepatří do repozitáře
+podklady/dane/*
+!podklady/dane/.gitkeep
+vystupy/dane/*
+!vystupy/dane/.gitkeep

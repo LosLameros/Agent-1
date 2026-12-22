@@ -557,3 +557,4 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
 4. **Zakázané:** srovnání s propadem 2022 a doptávací dotaz na konci v e-mailu, neschválené změny zákona jako hotové, superlativy, podmínka místo konkrétního horizontu.
 5. **PDF:** zobrazené a přečtené, bez jména a data narození, popisky odpovídají e-mailu.
 6. **Odevzdání:** verdikt zadavateli, PDF přes SendUserFile, celý e-mail v chatu.
+7. **Tabulky v e-mailu zarovnané doleva včetně nadpisů** (zadavatel kopíruje do Outlooku): v markdownu vždy `|:---|:---|`; k tomu vytvoř `email.html` (`python3 nastroje/email-do-html.py email.md > email.html`) a pošli ho přes SendUserFile. Platí pro všechny e-maily klientům.

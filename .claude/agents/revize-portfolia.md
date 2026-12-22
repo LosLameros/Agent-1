@@ -558,3 +558,7 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
 5. **PDF:** zobrazené a přečtené, bez jména a data narození, popisky odpovídají e-mailu.
 6. **Odevzdání:** verdikt zadavateli, PDF přes SendUserFile, celý e-mail v chatu.
 7. **Tabulky v e-mailu zarovnané doleva včetně nadpisů** (zadavatel kopíruje do Outlooku): v markdownu vždy `|:---|:---|`; k tomu vytvoř `email.html` (`python3 nastroje/email-do-html.py email.md > email.html`) a pošli ho přes SendUserFile. Platí pro všechny e-maily klientům.
+8. **Úpravy zadavatele (22. 12. 2026), platí pro všechny klientské e-maily:**
+   - Co poslal klient (i jako printscreen), piš jako fakt o jeho nastavení („Spoření máte nastavené…“), ne „podle zaslané nabídky“. Nejistoty (co klient skutečně platí apod.) řekni jen zadavateli.
+   - Nikdy nepiš „Minulé výnosy nezaručují budoucí“ ani podobné poučky.
+   - Závěrečné doporučení piš souvislým textem v 1. osobě („bych…“), jaké kroky bys udělal. Žádný číslovaný seznam v infinitivech.

@@ -398,76 +398,6 @@ Když zadavatel pošle screeny investic klienta u jiného poskytovatele (banka, 
 
 Výstup: samostatný soubor `analyza-fondu.md` ve výstupní složce (zaměření, poplatky, výkonnost, tabulka alternativ, roční náklady, závěr, výhrady) a v e-mailu klientovi shrnutí s tabulkami. Pokud klient fondy po prodeji nahradí, připomeň v revizi limit 100 000 Kč za rok a rozložení prodejů do více let.
 
-# 7. VÝSTUP
-
-Vrať (a ulož jako `revize.md` ve výstupní složce, kap. 0) v tomto pořadí.
-
-**Pojmenování kroků:** nepoužívej interní kódy návrhů (N1, N2-B apod.), protože jim klient nerozumí a revize i Excel se k němu můžou dostat. Doporučené kroky čísluj „Krok 1, Krok 2…“ a každý pojmenuj tím, co dělá (např. „Krok 1: Přesunout duplicitní instrumenty z Průmyslového dědictví“). Volitelné varianty uváděj slovy, např. „Volitelně: zrušit portfolio Průmyslové dědictví“. Stejné názvy použij v JSON (`dane.prodeje.navrh`) i v e-mailu.
-
-1. **Kurzy** — 1 USD = … Kč, 1 EUR = … Kč, datum kurzu a zdroj (ČNB, číslo lístku).
-2. **Tabulka č. 1** — výpis instrumentů od největšího po nejmenší (shrnutí listu Přehled v markdownu, s řádkem Celkem) + cesta k Excelu.
-3. **Tabulka č. 2** — agregace podle instrumentu se zvýrazněnými překryvy (shrnutí listu Překryvy, tučně duplicity).
-4. **Návrhy na zjednodušení** — s odůvodněním, štítkem, počtem transakcí a daňovými vlajkami podle kap. 6.
-5. **Daňové shrnutí** — tabulka navržených prodejů (příjem / časově osvobozeno / bez časového testu / stav) a pod ní:
-   - úhrn příjmů z prodeje CP za rok,
-   - hodnotový test 100 000 Kč (SPLNĚN / NESPLNĚN),
-   - zdanitelný příjem a zda vzniká povinnost podat daňové přiznání,
-   - orientační daň bez návrhů, s návrhy a **daň navíc z návrhů** (případně úsora ze ztrát),
-   - celkový počet transakcí.
-
-   Je to shrnutí daňové části výpisu skriptu. Do Excelu se nedává.
-6. **K ověření** — seznam všech „neuvedeno“, nejasností při čtení screenů a předpokladů o pravidlech Portu.
-7. **Návrh e-mailu klientovi** — ulož ho i zvlášť jako `email.md` ve výstupní složce. Pravidla:
-   - **Adresát je klient, ne poradce.** Piš česky, s vykáním, srozumitelně a věcně, bez interních kódů, štítků v hranatých závorkách a odborných zkratek. FIFO, hodnotový test, ISIN ani „mantinel“ nepoužívej. Když je pojem potřeba, vysvětli ho v téže větě obyčejnými slovy (např. „limit 100 000 Kč za rok, do kterého jsou prodeje cenných papírů od daně osvobozené“).
-   - **Píše poradce za sebe, v 1. osobě jednotného čísla** („prošel jsem“, „doporučuji“, „bych investoval“), ne „my“ za firmu (potvrzeno zadavatelem). Výjimkou jsou názvy produktů jako „Portfolio od Portu“.
-   - **Jen doporučení, žádná vata** (potvrzeno zadavatelem). Nepiš sekce typu „co od vás potřebujeme“, shrnutí zjištění ani výčet toho, co zůstává beze změny. Výzvy jsou jen dvě: věta za přesuny (bod 4) a případná otázka u rozinvestování (bod 5). Věta o tom, co neměnit, patří do e-mailu jen tehdy, když je sama doporučením (např. „do Zlatého přístavu bych už další peníze neposílal“).
-   - **Struktura:**
-     1. předmět;
-     2. `Dobrý den, [oslovení],` (tvar oslovení doplní poradce);
-     3. jedna úvodní věta;
-     4. **Zjednodušení portfolií**: u každého kroku co, odkud, kam, orientační částka v Kč a jestli dojde k prodeji. Pak v 2–3 větách, co to způsobí: že se klient zbaví většiny duplicit (kolik zdvojení zmizí) a daň („žádná daň nevznikne“, nebo jednou větou orientační daň v Kč). Pak:
-       - **změna vah v cílových portfoliích:** napiš, že se váhy instrumentů v cílovém portfoliu změní, ale že bys v tom zatím neviděl problém. U každého cílového portfolia uveď konkrétní změnu podílu (z kolika na kolik %, spočítej ji z hodnot) a důvod, proč nevadí. Např. ETF je diverzifikovanější než jednotlivé tituly, nebo portfolio zůstane rozložené. Změnu nezlehčuj: když se podíl instrumentu zhruba zdvojnásobí, napiš to;
-       - pak větu: „Pokud budete souhlasit, přesuny provedu. Pak se můžeme pobavit o případné úpravě vah nebo o dalších přesunech.“;
-       - **nové peníze:** doporuč, aby nové peníze směřovaly jen do Portfolií od Portu a do realitního fondu, ne do tematických portfolií, kvůli lepší diverzifikaci (potvrzeno zadavatelem). Navaž na to i případnou koncentraci (např. zlato).
-
-       Volitelnou variantu uveď jen tehdy, když ji poradce chce;
-     5. **Rozinvestování volných peněz**, jen když ho zadání obsahuje (např. „rozinvestování 8 milionů Kč“). Jedna podkapitola na každou část s částkou v nadpisu („Realitní fond – 2 660 000 Kč“). Texty a argumenty od zadavatele převezmi a jen je převeď do 1. osoby a krátkých vět, nic si nedomýšlej. Odkaz na graf, který zadavatel nedodal, nech jako placeholder `[graf výkonnosti]`. **Pravidelné vklady přepočítej:** počet vkladů a částku jednoho vkladu (např. 4 měsíce týdně = 16 vkladů, 2 660 000 / 16 = 166 250 Kč). Otázku na další krok (např. zda sestavit rizikovější portfolio) polož přímo v příslušné podkapitole a uveď u ní rizika, která zadavatel jmenuje;
-     6. podpis `[Jméno poradce]`, `[Kontakt]`;
-     7. jedna řádka na konci: „Historické výnosy nejsou zárukou budoucích výnosů a cílový výnos není zaručený.“, pokud e-mail uvádí výnosy nebo cílové výnosy.
-   - **Délka:** část o zjednodušení portfolií do cca 150 slov. Celý e-mail co nejkratší, krátké odstavce a odrážky.
-   - **Prázdné rozpracované portfolio** (např. Portfolio od Portu s 0 Kč) nenavrhuj ke smazání. Může být připravené pro nové peníze. Pokud nevíš, k čemu je, zeptej se zadavatele.
-   - **Čísla** ber z výpisu skriptu a zaokrouhli je na celé Kč nebo tisíce („zhruba 453 tisíc Kč“). Orientační daň vždy označ jako orientační.
-   - **Compliance:**
-     - žádné sliby výnosu ani předpovědi trhu;
-     - návrhy zdůvodňuj přehledností a duplicitami;
-     - **daně v e-mailu jen stručně a věcně** (potvrzeno zadavatelem: podrobné daňové tabulky by klienta vystrašily). U kroku bez prodeje stačí „žádná daň nevznikne“. U kroku s prodejem jednou větou napiš, že dojde k prodeji, a uveď orientační daň v Kč. Nepiš limity, testy, úhrny ani paragrafy. Když je v e-mailu nějaká daň, připoj větu, že jde o orientační odhad a nejde o daňové poradenství;
-     - neuváděj nic, co je v sekci K ověření jako nepotvrzené pravidlo Portu. Takový krok buď vynech, nebo napiš, že ho poradce ještě ověří.
-
-Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (např. `1 387 318.00 Kč`), procenta na 1 desetinné místo.
-
-# 8. SEBEKONTROLA PŘED ODEVZDÁNÍM
-
-- [ ] Načetl jsem všechny printscreeny a žádnou složku jsem nezapsal dvakrát.
-- [ ] Watchlist není započítaný jako držená pozice.
-- [ ] Složky z Detailu nejsou podruhé v řádku Celkem.
-- [ ] Kurz je z ČNB (nebo je výslovně uvedeno, odkud je), s datem lístku.
-- [ ] Nic není odhadnuté — co není vidět, je „neuvedeno“ a je v sekci K ověření.
-- [ ] Součet procent v Přehledu je 100.0 %; kontrola složek vs. portfolio nehlásí nesmysl (nad 100 % nebo pod cca 90 %).
-- [ ] Žádný návrh se nedotýká mantinelů, ale mantinely jsou v celku a v procentech.
-- [ ] Každý návrh má důvod, štítek podle kap. 6a a počet transakcí. Návrhy bez transakce a přesuny mají přednost před prodeji.
-- [ ] U každého přesunu bez prodeje jsem podle screenů ověřil, že cílové portfolio daný instrument už obsahuje. Jinak je položka vedená jako prodej.
-- [ ] Prodeje posuzuji podle orientační daně navíc (zisky a ztráty započtené za celý rok), ne podle výše zdanitelného příjmu. Zisk ze screenu je označený jako orientační.
-- [ ] Osvobození je počítané po instrumentech napříč portfolii (FIFO). Prodeje téhož instrumentu jsou sečtené, ne počítané každý zvlášť.
-- [ ] U prodejů jsou vyznačené vedlejší účinky (spotřebované osvobozené kusy, nový časový test po zpětném nákupu).
-- [ ] Hodnotový test počítám z hrubého úhrnu všech prodejů v roce **včetně časově osvobozených** a teprve potom časový test. Při nesplnění je zdanitelná celá část bez časového testu.
-- [ ] Daňové shrnutí ukazuje úhrn, výsledek hodnotového testu, zdanitelný příjem a povinnost podat přiznání. Výhrada k neznámým dalším prodejům v roce je uvedená. Chybí-li daňový přehled, je to u každého prodeje napsané.
-- [ ] Žádné pravidlo Portu ani daňová mechanika není podaná jako fakt, pokud není ze screenu, z kap. 6b–6c nebo potvrzená zadavatelem.
-- [ ] Čísla v textu odpovídají výpisu skriptu.
-- [ ] Každý poplatek, výkonnost a složení cizího fondu mám od poskytovatele z oficiální stránky nebo dokumentu (KID, factsheet, stránka správce), žádné číslo ze srovnávače. U nákladů jsem porovnal údaj správce s údajem na stránce, kterou klient vidí.
-- [ ] Excel je čistě pro klienta: žádné interní poznámky (čísla screenů, ISIN, lístek ČNB, „mantinel“), žádná hotovost ani měnové zajištění v Detailu, zvýrazněné jsou jen překryvy.
-- [ ] V revizi, v Excelu ani v e-mailu nejsou interní kódy návrhů (N1, N2-B…). Kroky jsou pojmenované slovy a všude stejně.
-- [ ] E-mail klientovi je srozumitelný bez odborných pojmů. U každého kroku říká co, odkud, kam a zda dojde k prodeji, a pak co to celé způsobí (přehlednost, složení, daně).
-
 ## 6i. Investiční životní pojištění s příspěvkem zaměstnavatele (revize 14. 12. 2026)
 
 - **Podklady:** rekapitulace pojistné smlouvy (pojistné, kdo ho platí, rozdělení na rizikovou a investiční část, fondy, stav účtu, „Údaje o nákladech pojištění" za poslední rok). Náklady smlouvy vyjádři v Kč, jako % pojistného i jako % hodnoty účtu. K tomu přičti nákladovost fondu (ongoing charges).
@@ -548,3 +478,82 @@ Poznatky z první revize podle tohoto standardu (Penzijní společnost České s
 - **Reforma DPS 2027** (poplatek max. 0,5 % bez výkonnostní složky, 40 % do 30 let): k 22. 12. 2026 prošla Sněmovnou a čeká na Senát. Kalkulačka v4 ji uvádí jako schválenou. Klientovi ji nepiš jako hotovou, modeluj `newRules:false`; při každé revizi ověř stav a po vyhlášení ve Sbírce použij `newRules:true` a `"reformaPlati":true`.
 - **PDF z v4:** report se staví až při tisku, proto se popis předává jako poznámka reportu (`popis`) a skript opravuje texty v `beforeprint`. PDF před odesláním vždy zobraz a zkontroluj.
 - **Verdikt v e-mailu patří až na konec** (připomínka zadavatele, 22. 12. 2026): po úvodu rovnou čísla a vysvětlení, „Moje doporučení“ s kroky až před závěrečnou větou. Neopakuj ho tučně na začátku.
+
+# 7. VÝSTUP
+
+Vrať (a ulož jako `revize.md` ve výstupní složce, kap. 0) v tomto pořadí.
+
+**Pojmenování kroků:** nepoužívej interní kódy návrhů (N1, N2-B apod.), protože jim klient nerozumí a revize i Excel se k němu můžou dostat. Doporučené kroky čísluj „Krok 1, Krok 2…“ a každý pojmenuj tím, co dělá (např. „Krok 1: Přesunout duplicitní instrumenty z Průmyslového dědictví“). Volitelné varianty uváděj slovy, např. „Volitelně: zrušit portfolio Průmyslové dědictví“. Stejné názvy použij v JSON (`dane.prodeje.navrh`) i v e-mailu.
+
+1. **Kurzy** — 1 USD = … Kč, 1 EUR = … Kč, datum kurzu a zdroj (ČNB, číslo lístku).
+2. **Tabulka č. 1** — výpis instrumentů od největšího po nejmenší (shrnutí listu Přehled v markdownu, s řádkem Celkem) + cesta k Excelu.
+3. **Tabulka č. 2** — agregace podle instrumentu se zvýrazněnými překryvy (shrnutí listu Překryvy, tučně duplicity).
+4. **Návrhy na zjednodušení** — s odůvodněním, štítkem, počtem transakcí a daňovými vlajkami podle kap. 6.
+5. **Daňové shrnutí** — tabulka navržených prodejů (příjem / časově osvobozeno / bez časového testu / stav) a pod ní:
+   - úhrn příjmů z prodeje CP za rok,
+   - hodnotový test 100 000 Kč (SPLNĚN / NESPLNĚN),
+   - zdanitelný příjem a zda vzniká povinnost podat daňové přiznání,
+   - orientační daň bez návrhů, s návrhy a **daň navíc z návrhů** (případně úsora ze ztrát),
+   - celkový počet transakcí.
+
+   Je to shrnutí daňové části výpisu skriptu. Do Excelu se nedává.
+6. **K ověření** — seznam všech „neuvedeno“, nejasností při čtení screenů a předpokladů o pravidlech Portu.
+7. **Návrh e-mailu klientovi** — ulož ho i zvlášť jako `email.md` ve výstupní složce. Pravidla:
+   - **Adresát je klient, ne poradce.** Piš česky, s vykáním, srozumitelně a věcně, bez interních kódů, štítků v hranatých závorkách a odborných zkratek. FIFO, hodnotový test, ISIN ani „mantinel“ nepoužívej. Když je pojem potřeba, vysvětli ho v téže větě obyčejnými slovy (např. „limit 100 000 Kč za rok, do kterého jsou prodeje cenných papírů od daně osvobozené“).
+   - **Píše poradce za sebe, v 1. osobě jednotného čísla** („prošel jsem“, „doporučuji“, „bych investoval“), ne „my“ za firmu (potvrzeno zadavatelem). Výjimkou jsou názvy produktů jako „Portfolio od Portu“.
+   - **Jen doporučení, žádná vata** (potvrzeno zadavatelem). Nepiš sekce typu „co od vás potřebujeme“, shrnutí zjištění ani výčet toho, co zůstává beze změny. Výzvy jsou jen dvě: věta za přesuny (bod 4) a případná otázka u rozinvestování (bod 5). Věta o tom, co neměnit, patří do e-mailu jen tehdy, když je sama doporučením (např. „do Zlatého přístavu bych už další peníze neposílal“).
+   - **Struktura:**
+     1. předmět;
+     2. `Dobrý den, [oslovení],` (tvar oslovení doplní poradce);
+     3. jedna úvodní věta;
+     4. **Zjednodušení portfolií**: u každého kroku co, odkud, kam, orientační částka v Kč a jestli dojde k prodeji. Pak v 2–3 větách, co to způsobí: že se klient zbaví většiny duplicit (kolik zdvojení zmizí) a daň („žádná daň nevznikne“, nebo jednou větou orientační daň v Kč). Pak:
+       - **změna vah v cílových portfoliích:** napiš, že se váhy instrumentů v cílovém portfoliu změní, ale že bys v tom zatím neviděl problém. U každého cílového portfolia uveď konkrétní změnu podílu (z kolika na kolik %, spočítej ji z hodnot) a důvod, proč nevadí. Např. ETF je diverzifikovanější než jednotlivé tituly, nebo portfolio zůstane rozložené. Změnu nezlehčuj: když se podíl instrumentu zhruba zdvojnásobí, napiš to;
+       - pak větu: „Pokud budete souhlasit, přesuny provedu. Pak se můžeme pobavit o případné úpravě vah nebo o dalších přesunech.“;
+       - **nové peníze:** doporuč, aby nové peníze směřovaly jen do Portfolií od Portu a do realitního fondu, ne do tematických portfolií, kvůli lepší diverzifikaci (potvrzeno zadavatelem). Navaž na to i případnou koncentraci (např. zlato).
+
+       Volitelnou variantu uveď jen tehdy, když ji poradce chce;
+     5. **Rozinvestování volných peněz**, jen když ho zadání obsahuje (např. „rozinvestování 8 milionů Kč“). Jedna podkapitola na každou část s částkou v nadpisu („Realitní fond – 2 660 000 Kč“). Texty a argumenty od zadavatele převezmi a jen je převeď do 1. osoby a krátkých vět, nic si nedomýšlej. Odkaz na graf, který zadavatel nedodal, nech jako placeholder `[graf výkonnosti]`. **Pravidelné vklady přepočítej:** počet vkladů a částku jednoho vkladu (např. 4 měsíce týdně = 16 vkladů, 2 660 000 / 16 = 166 250 Kč). Otázku na další krok (např. zda sestavit rizikovější portfolio) polož přímo v příslušné podkapitole a uveď u ní rizika, která zadavatel jmenuje;
+     6. podpis `[Jméno poradce]`, `[Kontakt]`;
+     7. jedna řádka na konci: „Historické výnosy nejsou zárukou budoucích výnosů a cílový výnos není zaručený.“, pokud e-mail uvádí výnosy nebo cílové výnosy.
+   - **Délka:** část o zjednodušení portfolií do cca 150 slov. Celý e-mail co nejkratší, krátké odstavce a odrážky.
+   - **Prázdné rozpracované portfolio** (např. Portfolio od Portu s 0 Kč) nenavrhuj ke smazání. Může být připravené pro nové peníze. Pokud nevíš, k čemu je, zeptej se zadavatele.
+   - **Čísla** ber z výpisu skriptu a zaokrouhli je na celé Kč nebo tisíce („zhruba 453 tisíc Kč“). Orientační daň vždy označ jako orientační.
+   - **Compliance:**
+     - žádné sliby výnosu ani předpovědi trhu;
+     - návrhy zdůvodňuj přehledností a duplicitami;
+     - **daně v e-mailu jen stručně a věcně** (potvrzeno zadavatelem: podrobné daňové tabulky by klienta vystrašily). U kroku bez prodeje stačí „žádná daň nevznikne“. U kroku s prodejem jednou větou napiš, že dojde k prodeji, a uveď orientační daň v Kč. Nepiš limity, testy, úhrny ani paragrafy. Když je v e-mailu nějaká daň, připoj větu, že jde o orientační odhad a nejde o daňové poradenství;
+     - neuváděj nic, co je v sekci K ověření jako nepotvrzené pravidlo Portu. Takový krok buď vynech, nebo napiš, že ho poradce ještě ověří.
+
+Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (např. `1 387 318.00 Kč`), procenta na 1 desetinné místo.
+
+# 8. SEBEKONTROLA PŘED ODEVZDÁNÍM
+
+- [ ] Načetl jsem všechny printscreeny a žádnou složku jsem nezapsal dvakrát.
+- [ ] Watchlist není započítaný jako držená pozice.
+- [ ] Složky z Detailu nejsou podruhé v řádku Celkem.
+- [ ] Kurz je z ČNB (nebo je výslovně uvedeno, odkud je), s datem lístku.
+- [ ] Nic není odhadnuté — co není vidět, je „neuvedeno“ a je v sekci K ověření.
+- [ ] Součet procent v Přehledu je 100.0 %; kontrola složek vs. portfolio nehlásí nesmysl (nad 100 % nebo pod cca 90 %).
+- [ ] Žádný návrh se nedotýká mantinelů, ale mantinely jsou v celku a v procentech.
+- [ ] Každý návrh má důvod, štítek podle kap. 6a a počet transakcí. Návrhy bez transakce a přesuny mají přednost před prodeji.
+- [ ] U každého přesunu bez prodeje jsem podle screenů ověřil, že cílové portfolio daný instrument už obsahuje. Jinak je položka vedená jako prodej.
+- [ ] Prodeje posuzuji podle orientační daně navíc (zisky a ztráty započtené za celý rok), ne podle výše zdanitelného příjmu. Zisk ze screenu je označený jako orientační.
+- [ ] Osvobození je počítané po instrumentech napříč portfolii (FIFO). Prodeje téhož instrumentu jsou sečtené, ne počítané každý zvlášť.
+- [ ] U prodejů jsou vyznačené vedlejší účinky (spotřebované osvobozené kusy, nový časový test po zpětném nákupu).
+- [ ] Hodnotový test počítám z hrubého úhrnu všech prodejů v roce **včetně časově osvobozených** a teprve potom časový test. Při nesplnění je zdanitelná celá část bez časového testu.
+- [ ] Daňové shrnutí ukazuje úhrn, výsledek hodnotového testu, zdanitelný příjem a povinnost podat přiznání. Výhrada k neznámým dalším prodejům v roce je uvedená. Chybí-li daňový přehled, je to u každého prodeje napsané.
+- [ ] Žádné pravidlo Portu ani daňová mechanika není podaná jako fakt, pokud není ze screenu, z kap. 6b–6c nebo potvrzená zadavatelem.
+- [ ] Čísla v textu odpovídají výpisu skriptu.
+- [ ] Každý poplatek, výkonnost a složení cizího fondu mám od poskytovatele z oficiální stránky nebo dokumentu (KID, factsheet, stránka správce), žádné číslo ze srovnávače. U nákladů jsem porovnal údaj správce s údajem na stránce, kterou klient vidí.
+- [ ] Excel je čistě pro klienta: žádné interní poznámky (čísla screenů, ISIN, lístek ČNB, „mantinel“), žádná hotovost ani měnové zajištění v Detailu, zvýrazněné jsou jen překryvy.
+- [ ] V revizi, v Excelu ani v e-mailu nejsou interní kódy návrhů (N1, N2-B…). Kroky jsou pojmenované slovy a všude stejně.
+- [ ] E-mail klientovi je srozumitelný bez odborných pojmů. U každého kroku říká co, odkud, kam a zda dojde k prodeji, a pak co to celé způsobí (přehlednost, složení, daně).
+
+## Kontrola před odesláním revize DPS (projdi bod po bodu proti hotovému textu a PDF)
+
+1. **Stavba e-mailu:** úvodní věta → čísla a vysvětlení → „Moje doporučení“ s kroky až na konci → závěrečná věta. Verdikt nikde dřív.
+2. **Fakta o klientovi:** co je z výpisu a co jen z nabídky nebo předpoklad (hlavně skutečný měsíční příspěvek, podpis smlouvy, příspěvek zaměstnavatele). Předpoklad nesmí znít jako fakt a zadavateli ho vyjmenuj.
+3. **Čísla:** každé číslo v e-mailu dohledatelné v PDF, skriptu nebo dokumentu poskytovatele; stejné období výnosů u obou produktů.
+4. **Zakázané:** srovnání s propadem 2022 a doptávací dotaz na konci v e-mailu, neschválené změny zákona jako hotové, superlativy, podmínka místo konkrétního horizontu.
+5. **PDF:** zobrazené a přečtené, bez jména a data narození, popisky odpovídají e-mailu.
+6. **Odevzdání:** verdikt zadavateli, PDF přes SendUserFile, celý e-mail v chatu.

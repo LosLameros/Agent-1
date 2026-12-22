@@ -562,3 +562,20 @@ Hodnoty v CZK piš s mezerou jako oddělovačem tisíců a desetinnou tečkou (n
    - Co poslal klient (i jako printscreen), piš jako fakt o jeho nastavení („Spoření máte nastavené…“), ne „podle zaslané nabídky“. Nejistoty (co klient skutečně platí apod.) řekni jen zadavateli.
    - Nikdy nepiš „Minulé výnosy nezaručují budoucí“ ani podobné poučky.
    - Závěrečné doporučení piš souvislým textem v 1. osobě („bych…“), jaké kroky bys udělal. Žádný číslovaný seznam v infinitivech.
+
+### Schválený vzor revize DPS (zadavatel 22. 12. 2026: „přesně takhle si představuju revize“)
+
+Drž tuto stavbu, pořadí i tón. Čísla vždy spočítej znovu pro konkrétního klienta.
+
+**E-mail** (předmět: „Revize penzijního spoření a nastavení DIPu“):
+1. Úvodní věta („děkuji za zaslané info a podklady…“).
+2. **Do čeho penzijní společnost investuje:** jedna věta o současném nastavení, tabulka fondů (akcie, dluhopisy, peněžní trh, průměrný výnos po poplatcích, celkové náklady), jedna věta, co v nich hlavně je.
+3. **Proč přepnout na Dynamický fond:** horizont konkrétně, rozdíl v Kč, změna zdarma, před výběrem riziko snižovat. Když totéž doporučila i banka, zmiň to.
+4. **Proč neposílat do penzijního spoření víc než 1 700 Kč.**
+5. **Proč k tomu DIP:** tři odrážky (odpočet s úsporou v Kč, poplatek, podmínky výběru a zda je klient stihne).
+6. **Co vychází nejlépe:** tabulka tří variant, věta o nižší částce a o předpokladech, „Podrobná modelace viz příloha“.
+7. **Proč spoření nerušit.**
+8. **Moje doporučení:** souvislý odstavec v 1. osobě („bych…“).
+9. Závěrečná věta a „S pozdravem“.
+
+**Odevzdání zadavateli:** verdikt, co chybí v podkladech a jaké předpoklady jsi udělal, PDF s nejlepší variantou, celý e-mail v chatu a `email.html`.

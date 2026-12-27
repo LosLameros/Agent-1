@@ -92,3 +92,9 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 - Vinohradská: plánek s chodbičkou do pokoje přes kuchyň a zlepšení dispozice (nedodáno).
 - Alternativy probrané: menší byty na severu Čech (hrubě cca 5–6 %, víc rizika), garáže, chalupa, komerce. Hlavní směr zůstává Praha.
 - Projekt Bubny (Penta): rezervovat zatím nelze, stavba nejdřív kolem 2029.
+
+### Dotované hypotéky u developerů (ověřeno 27. 12. 2026)
+
+- **Central Group** „Dotovaná hypotéka 2,99 %“ ([podmínky](https://www.central-group.cz/page/dotovana-hypoteka-bonus)): dokončené byty (a s dokončením do 28. 2. 2027), smlouva do 31. 1. 2027, 20 % vlastních / 80 % úvěr na 30 let, fixace 2 roky u určené banky, dotace počítá sazbu nejvýš do 6 %; nelze kombinovat s bonusem na vybavení. Seznam bytů: `GET https://www.central-group.cz/api/apartment/search?timeId=304&langId=1&limit=200&offset=0` (675 bytů). **Nic nevyhovuje:** 3+1 nestaví, nejlevnější 4+kk v Praze 1–8 stál 17,5 mil.
+- **Trigema** ([ceník](https://www.trigema.cz/cenik-bytu)): 4+kk jen Lihovar za 35,8 mil. a jeden „na dotaz“ (132 m²). **Nic nevyhovuje.**
+- Ostatní developeři s dotací neprověřeni (Sreality novostavby do 14 mil. prošly 26. 12. bez výsledku).

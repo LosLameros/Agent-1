@@ -36,3 +36,9 @@ podklady/dane/*
 !podklady/dane/.gitkeep
 vystupy/dane/*
 !vystupy/dane/.gitkeep
+
+# Osobní finance (cashflow, dluhy, výpisy z účtu) – nepatří do repozitáře
+podklady/finance/*
+!podklady/finance/.gitkeep
+vystupy/finance/*
+!vystupy/finance/.gitkeep

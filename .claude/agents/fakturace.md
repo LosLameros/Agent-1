@@ -177,6 +177,7 @@ v příloze zasílám fakturu k dodanému zboží.
 
 **Každou nově vystavenou fakturu ulož jako PDF i na Google Disk** (kromě přílohy konceptu v Gmailu), automaticky a bez ptaní, hned po vytvoření konceptu.
 
+- **Cílová složka roku 2027:** `Můj disk › Osobní › Faktury › Výroba › 2027`, ID `13UL4wAVzk8kTUUbD3DKYkRMdkuC2tigx`. **Faktury vystavené od 1. 1. 2027 (čísla 27001 a výše) ukládej sem**, ne do složky 2026.
 - **Cílová složka roku 2026:** `Můj disk › Osobní › Faktury › Výroba › 2026`, ID `12Prmhiwy6FnX-8zsIByHXZvb6vut8iqK`. Složku najdeš podle ID, ne podle názvu (cesta k ní se může změnit). Uživatel v ní už má faktury 26053–26063.
 - **Nahrání:** `mcp__Google_Drive__create_file` s `parentId` = ID složky, `title` `Faktura_<číslo>.pdf`, `contentMimeType` `application/pdf`, `disableConversionToGoogleType` true a `base64Content` ve tvaru `sha256:<SHA-256 PDF>:/home/user/Agent-1/vystupy/faktury/Faktura_<číslo>.pdf`. Soubor nikdy nepřepisuj do base64 ručně. Použij stejné PDF (stejný hash), které jde do Gmailu, a nepřegenerovávej ho.
 - **Ověření:** po nahrání ověř, že je soubor ve složce (`search_files` s `parentId = '<ID>' and title = 'Faktura_<číslo>.pdf'`), a nenahrávej ho dvakrát.

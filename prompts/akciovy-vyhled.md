@@ -1,15 +1,18 @@
 # Akciový výhled na příští rok bez otázek
 
-Souhrnný výhled na trhy pro médium, které neposlalo otázky. Postup zadal autor 28. 12. 2026 poté, co odmítl čtyři verze psané od nuly. **Výhled se nepíše znovu. Vychází z posledního výhledu, který autor schválil.**
+Souhrnný výhled na trhy pro médium, které neposlalo otázky. Postup zadal autor 28. 12. 2026. Odmítl texty psané od nuly bez vazby na jeho názory i zkrácenou kopii výhledu pro Hospodářské noviny, protože **jiné médium nesmí poznat, že dostalo stejný text**.
 
 ## Postup
 
-1. **Převezmi celý poslední schválený výhled** (teď verze pro Hospodářské noviny, `examples/komentare/2026-12-vyhled-2027.md`; když existuje novější znění v Google Dokumentu autora, platí to). Témata, názory i autorovy věty zůstávají. Vlastní stavbu, teze ani „lepší“ formulace nevymýšlej.
-2. **Aktualizuj ho.** Každé číslo ověř k dnešku a doplň, co se od vydání stalo a mění to výhled (rozhodnutí centrálních bank, výprodej, obchodní pravidla, ropa a geopolitika, politika v Česku). Ověř i to, jestli teze ještě platí. Vzor: americké banky od léta výrazně klesly, takže věta „banky vydělávají na sazbách“ potřebovala dodatek.
-3. **Zkrať na polovinu.** Nejdřív vypadnou výsledky, ceny a kauzy jednotlivých firem, potom opakování a podrobnosti. Zůstanou témata a názory.
-4. **Odstraň stopy rozhovoru.** Žádné otázky, nadpisy ani body. Odstavce spoj tak, aby další navazoval na konec předchozího.
-5. **Přečti text nahlas očima čtenáře.** Musí znít jako autor, ne jako umělá inteligence: žádné úderné poučky na konci odstavců, žádné symetrické dvojice a trojice, žádná vata.
-6. Korektura podle `prompts/korektor.md`.
+1. **Z posledního schváleného výhledu převezmi názory, ne věty.** Zdroj je `examples/komentare/2026-12-vyhled-2027.md`, případně novější znění v Google Dokumentu autora. Nový text nesmí tvrdit opak, pokud se nezměnila fakta.
+2. **Zjisti, co se od něj změnilo.** Události i posun samotných výhledů: sazby v projekcích centrálních bank, cíle bank pro S&P 500, očekávané zisky a ocenění, odhady inflace a ropy, termíny. U každého si zapiš hodnotu dřív a teď se zdrojem.
+3. **Tahle změna je osa textu.** Začni tím, co se na trhu za poslední měsíc stalo, a u každého tématu řekni, jak se výhled posunul a co z toho plyne. Pořadí témat, úvod, závěr i příklady musí být jiné než v předchozím výhledu.
+4. **Teze, které přestaly platit, oprav.** Příklad z prosince 2026: banky byly v HN mezi favority, jejich akcie pak spadly kvůli úvěrům na datová centra.
+5. **Délka nejvýš polovina** původního výhledu. Žádné otázky, nadpisy ani body, odstavce na sebe navazují.
+6. **Přečti text očima čtenáře.** Musí znít jako autor, ne jako umělá inteligence: žádné poučky na konci odstavců, žádné symetrické dvojice a trojice, žádná vata.
+7. Korektura podle `prompts/korektor.md`.
+
+Vzor: `vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md` (zatím bez potvrzení autora).
 
 ## Výslovné pokyny autora
 
@@ -22,3 +25,5 @@ Souhrnný výhled na trhy pro médium, které neposlalo otázky. Postup zadal au
 ## Kontrola
 
 `grep -niE "podle mě|podle mého|dle mého|myslím|mi přij" <soubor>` nesmí nic najít.
+
+Shoda s předchozím výhledem: spočítej podíl slov, která leží ve čtveřicích slov společných oběma textům. Má být do 5 % (kopie z 28. 12. měla 51 %, přepsaná verze 0,9 %).

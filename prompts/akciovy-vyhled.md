@@ -8,7 +8,7 @@ Souhrnný výhled na trhy pro médium, které neposlalo otázky. Postup zadal au
 2. **Zjisti, co se od něj změnilo.** Události i posun samotných výhledů: sazby v projekcích centrálních bank, cíle bank pro S&P 500, očekávané zisky a ocenění, odhady inflace a ropy, termíny. U každého si zapiš hodnotu dřív a teď se zdrojem.
 3. **Tahle změna je osa textu.** Začni tím, co se na trhu za poslední měsíc stalo, a u každého tématu řekni, jak se výhled posunul a co z toho plyne. Pořadí témat, úvod, závěr i příklady musí být jiné než v předchozím výhledu.
 4. **Teze, které přestaly platit, oprav.** Příklad z prosince 2026: banky byly v HN mezi favority, jejich akcie pak spadly kvůli úvěrům na datová centra.
-5. **Délka nejvýš polovina** původního výhledu. Žádné otázky, nadpisy ani body, odstavce na sebe navazují.
+5. **Délka nejvýš polovina** původního výhledu a vždy nejvýš 1,5 strany A4 (asi 700 slov). Žádné otázky, nadpisy ani body, odstavce na sebe navazují.
 6. **Přečti text očima čtenáře.** Musí znít jako autor, ne jako umělá inteligence: žádné poučky na konci odstavců, žádné symetrické dvojice a trojice, žádná vata.
 7. Korektura podle `prompts/korektor.md`.
 
@@ -19,7 +19,7 @@ Vzor: `vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md` (zatím bez pot
 Autor odmítl i přehled „tahle banka říká tohle, tahle tohle“. Výhled je **jeho osobní názor**.
 
 - Kostrou jsou autorovy názory z posledního schváleného výhledu. Výhledy velkých bank a médií slouží jen jako podklad: ověřit fakta, najít téma, které v textu chybí (recese, regiony, drahé „bezpečné“ sektory, dluhopisy), a zkontrolovat, že autor neříká něco překonaného.
-- **V textu nejsou názvy bank ani „analytici čekají“.** Každá myšlenka má podobu autorova postoje: „čekám“, „líbí se mi“, „pozor bych si dal“, „nehrnul bych se“.
+- **V textu nejsou názvy bank ani „analytici čekají“.** Každá myšlenka má podobu autorova postoje: „čekám“, „opatrnější bych byl“, „pozor bych si dal“. **Žádné tipy** (co se líbí, co koupit, do čeho se nehrnout); vzory z 28. 12. je ještě obsahují, nepřebírej je.
 - **Žádné cílové hodnoty indexů ani bodové prognózy.** Stačí směr a síla („spíš jednociferný růst“). Čísla jen u toho, co se už stalo, a málo.
 - Originální výrok nebo výpočet konkrétního člověka nevydávej za autorův. Buď ho vynech, nebo napiš obecně známou podstatu vlastními slovy.
 - Názory, které autor dosud nikde neřekl, mu v chatu vypiš, aby je potvrdil. Do textu poznámky nepatří.

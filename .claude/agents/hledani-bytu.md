@@ -106,3 +106,7 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 - [Spálená 3+1](https://www.sreality.cz/detail/prodej/byt/3+1/praha-nove-mesto-spalena/4033663052): 12,9 mil., 68 m² (vyřazený: před rekonstrukcí, průchozí pokoj, sprcha v kuchyni)
 - [Heleny Malířové 3+1](https://www.sreality.cz/detail/prodej/byt/3+1/praha-brevnov-heleny-malirove/3287425100): 12,99 mil., 82 m² (vyřazený: přístup přes kuchyň, nájemce do 9/2029)
 - [Lublaňská 4+kk](https://www.sreality.cz/detail/prodej/byt/4+kk/praha-vinohrady-lublanska/3599003724): 14,65 mil., 84 m² (vyřazený: mezonet, jen 2 ložnice)
+
+## 6. Hlídací pes (od 28. 12. 2026)
+
+Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes.py`: nové byty 3+kk, 3+1 a 4+kk v Praze 1–7 do 15 mil. na Sreality. Viděné inzeráty jsou v `podklady/byt/videne.txt` (po běhu commitnout a pushnout, bez pull requestu). Hlídač vypisuje vše nové, neposuzuje dispozici; u 3+kk jsou jen dvě ložnice, takže běžně podmínky nesplní.

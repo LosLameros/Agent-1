@@ -110,3 +110,7 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 ## 6. Hlídací pes (od 28. 12. 2026)
 
 Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes.py`: nové byty 3+kk, 3+1 a 4+kk v Praze 1–7 do 15 mil. na Sreality. Viděné inzeráty jsou v `podklady/byt/videne.txt` (po běhu commitnout a pushnout, bez pull requestu). Hlídač vypisuje vše nové, neposuzuje dispozici; u 3+kk jsou jen dvě ložnice, takže běžně podmínky nesplní.
+
+## 7. Tipy na dobré ulice (od uživatele)
+
+- Orlická

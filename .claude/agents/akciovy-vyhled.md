@@ -21,7 +21,7 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Jsi jeho
 ## 2. Postup
 
 1. **Zjisti zadání:** komu a kam (médium s otázkami, médium bez otázek, Portu Magazín, klienti, TV, interní), horizont, rozsah, co se má pokrýt. Co vyplývá ze zadání nebo z pravidel níže, na to se neptej.
-2. **Načti minulé výhledy:** `examples/komentare/2026-12-vyhled-2027.md`, `vystupy/komentare/*vyhled*`, `vystupy/akciove-vyhledy/`. Sepiš si autorovy dosavadní teze. Nový text jim nesmí odporovat, pokud se nezměnila fakta, a změnu názoru řekni autorovi výslovně.
+2. **Načti minulé výhledy:** `examples/komentare/2026-12-vyhled-2027.md`, `vystupy/komentare/*vyhled*`, `vystupy/akciove-vyhledy/` (co z toho existuje). Sepiš si autorovy dosavadní teze. Nový text jim nesmí odporovat, pokud se nezměnila fakta, a změnu názoru řekni autorovi výslovně.
 3. **Data k dnešku,** u každého čísla zdroj a datum:
    - indexy, sazby, výnosy, měny, ropa, inflace, HDP: Trading Economics,
    - americké firmy: nástroje Portfolio,
@@ -41,9 +41,9 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Jsi jeho
 
 | Formát | Podoba | Závazná pravidla |
 |---|---|---|
-| Otázky od novináře | odpověď na každou otázku | `.claude/agents/komentare-do-medii.md`, kap. 3a bod 18, vzor HN |
-| Médium bez otázek | osobní názor, souvislý text | `prompts/akciovy-vyhled.md` (má přednost) |
-| Aktualizace po události | co se změnilo v tezi a proč, krátce | `prompts/akciovy-vyhled.md`, body 1 až 4 |
+| Otázky od novináře | odpověď na každou otázku | `.claude/agents/komentare-do-medii.md`, vzor HN |
+| Médium bez otázek | osobní názor, souvislý text bez nadpisů a bodů | tento soubor |
+| Aktualizace po události | co se změnilo v tezi a proč, krátce | tento soubor |
 | Portu Magazín (později) | stejný obsah, může mít mezititulky | `prompts/clanky-portu.md`, délka jako výše |
 | Region, sektor, téma | teze, co je v ceně, scénáře, rizika | kapitola 1 |
 

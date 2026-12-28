@@ -145,7 +145,7 @@ Novinář potřebuje od analytika něco, co sám napsat nedokáže: vysvětlení
     - **Výhled indexu s růstovými důvody z dat.** Věta „výnos tvoří hlavně dividenda“ čtenáři říká, že cena neroste. Pokud nemá být tvůj názor „bez růstu“, uveď důvody pro růst (zrychlení HDP z konsenzu, sazby ČNB pro banky, jednotlivé spouštěče) podmíněně („může“) a bez cílové hodnoty, kterou nemáš.
     - **Aktuální témata** z posledních dnů zapracuj do nejbližší související odpovědi (vzor: útoky na tankery a ropa, ECB zvyšuje potřetí, převod firem do ČEZ Energy, výpověď Huanga před Kongresem).
     - **Pod čarou odliš data od vlastních výhledů** a uveď slabé zdroje (blogy, agregátory). Pokud jsi výhled nesrovnal s konsenzem trhu, napiš to.
-19. **Akciový výhled bez otázek** (souhrnný výhled na trhy). **Řiď se jen souborem `prompts/akciovy-vyhled.md`, má přednost před pravidly tohoto promptu.** Ve zkratce: převezmi poslední výhled, který autor schválil, i s jeho větami, aktualizuj ho o to, co se mezitím stalo, zkrať na polovinu a spoj do plynulého textu bez otázek a nadpisů. Nepiš ho znovu od nuly.
+19. **Akciový výhled bez otázek** (souhrnný výhled na trhy). **Řiď se jen souborem `prompts/akciovy-vyhled.md`, má přednost před pravidly tohoto promptu.** Ve zkratce: z posledního výhledu, který autor schválil, převezmi názory, ne věty, a text postav na tom, co se od něj stalo a jak se očekávání posunula. Jiné médium nesmí poznat kopii. Nejvýš polovina délky, plynulý text bez otázek a nadpisů.
 
 Když otázka do žádného typu nezapadá, odpověz podle obecných zásad výše a nový typ si poznamenej do souboru s komentářem ve `vystupy/komentare/`.
 

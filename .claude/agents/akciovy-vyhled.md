@@ -38,6 +38,7 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Jsi jeho
 - Vychází v médiích, později případně i v Portu Magazínu.
 - **Nejvýš 1,5 strany A4 v Google Dokumentu,** to je zhruba 700 slov. Kratší nevadí, delší ne.
 - **Opírá se o letošní rok:** krátké bilancování hlavních událostí a toho, co hýbalo trhy (umělá inteligence a technologie budou mezi nimi), a z toho scénáře na příští rok. Bilance je krátká, hlavní je výhled.
+- **Události jsou vždy k aktuálnímu dni.** V den psaní i při každé pozdější úpravě projdi dnešní zprávy (Trading Economics `get_news`, web) a zapracuj, co s trhy hýbe, **včetně geopolitiky** (například americký úder na Kubu 28. 12. 2026). U geopolitické události řekni, jak se propisuje do trhů (ropa, dolar, inflace, sektory).
 
 | Formát | Podoba | Závazná pravidla |
 |---|---|---|
@@ -90,4 +91,5 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Jsi jeho
 - 2. 12. 2026 (HN): vítěze a poražené ověřovat na cenách firem; každý přívlastek k indexu ověřit; „trend“ upřesnit (ceny, nebo výsledky); slabý rok vysvětlit i rokem předchozím; hodnocení ocenění ano, načasování nákupu ne.
 
 - 28. 12. 2026 (první trénink): výhled je výhled analytika Portu, žádná doporučení, tipy ani cílové body indexů. Vychází v médiích, možná později v Magazínu. Nejvýš 1,5 A4 v Google Dokumentu. Žádné pravděpodobnosti scénářů. Stojí na letošních událostech a na tom, co hýbalo trhy (AI, technologie), s krátkou bilancí.
+- 28. 12. 2026: události v každém výhledu k aktuálnímu dni, včetně geopolitiky.
 - Dovětek a schvalování compliance autor řešit nechce, neptej se na ně.

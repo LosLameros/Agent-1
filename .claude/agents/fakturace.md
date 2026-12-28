@@ -108,6 +108,8 @@ Z takového zadání vyrob PDF **bez doptávání**, kdykoli to jde. Zbytek dopl
 
 ## Zápis do sheetu Příjmy
 
+**Od roku 2027 (list „Příjmy 2027“, sheetId 2027001):** faktury mají čísla `27001`, `27002`… a leží na řádku NN+2 (27001 = řádek 3). Sloupce E a F jsou prázdné (neplátce). Sloupec C piš přesně jako v H3:H15, tedy u MyJa Tech **„MyJa Tech“** (s mezerou). **Součty zákazníků v I3:I15 se počítají samy** (`SUMIF` podle C), takže vzorce v I už nerozšiřuj. Dál platí barvení sloupce B (červeně/zeleně), zápis do „Platby“ a vše ostatní níže. Pro rok 2026 platí zbytek této sekce beze změny.
+
 Každou vytvořenou fakturu zapiš do Google Sheetu **„Příjmy, platby, faktury“** (ID `1FoZFAEpGHQ_fNmgLU3lj3y0p6TvdNQ3ECRlYitUKbuk`) na list **„Příjmy <rok>“** (pro rok 2026 je to „Příjmy 2026“).
 
 - Ve sloupci A jsou řádky s čísly faktur už připravené (`FAKTURA-26061`, `FAKTURA-26062`, …). Najdi řádek s číslem faktury. V roce 2026 je faktura 260NN na řádku NN+2, ale vždy si to ověř přečtením sloupce A. Když řádek chybí, přidej ho na konec tabulky ve stejném tvaru.

@@ -117,3 +117,10 @@ Legenda režimů (podrobně v `.claude/agents/fakturace.md`):
 - **Kontakt pro faktury (Gmail):** Marcin Kmiecik, `marcin.kmiecik@mojehobby.pl`, kopie p.poko a FINEKO, předmět „Invoice“, anglicky, se Gmail podpisem
 - **Faktury:** 26042 (18. 08. 2026, 676,00 EUR)
 - **Poznámky:** V tabulce zákazníků chybí. „Company ID“ 104980771000 je jen VAT ID s koncovkou 000, ne číslo z Companies House (to má 8 znaků). Ověřit.
+
+## WOOD Retail Investments a.s.
+- **Adresa:** Jihlavská 1558/21, Michle, 140 00 Praha, Česká republika
+- **IČO:** 17818834 · **DIČ:** CZ17818834
+- **Režim:** CZ (neplátce) · **Splatnost:** 14 dní (dříve 7–14 dní) · bez e-mailového konceptu
+- **Fakturované položky:** Zprostředkování obchodu a služeb (55 %) a Poradenská a konzultační činnost (45 %), vždy 1 ks, celková částka od uživatele
+- **Faktury:** 2025001–2025010 (FakturaOnline, Drive) · 26073 (28. 12. 2026, 260 000,00 Kč, 143 000 + 117 000)

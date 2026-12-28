@@ -1,0 +1,16 @@
+{
+  "cislo": "26073",
+  "rezim": "CZ",
+  "datum_vystaveni": "2026-12-28",
+  "splatnost_dni": 14,
+  "odberatel": {
+    "nazev": "WOOD Retail Investments a.s.",
+    "adresa": ["Jihlavská 1558/21, Michle", "14000 Praha", "Česká republika"],
+    "ico": "17818834",
+    "dic": "CZ17818834"
+  },
+  "polozky": [
+    {"pocet": 1, "jednotka": "ks", "popis": "Zprostředkování obchodu a služeb", "cena": "143000.00"},
+    {"pocet": 1, "jednotka": "ks", "popis": "Poradenská a konzultační činnost", "cena": "117000.00"}
+  ]
+}

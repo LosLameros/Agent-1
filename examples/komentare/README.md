@@ -19,6 +19,6 @@ Texty jsou uložené **doslova**. Slouží k tomu, aby agent poznal, na jaké ty
 | `2026-11-vysledky-apple-4q-fy26.md` | komentář k výsledkům, finální verze autora | Apple 4Q FY26: kratší věty, méně čárek, občasný burzovní výraz, riziko dotažené k dopadu na akcie |
 | `2026-11-vyprodej-trhu-vix.md` | sada otázek k výprodeji na trzích, schválená po úpravách | korekce S&P 500, odraz Nvidie v premarketu, index strachu VIX |
 | `2026-12-vyhled-2027.md` | **vzor pro výhled na příští rok** (sada 8 otázek, HN), schválený po autorových úpravách v Google Docs a mých opravách | výhled trhů, S&P 500, technologie a paměti, IPO OpenAI a indexy, dluhopisy, dolar, PX a ČEZ Energy; rozbor změn obou stran |
-| `../../vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md` | **vzor pro akciový výhled bez otázek** (zatím bez potvrzení autora) | globální akciové trhy v roce 2027: jednolitý text, žádné jednotlivé firmy, očekávané zisky podle regionů |
+| `../../vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md` | **vzor pro akciový výhled bez otázek** (zatím bez potvrzení autora) | výhled pro HN převzatý, aktualizovaný o prosincové události a zkrácený na polovinu, plynulý text bez otázek |
 
 Nové hotové komentáře ukládá agent do `vystupy/komentare/`. Když uživatel potvrdí, že text odešel do redakce v dané podobě, přesuň nebo zkopíruj jeho finální verzi sem, aby archiv vzorů rostl.

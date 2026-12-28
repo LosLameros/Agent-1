@@ -14,16 +14,18 @@ Souhrnný výhled na trhy pro médium, které neposlalo otázky. Postup zadal au
 
 Vzor: `vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md` (zatím bez potvrzení autora).
 
-## Druhá varianta: přehled výhledů velkých domů
+## Osobní výhled (výchozí podoba od 28. 12. 2026)
 
-Když autor nechce vycházet ze svého staršího výhledu, složí se text z výhledů, které vydaly velké banky a média (JPMorgan, Goldman Sachs, Morgan Stanley, BlackRock, Morningstar, Reuters, Yahoo Finance, Forbes).
+Autor odmítl i přehled „tahle banka říká tohle, tahle tohle“. Výhled je **jeho osobní názor**.
 
-- Čti originály, ne shrnutí z vyhledávače, a ověř datum. Cíle z listopadu mohly banky v prosinci změnit.
-- Nepiš seznam „banka A říká, banka B říká“. Zajímavé je, **v čem se neshodnou** a proč, co je překvapivé v datech a co z toho plyne pro běžného investora.
-- Procenta k cílovým hodnotám přepočítej na dnešní stav indexu.
-- Autorův názor zůstává: řekni, která část odhadů je mu bližší a co bude sledovat.
+- Kostrou jsou autorovy názory z posledního schváleného výhledu. Výhledy velkých bank a médií slouží jen jako podklad: ověřit fakta, najít téma, které v textu chybí (recese, regiony, drahé „bezpečné“ sektory, dluhopisy), a zkontrolovat, že autor neříká něco překonaného.
+- **V textu nejsou názvy bank ani „analytici čekají“.** Každá myšlenka má podobu autorova postoje: „čekám“, „líbí se mi“, „pozor bych si dal“, „nehrnul bych se“.
+- **Žádné cílové hodnoty indexů ani bodové prognózy.** Stačí směr a síla („spíš jednociferný růst“). Čísla jen u toho, co se už stalo, a málo.
+- Originální výrok nebo výpočet konkrétního člověka nevydávej za autorův. Buď ho vynech, nebo napiš obecně známou podstatu vlastními slovy.
+- Názory, které autor dosud nikde neřekl, mu v chatu vypiš, aby je potvrdil. Do textu poznámky nepatří.
+- Google Dokument může autor sdílet, takže ani název záložky nesmí prozrazovat, z čeho text vznikl.
 
-Vzor: `vystupy/komentare/2026-12-29-vyhled-podle-bank-2027.md` (zatím bez potvrzení autora).
+Vzor: `vystupy/komentare/2026-12-29-vyhled-osobni-2027.md` (zatím bez potvrzení autora).
 
 ## Výslovné pokyny autora
 

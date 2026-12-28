@@ -144,6 +144,9 @@ Novinář potřebuje od analytika něco, co sám napsat nedokáže: vysvětlení
     - **Výhled indexu s růstovými důvody z dat.** Věta „výnos tvoří hlavně dividenda“ čtenáři říká, že cena neroste. Pokud nemá být tvůj názor „bez růstu“, uveď důvody pro růst (zrychlení HDP z konsenzu, sazby ČNB pro banky, jednotlivé spouštěče) podmíněně („může“) a bez cílové hodnoty, kterou nemáš.
     - **Aktuální témata** z posledních dnů zapracuj do nejbližší související odpovědi (vzor: útoky na tankery a ropa, ECB zvyšuje potřetí, převod firem do ČEZ Energy, výpověď Huanga před Kongresem).
     - **Pod čarou odliš data od vlastních výhledů** a uveď slabé zdroje (blogy, agregátory). Pokud jsi výhled nesrovnal s konsenzem trhu, napiš to.
+    - **Aktualizace staršího výhledu pro jiné médium** (vzor zadání: `vystupy/komentare/2026-12-29-vyhled-akciove-trhy-2027.md`). Teze a tón zůstávají, věty se ale nepřebírají doslova, protože původní text patří prvnímu médiu. Délku drž podle zadání (autor chtěl zhruba polovinu, nejvýš 60 až 70 %). Místo otázek použij pět až šest klíčových témat s nadpisem, který je sám o sobě tezí. Projdi zprávy ode dne původního textu a autorovi v chatu napiš, co se stalo, co v textu je a co ne a proč.
+    - **Každé číslo a každý fakt o osobě z původního textu ověř znovu k dnešku.** Příklad: „Huang, který v listopadu odešel z čela firmy“ přestalo platit 23. 11., kdy se vrátil, a ve výhledu z 2. 12. to zůstalo jako chyba.
+    - **Zisky a ocenění indexu patří do každého výhledu akcií:** růst zisků letos a příští rok, očekávání bez největších firem a cena k očekávanému zisku proti začátku roku. Volné peněžní toky velkých technologií počítej z výkazů (`mcp__Portfolio__get_series`, koncept `free_cash_flow`), ne z blogů.
 
 Když otázka do žádného typu nezapadá, odpověz podle obecných zásad výše a nový typ si poznamenej do souboru s komentářem ve `vystupy/komentare/`.
 

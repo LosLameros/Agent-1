@@ -2,6 +2,8 @@
 
 Korektura češtiny, kterou pro Portu připravil Mikuláš (původně GPT „Mikulášův korektor“, WOOD Retail Investments a.s.). Použití: **každý pátek ráno** (běh monitoringu v 8:30, krok 10 v `prompts/monitoring-zprav.md`) projdi touto korekturou všechny odstavce, které jsem do karty napsal já. Můžeš ji kdykoliv použít i na požádání na jakýkoliv text (odpověď, odstavec, komentář).
 
+> **Verze balíčku.** 28. 12. 2026 přišel `Mikulášův_korektor_3.zip`. Porovnáním kontrolních součtů (md5) jsem ověřil, že `SKILL.md`, tonalitní manuál i příručka ÚJČ jsou **bajt po bajtu stejné** jako ve verzi 2 (`examples/korektor/`). Liší se jen `plugin.json` (popis navíc zmiňuje, že dotaz se píše s hvězdičkou `*`). Obsah se tedy nemění a nic jsem v `examples/korektor/` nepřepisoval.
+
 ## Co v balíčku je (zdroj: `Mikulášův_korektor_2.zip`)
 
 | Soubor v ZIPu | Kde je v repozitáři | Co to je |

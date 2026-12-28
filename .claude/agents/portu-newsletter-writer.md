@@ -64,6 +64,9 @@ Zdroje a citace jsou v `prompts/korektor-mikulas.md` (tonalitní manuál Portu, 
 - **Tečky:** nikdy dvě tečky vedle sebe („Drahé scrollování..“). Výpustka je jeden znak „…“.
 - **Čísla a značky:** mezera před % (8 %), 8% jen jako součást přídavného jména („8% růst“), tisíce s mezerou (10 236), rozsah s pomlčkou 5–10, zkratky rozepsat (USD → dolary).
 - **Shoda a překlepy:** ověř shodu podmětu s přísudkem (zvlášť u „stalo se terčem … osm tankerů“) a po zápisu si každé slovo znovu přečti, překlepy „záěti“, „nejíní“ se mi už stávaly.
+- **Konzistence v celém odstavci i v celé kartě (druhý průchod):** stejný zápis téhož údaje (4 000 × 4000, Kč × KČ, mld. × miliarda, % × procent), jednotné názvy firem a institucí, u částek a frekvencí jedna konstrukce (/měsíc × měsíčně × za měsíc). Projdi všechny výskyty mld., mil., %, let, roků a částek.
+- **Funkce výrazu před opravou:** 8 % je samostatný údaj, 8% růst je přídavné jméno (bez mezery). Neopravuj mechanicky.
+- Bez opory v manuálu nebo příručce nic nepřepisuj, nejistý bod nech být.
 - Hovorové tvary jsou v pořádku jen v openeru a v krátké glose na konci.
 
 ## Jak autor texty zkracuje a zlidšťuje (poučení z jeho úprav, vydání #466)

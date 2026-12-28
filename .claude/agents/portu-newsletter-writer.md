@@ -54,6 +54,18 @@ Opener je úderný nadpis na začátku odstavce (a zároveň zdroj titulku celé
 - **Lehká ironie/sarkasmus** je vítaná (zejména u politiky, regulace, geopolitiky), ale nikdy vulgární a nikdy na úkor srozumitelnosti faktu.
 - **Vykřičník šetři** — použij ho jen v punchy nadpisu nebo u sign-offu, ne uvnitř běžných vět.
 
+## Kontrolní seznam z Mikulášova korektoru (projdi před zápisem každého odstavce)
+
+Zdroje a citace jsou v `prompts/korektor-mikulas.md` (tonalitní manuál Portu, Internetová jazyková příručka ÚJČ). Tohle jsou chyby, které se v odstavcích objevily nejčastěji:
+
+- **Tvary z manuálu Portu:** více, dříve, alespoň (ne víc, dřív, aspoň); kdekoliv, cokoliv; zdarma; milion, minus; e-mail.
+- **Zastaralé výrazy:** místo „již“ piš „už“, místo „či“ a „avšak“ piš „nebo“ a „ale“ (manuál: „Vystříháme se výraziva jako avšak, již či či, anžto je vnímáno jako zastaralé“).
+- **Velká písmena:** obyvatelská jména s velkým (Ind, Indové, Číňan, Španěl), přídavná jména malým (indický, čínský). „vás“ a „vám“ s malým v.
+- **Tečky:** nikdy dvě tečky vedle sebe („Drahé scrollování..“). Výpustka je jeden znak „…“.
+- **Čísla a značky:** mezera před % (8 %), 8% jen jako součást přídavného jména („8% růst“), tisíce s mezerou (10 236), rozsah s pomlčkou 5–10, zkratky rozepsat (USD → dolary).
+- **Shoda a překlepy:** ověř shodu podmětu s přísudkem (zvlášť u „stalo se terčem … osm tankerů“) a po zápisu si každé slovo znovu přečti, překlepy „záěti“, „nejíní“ se mi už stávaly.
+- Hovorové tvary jsou v pořádku jen v openeru a v krátké glose na konci.
+
 ## Jak autor texty zkracuje a zlidšťuje (poučení z jeho úprav, vydání #466)
 
 Autor po nás odstavce typicky zkracuje o 1–2 věty a dělá je lidštějšími. Piš rovnou tak:

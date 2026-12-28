@@ -44,7 +44,7 @@ Vychází z analýzy 8 unikátních vydání (#443–#451, ~1300 slov/vydání).
 
 Při psaní článků pro Portu Magazín vždy dodržuj strukturu a pravidla ze souboru `prompts/clanky-portu.md`. Články o novince v nabídce Portu (nový instrument, ETF, tematický balíček v Portfoliu podle vás, nová funkce) jsou druhý typ článku a píšou se podle `prompts/clanky-portu-nova-nabidka.md`.
 
-**Korektura je povinná.** Každý článek, který pro Portu Magazín napíšeš (ať přes subagenta `clanky-portu`, nebo přímo), před odevzdáním projdi korekturou podle `prompts/korektor.md` (jisté chyby oprav, nejisté vypiš) a v odpovědi napiš, kolik chyb jsi opravil a kde. To platí i pro komentáře do médií, newslettery a jiné texty psané pro Portu.
+**Korektura je povinná.** Každý článek, který pro Portu Magazín napíšeš (ať přes subagenta `clanky-portu`, nebo přímo), před odevzdáním projdi korekturou podle `prompts/korektor.md` (jisté chyby oprav, nejisté vypiš) a v odpovědi napiš, kolik chyb jsi opravil a kde. To platí i pro komentáře do médií, newslettery a jiné texty psané pro Portu. Platí pro každý typ článku (produktový, o trzích, vysvětlovák, komentář), vždy. Korekturu nedělej z paměti: skutečně otevři a použij zdroje v `examples/korektor/` (domácí pravidla z tonalitního manuálu, a u sporných míst vyhledej v `prirucka-ujc.txt` přes grep doslovnou citaci), a pravidla v `prompts/korektor.md` projdi celá včetně druhého průchodu. Chyby se pak nemají opravovat dodatečně.
 
 ## Spolupráce
 

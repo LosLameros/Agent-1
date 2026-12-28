@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hlídací pes: nové byty 3+kk, 3+1 a 4+kk k prodeji v Praze 1–7 do 15 mil. Kč na Sreality.
+"""Hlídací pes: nové byty 3+kk, 3+1 a 4+kk k prodeji v Praze 1–8 do 15 mil. Kč na Sreality.
 
 python3 -I nastroje/hlidaci-pes.py          vypíše nové a zapamatuje je
 python3 -I nastroje/hlidaci-pes.py --start  jen zapamatuje vše, co je v nabídce teď
@@ -19,7 +19,7 @@ CENA_DO = 15_000_000
 API = (
     "https://www.sreality.cz/api/v1/estates/search?category_main_cb=1&category_type_cb=1"
     "&category_sub_cb=6,7,8&locality_country_id=112&locality_region_id=10"
-    "&locality_district_id=5001,5002,5003,5004,5005,5006,5007"
+    "&locality_district_id=5001,5002,5003,5004,5005,5006,5007,5008"
     f"&price_to={CENA_DO}&limit=100"
 )
 

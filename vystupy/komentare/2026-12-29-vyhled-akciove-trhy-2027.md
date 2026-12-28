@@ -1,51 +1,53 @@
-Rok 2026 ukázal, že akciím nestačí ani silné zisky, když zároveň rostou sazby. Firmám z indexu S&P 500 mají letos zisky vzrůst asi o třetinu, samotný index ale přidal jen zhruba 8 %. Drahá ropa totiž vrátila inflaci a donutila Fed znovu zvyšovat sazby. Investoři navíc přestali brát jako samozřejmost, že se obří investice do umělé inteligence vrátí. Akcie proto vstupují do nového roku vůči očekávaným ziskům levnější než před rokem. Sazby a návratnost investic do umělé inteligence rozhodnou i o tom, jaký bude rok 2027.
+V roce 2027 bude víc než kdy dřív záležet na návratnosti obřích investic do umělé inteligence. Že umělá inteligence firmám přináší tržby, už víme. Půjde ale o to, jestli investice přinesou požadované zisky a ospravedlní stále klesající volné peněžní toky, což jsou peníze, které firmám po všech investicích zbydou.
 
-U umělé inteligence končí období, kdy trh odměňoval samotné investice. Že přináší tržby, už víme, teď musí přinést i zisky, které utracené peníze ospravedlní. Největším technologickým firmám totiž po zaplacení investic zbývá čím dál méně hotovosti a stále více datových center se staví na dluh. Poptávka po AI přitom neslábne, takže investice porostou i příští rok, jen pomalejším tempem. S nimi zvolní i růst zisků celého odvětví. Trh proto bude víc rozlišovat, komu se investice vracejí a komu ne. Zkouškou budou také vstupy dalších velkých AI firem na burzu, které ukážou, kolik jsou investoři ochotní zaplatit za příslib budoucích zisků.
+Trh v posledních dvou měsících výrazněji ukázal, že samotná víra v umělou inteligenci už nestačí. Nasdaq-100 se v listopadu dostal 20 % pod říjnový rekord, a sotva se z toho začal zvedat, přišel další výprodej. V prosinci se zadrhlo financování velkého datového centra v USA, Fed ve stejném týdnu zvýšil sazby a index S&P 500 ztratil za necelé dva týdny skoro 7 %. Do Vánoc pokles smazal. Fundamenty firem se přitom nezhoršily a poptávka po AI neslábne, spíše naopak, takže růstový trend ve firemních výsledcích nekončí. Trh ale zůstane citlivý na náladu a podobné výkyvy se dají čekat i příští rok.
 
-Cenu takového příslibu určují sazby a ty ještě nejsou na vrcholu. Fed je letos zvýšil dvakrát, naposledy v prosinci na 4 až 4,25 %, a na příští rok naznačil další dvě zvýšení. Trh s nimi počítá už v prvních měsících roku, první pololetí proto bude pro akcie těžší. Ve druhém by měl tlak polevit. Barel ropy Brent stojí kolem 90 USD, skoro o polovinu víc než na začátku roku, v příštím roce se ale čeká přebytek ropy. Pokud díky němu zlevní, začne klesat i inflace a Fed bude moci se zvyšováním skončit.
+Druhou velkou změnou je návrat inflace a sazeb. Ropa Brent stojí 90 USD za barel, skoro o polovinu víc než na začátku roku, a americká inflace se drží na 3,7 %. Fed proto letos zvýšil sazby už dvakrát, naposledy 9. prosince na 4 až 4,25 %. Na příští rok teď naznačuje nejméně dvě další zvýšení, i když ještě v září nepočítal s žádným. Potřetí v tomto roce přidala i Evropská centrální banka. To mění pravidla hry. Když bezpečný americký státní dluhopis nese 5 %, akcie už nemohou zdražovat jen na optimismu a musí je táhnout zisky.
 
-Dokud ale desetiletý americký dluhopis nese 5 % ročně, nemají investoři důvod platit za zisky firem výrazně víc než dnes. Americké akcie tak musí táhnout hlavně zisky. U firem z S&P 500 čeká konsenzus analytiků jejich růst o 16 %, opatrnější odhady počítají s 11 %. Bez dvou největších tahounů z řad výrobců čipů by i konsenzus klesl na 9,5 %. Laťka je tedy vysoko a drží ji úzká skupina firem. Na příští rok proto čekám jednociferný růst indexu, podobný tomu letošnímu, a výkyvy, jako byl ten prosincový. S&P 500 tehdy za necelé dva týdny ztratil skoro 7 % a do Vánoc ztrátu dohnal.
+Na příští rok proto čekám spíš jednociferný růst indexu S&P 500, tedy podobné tempo jako letos, kdy je od začátku roku výš zhruba o 8 %. Mimořádné byly předchozí tři roky, kdy rostl v průměru o 21 % ročně. Zisky firem z indexu mají podle analytiků vzrůst o 16 %, bez dvou výrobců čipů, kteří k tomu přispějí nejvíc, by to ale bylo jen 9,5 %.
 
-Mimo Ameriku je obrázek pestřejší. Evropským firmám mají zisky vzrůst o 7 až 8 %, jejich akcie jsou ale levnější než americké a tolik nestojí na technologiích. Evropa navíc většinu ropy a plynu dováží, takže by jí zlevnění energií pomohlo nejvíc. Rozvíjející se trhy se vůči očekávaným ziskům obchodují nejlevněji za víc než 20 let a zisky tam mají vzrůst o víc než čtvrtinu. Většinu z toho však mají přinést korejští a tchajwanští výrobci čipů. Kdo si rozvíjející se trhy pořizuje kvůli rozložení rizika, kupuje s nimi zčásti stejnou sázku na umělou inteligenci jako v Americe.
+Technologické firmy tak zůstanou hlavním zdrojem zisků amerického trhu, trh je ale bude víc rozlišovat. Kdo do datových center ročně dává desítky miliard dolarů, musí ukázat, že se mu to vrací v tržbách. Kdo to doloží, může v roce 2027 dohánět. Výrobcům čipů do toho navíc vstupuje politika. Americký Kongres před Vánoci schválil přísnější pravidla pro vývoz čipů do Číny a obchodní příměří mezi oběma zeměmi platí jen do 10. července.
 
-Největším rizikem celého výhledu zůstává ropa. V Hormuzském průlivu pokračují útoky na tankery a delší výpadek dodávek by její cenu znovu zvedl. Centrální banky by pak musely sazby zvýšit víc, než trh čeká, a zdražil by i dluh, za který se stavějí datová centra. Obě slabá místa trhu by se tak ozvala najednou. Druhým rizikem je spor USA a Číny o čipy. Obchodní příměří platí jen do 10. července a Washington mezitím vývoz čipů dál zpřísňuje. Výhled má i příznivější variantu. Kdyby ropa zlevnila rychleji a Fed se zvyšováním skončil dřív, mohly by akcie letošní tempo překonat.
+Velkou zkouškou bude také vstup OpenAI na burzu, který by podle amerických médií mohl přijít už v první polovině roku. Zájem o akcie bude obrovský, rozhodovat ale bude cena. Letošní velké úpisy ukázaly, jak divoké to po nich bývá, a investoři budou chtít vidět, kdy firma začne vydělávat. Pro běžného investora to bude hodně kolísavá investice, která se hodí nanejvýš na malou část portfolia.
 
-V takovém roce se budou zvětšovat i rozdíly mezi sektory. Zajímavě vypadají obory, které z investic do umělé inteligence žijí, ale samy je neplatí, hlavně energetická infrastruktura a výroba pamětí. U pamětí se trh bojí, že po boomu přijde propad cen, poptávka ale zdaleka nekončí. Bankám a pojišťovnám pomáhají vyšší sazby. Opatrnější bych byl u ropných firem, které by s levnější ropou přišly o hlavní důvod letošního růstu.
+Zajímavější jsou firmy, které na investicích do umělé inteligence vydělávají, aniž by je samy musely platit. Datová centra potřebují obrovské množství elektřiny, a proto mohou těžit výrobci elektřiny, provozovatelé sítí a výrobci zařízení pro ně. Patří sem i výrobci pamětí, bez kterých se žádný AI server neobejde. Trh se bojí, že po letošním boomu přijde propad cen, a jejich akcie proto oceňuje velmi nízko. Poptávka po pamětech ale ani zdaleka nekončí. Vyšší sazby by měly dál pomáhat výnosům bank a pojišťoven, i když akcie velkých amerických bank od léta výrazně klesly. Opatrnější bych byl u ropných firem. Pokud ropa zlevní, přijdou o hlavní důvod letošního růstu.
 
-Českému investorovi výsledek ovlivní ještě koruna. Dolar letos posílil zhruba o 12 %, takže americké akcie bez zajištění vynesly v korunách kolem 21 %, a to se opakovat nemusí. Dokud Fed sazby zvyšuje, zůstane dolar nejspíš silný, potom ale může svůj náskok ztrácet. I proto dává jako doplněk globálního portfolia smysl pražská burza, která kurzové riziko omezuje. Po loňském růstu o 53 % si letos dala přestávku. Pomoci jí může zrychlení české ekonomiky, u které konsenzus čeká růst o 2,4 %, a také vyšší sazby, na kterých vydělávají banky. Rizikem je pro ni případná bankovní daň.
+Na ropě bude příští rok záviset i zbytek trhu. Pondělní americký úder na Kubu její cenu nezvedl, v Hormuzském průlivu ale pokračují útoky na tankery. Zároveň se čeká, že ropy bude na světě přebytek. Pokud zlevní a inflace začne klesat, Fed může zvyšování brzy ukončit a akciím by to výrazně ulevilo. Hlavním rizikem je opak, tedy aby Fed musel sazby zvyšovat déle a víc, než dnes trh čeká. To by zdražilo nový dluh firmám, které si na stavbu AI infrastruktury půjčují, a prosinec ukázal, jak rychle se taková nervozita přelije do celého trhu.
 
-Důvody pro další růst akcií tedy převažují. Firmy vydělávají, ocenění je rozumnější než před rokem a zvyšování sazeb by mělo během roku skončit. S návratem k tempu z let 2023 až 2025, kdy S&P 500 přidával v průměru 21 % ročně, ale počítat nejde. Portfolio rozložené mezi regiony a sektory takový rok ustojí snáz než sázka na jediné téma.
+Pro českého investora hraje velkou roli i kurz koruny. Dolar letos proti ní posílil o 12 %, takže investor bez měnového zajištění vydělal na indexu S&P 500 v korunách zhruba 21 %. Na první polovinu roku čekám spíš silný dolar, protože dokud Fed sazby zvyšuje, peníze za vyšším úrokem do dolaru proudí. Obrat by přišel ve chvíli, kdy Fed dá najevo, že končí, nebo kdy začne zpomalovat americká ekonomika. V listopadu v ní sice ubylo pracovních míst, investice do AI ji ale dál pohánějí.
+
+Pražská burza si po loňském růstu o 53 % dala přestávku a index PX je od začátku roku asi o 2 % níž. V příštím roce jí může pomoci zrychlení české ekonomiky, které konsenzus čeká z 1,8 % na 2,4 %, a také vyšší sazby ČNB, na kterých vydělávají banky. O jejich vyšším zdanění má ale v lednu jednat vládní koalice. Otevřené zůstává i to, za kolik chce stát vykoupit minoritní akcionáře ČEZ. V portfoliu domácího investora dává Praha smysl jako doplněk globální diverzifikace, ne jako její náhrada. Táhnou ji dividendy, které investor dostává i v letech, kdy cena akcií stagnuje.
+
+Rok 2027 tak nejspíš přinese větší výkyvy a větší rozdíl mezi vítězi a poraženými. Rozhodne hlavně inflace a to, jestli se obří výdaje na umělou inteligenci začnou firmám vracet.
 
 ---
 
 ## Pouze pro autora
 
-**Zadání:** výhled na globální akciové trhy pro jiné médium než HN. Kostra a teze jsou z výhledu pro HN (`2026-12-02-vyhled-2027.md`), stavba podle `prompts/akciovy-vyhled.md`. Čtvrtá verze: prognóza až po zdůvodnění, bez „podle mě“, bez jednotlivých firem a bez nadpisů. 798 slov, 43 % délky verze pro HN. Stejný text je v Google Dokumentu „Akciové výhledy“, záložka „Výhled 2027 28.12.“.
+**Zadání:** výhled pro Hospodářské noviny (znění z Google Dokumentu, záložka „Výhled 2027 3. 12.“) převzatý, aktualizovaný o události do 28. 12. 2026 a zkrácený na polovinu, bez formy rozhovoru. 860 slov, 46 % původní délky. Stejný text je v záložce „Výhled 2027 28.12.“.
 
-**Stav dat:** 28. 12. 2026 ve 20:20 SEČ, americká burza ještě obchodovala.
+**Stav dat:** 28. 12. 2026 ve 20:26 SEČ (Trading Economics), americká burza ještě obchodovala.
 
-### Data
+### Co je proti HN nové
 
-- S&P 500 7 416 bodů, od začátku roku +8,3 %. Prosincový pokles ze 7 405,98 (3. 12.) na 6 893,46 (15. 12.), tedy −6,9 %, 24. 12. zpět na 7 430,93.
-- Zisky S&P 500 (FactSet, prosinec 2026): 2026 +34,4 % (zčásti jednorázové zisky z investic), 2027 +16,4 %, bez dvou největších přispěvatelů (Nvidia a Micron) +9,5 %. Opatrnější odhad 11 % je od Goldman Sachs. Cena k očekávanému zisku 22,0 (31. 12. 2025) a zhruba 17 dnes.
-- Evropa: růst zisků v roce 2027 +7 % (Goldman Sachs), +8 % (konsenzus podle Citi, 3. 12.). Zhruba 14násobek očekávaných zisků. Největší přínos z levnější energie čeká u Evropy i Goldman Sachs.
-- Rozvíjející se trhy (Ashmore, data k 30. 11.): konsenzus růstu zisků MSCI EM +29 %, bez korejských a tchajwanských technologií +13 %, 7,7násobek očekávaných zisků, nejnižší ocenění za víc než 20 let. Goldman Sachs čeká u Asie růst zisků pod 30 %. V textu je proto „o víc než čtvrtinu“. Údaj o nejnižším ocenění má jeden zdroj.
-- Zpomalení růstu investic do AI: Goldman Sachs i J.P. Morgan.
-- Volné peněžní toky Microsoftu, Alphabetu, Amazonu a Mety za kalendářní 3. čtvrtletí dohromady −26,4 mld. USD, před rokem +61,7 mld. USD (ze zpráv pro regulátora).
-- Fed 9. 12. na 4,00 až 4,25 %, projekce dvou zvýšení v roce 2027. Trh dává přes 80 % zvýšení v lednu a zhruba 60 % dalšímu v březnu. Desetiletý americký dluhopis 5,03 %, J.P. Morgan čeká vrchol 5,10 % v prvním čtvrtletí a 4,95 % na konci roku.
-- Brent 89,8 USD (+47,6 %). USD/CZK 22,97 (+11,6 %), S&P 500 v korunách +21 %.
-- PX: rok 2025 +53 %, letos zhruba −2 až −3 %. Růst HDP Česka 2,4 % je konsenzus převzatý z verze pro HN.
-- Příměří USA a Číny do 10. 7. 2027. Zákon o vývozu čipů prošel Kongresem, bez podpisu začne platit začátkem ledna. Bankovní daň není schválená, koalice ji má řešit po Novém roce.
+- **Prosincový výprodej:** S&P 500 ze 7 405,98 (3. 12.) na 6 893,46 (15. 12.), −6,9 %, 24. 12. zpět na 7 430,93. Zadrhnuté financování datového centra: Nscale v Západní Virginii (10. 12.).
+- **Fed** 9. 12. na 4,00 až 4,25 %, projekce nejméně dvou zvýšení v roce 2027, v září s žádným nepočítal. Americká inflace za listopad 3,7 %.
+- **ECB** v prosinci potřetí v roce, depozitní sazba 2,75 %.
+- **Zisky S&P 500 v roce 2027** +16,4 %, bez Nvidie a Micronu +9,5 % (FactSet).
+- **Vývoz čipů:** zákon prošel Kongresem 21. a 22. 12., prezident ho podle svých slov nebude vetovat. Příměří USA a Číny do 10. 7. 2027.
+- **OpenAI** míří na burzu v prvním pololetí 2027 (Business Insider 11. 12., Financial Times). Firma termín veřejně nepotvrdila.
+- **Kuba:** americký úder, Brent v pondělí klesl na 90 USD. Další údery Bílý dům neplánuje, pokud Kuba neodpoví.
+- **Americká zaměstnanost** v listopadu −6 tisíc míst (čekalo se +90 tisíc). Ekonomika ve 3. čtvrtletí rostla anualizovaně o 4,3 %.
+- **Zdanění bank v Česku:** balíček má koalice řešit v lednu, nic není schválené.
 
-### Srovnání prognózy s bankami
+### Aktualizovaná čísla
 
-Jednociferný růst S&P 500 je opatrnější než odhady velkých bank. J.P. Morgan má na rok 2027 cíl 8 200 bodů, tedy zhruba o 11 % nad dnešní úrovní, Goldman Sachs čekal 12. 11. celkový výnos 16 % za 12 měsíců.
+S&P 500 +8,4 % od začátku roku, Brent +48 %, USD/CZK 22,98 (+11,7 %), S&P 500 v korunách +21 %, desetiletý americký dluhopis 5,03 %, PX −2,3 % (2 623,69).
 
-### Názory k potvrzení
+### Teze, která potřebovala úpravu
 
-- Nové proti HN: první pololetí těžší než druhé, investice do AI porostou pomaleji, rozvíjející se trhy jsou zčásti stejná sázka na AI jako USA, Evropě nejvíc pomůže levnější energie, důvody pro růst převažují.
-- Převzaté z HN: jednociferný růst S&P 500, poptávka po AI i pamětech neslábne, silný dolar, dokud Fed zvyšuje, opatrnost u ropných firem, Praha jako doplněk.
+Banky: v HN stálo, že při vysokých sazbách vydělávají víc. Akcie velkých amerických bank ale od letních maxim klesly o 15 až 29 % (JPMorgan −15 %, Bank of America −28 %, Goldman Sachs −29 %) a index KBW byl v polovině prosince v medvědím trhu. V textu proto zůstává výhled na výnosy bank a poklesy akcií jsou přiznané.
 
-### Vynecháno
+### Co z HN vypadlo
 
-- Americký úder na Kubu (28. 12.): ropa po něm klesla, další údery Bílý dům neplánuje, na celoroční výhled nemá vliv.
+Výsledky, ceny a kauzy jednotlivých firem, podrobnosti k úpisům a indexům, zlato, české dluhopisy a hypotéky, vysvětlení výpočtu indexu PX, převod firem do ČEZ Energy.

@@ -145,7 +145,7 @@ Novinář potřebuje od analytika něco, co sám napsat nedokáže: vysvětlení
     - **Výhled indexu s růstovými důvody z dat.** Věta „výnos tvoří hlavně dividenda“ čtenáři říká, že cena neroste. Pokud nemá být tvůj názor „bez růstu“, uveď důvody pro růst (zrychlení HDP z konsenzu, sazby ČNB pro banky, jednotlivé spouštěče) podmíněně („může“) a bez cílové hodnoty, kterou nemáš.
     - **Aktuální témata** z posledních dnů zapracuj do nejbližší související odpovědi (vzor: útoky na tankery a ropa, ECB zvyšuje potřetí, převod firem do ČEZ Energy, výpověď Huanga před Kongresem).
     - **Pod čarou odliš data od vlastních výhledů** a uveď slabé zdroje (blogy, agregátory). Pokud jsi výhled nesrovnal s konsenzem trhu, napiš to.
-19. **Akciový výhled bez otázek** (souhrnný výhled na globální akciové trhy). **Má vlastní pravidla v `prompts/akciovy-vyhled.md`. Před psaním je celá přečti a řiď se jimi, mají přednost před pravidly tohoto promptu.** Ve zkratce: nejdřív co se dělo a proč, potom síly příštího roku a teprve z nich prognóza; nikdy „podle mě“ a podobné obraty; žádné jednotlivé firmy; očekávané zisky podle regionů; jednolitý text bez nadpisů, 700 až 800 slov. Před odevzdáním musí projít `python3 -I nastroje/kontrola-vyhledu.py <soubor>`.
+19. **Akciový výhled bez otázek** (souhrnný výhled na trhy). **Řiď se jen souborem `prompts/akciovy-vyhled.md`, má přednost před pravidly tohoto promptu.** Ve zkratce: převezmi poslední výhled, který autor schválil, i s jeho větami, aktualizuj ho o to, co se mezitím stalo, zkrať na polovinu a spoj do plynulého textu bez otázek a nadpisů. Nepiš ho znovu od nuly.
 
 Když otázka do žádného typu nezapadá, odpověz podle obecných zásad výše a nový typ si poznamenej do souboru s komentářem ve `vystupy/komentare/`.
 
@@ -374,7 +374,7 @@ Projdi text a oprav, co najdeš. Teprve potom odevzdej.
 9. **Portu a úplnost:** není v textu žádný vymyšlený údaj o Portu? Neobsahuje text žádnou značku typu [DOPLNIT], [doplnit] nebo hranaté závorky k vyplnění?
 9a. **Vlastní teze a síla vyjádření:** je v textu výslovně řečeno, co za pohybem je (sentiment, fundament, struktura trhu) a vrací se to v závěru? Je popsáno, kdo prodává a proč? Je text konkrétní a rozhodný, ne mdlý a obecný?
 9b. **Ověřená tvrzení a aktuálnost:** jsou vítězové a poražení, přívlastky indexů a pravidla indexů ověřené daty? Jsou v textu aktuální témata posledních dní, která s odpovědí souvisejí? Odpovídá stupeň jistoty u kauz dnešnímu stavu? Neodporují si odpovědi v sadě a neopakuje se v nich stejná myšlenka?
-9c. **Výhled na příští rok:** přichází každá prognóza až po důvodech? Je text bez „podle mě“ a podobných obratů? U výhledu bez otázek prošla kontrola `nastroje/kontrola-vyhledu.py`?
+9c. **Výhled na příští rok:** přichází každá prognóza až po důvodech? Je text bez „podle mě“ a podobných obratů?
 10. **Body k ověření:** je v nich všechno, co se nepodařilo ověřit nebo se může změnit do vydání?
 
 ## 9. Průběh spolupráce

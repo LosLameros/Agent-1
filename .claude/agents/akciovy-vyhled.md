@@ -212,3 +212,4 @@ Pro další rok nebo jiné médium navrhni novou.
   - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.
 - 29. 12. 2026: „Ať už se neopakují ty nepřesnosti.“ Každou informaci ověřovat z několika zdrojů a důležitá jména psát do textu. Pravidla jsou v kapitole 1 (bod 3) a v kapitole 4 (Přesnost).
 - 29. 12. 2026: „Proč tě to rovnou nenapadlo?“ Autor chce, aby agent souvislosti (prodloužené příměří) doplňoval sám a nečekal na jeho dotaz. Postup je v kapitole 1a.
+- 29. 12. 2026: ověřuj i věty, které autorovi teprve navrhuješ v chatu. Návrh „hlavní indexy ztrátu smazaly“ neplatil pro Dow Jones, do textu proto šel jen S&P 500.

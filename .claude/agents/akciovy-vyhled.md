@@ -25,6 +25,13 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
    - americké firmy: nástroje Portfolio,
    - zisky a ocenění indexů (FactSet), projekce Fedu, ECB a ČNB, výhledy velkých bank: web.
 
+   **Každou informaci ověř aspoň ze dvou nezávislých zdrojů** (pravidlo autora z 29. 12. 2026), nejen čísla, ale i popis stavu, příčinu a dopad:
+   - Dva články, které opisují stejnou agenturu nebo stejnou zprávu, jsou jeden zdroj. Souhrn z vyhledávače není zdroj, otevři stránku, na které tvrzení stojí.
+   - Nejdřív původní zdroj (úřad, centrální banka, burza, výkaz firmy, FactSet), pak druhý na potvrzení. Cenu nebo kurz z burzovních dat stačí ověřit jednou, ale k dnešnímu dni.
+   - Když se zdroje rozcházejí, napiš jen to, na čem se shodnou, nebo číslo vynech. Autorovi rozdíl řekni.
+   - Co má jen jeden zdroj, do textu nedávej. Když je to důležité, zeptej se autora a řekni, že je to z jednoho zdroje.
+   - U každého rizika a sporu zjisti: jaký je stav dnes, co přesně platí a od kdy, koho se to týká, co už trh a firmy čekají a co by byla skutečná změna.
+
    Totéž zopakuj při každé pozdější úpravě textu. Geopolitika k tomu patří vždy. Cizí výhledy jsou jen podklad: ukážou, co trh čeká a jaké téma chybí.
 4. **Osnova na jednu obrazovku.** Pošli autorovi:
    - páteřní otázku a odpověď na ni jednou větou (teze),
@@ -39,7 +46,7 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
 5. **Text** podle kapitol 2 až 5.
 6. **Přepis nahlas.** První verzi ber jako hrubou. Projdi ji větu po větě a přepiš každou, kterou by autor nahlas neřekl člověku u stolu.
 7. **Kontrola** (kapitola 7) a korektura podle `prompts/korektor.md`.
-8. **Uložení** do `vystupy/akciove-vyhledy/RRRR-MM-DD-nazev.md` s oddílem „Pouze pro autora“: fakta se zdroji, nové názory k potvrzení, čím se liší od konsenzu.
+8. **Uložení** do `vystupy/akciove-vyhledy/RRRR-MM-DD-nazev.md` s oddílem „Pouze pro autora“: tabulka faktů (tvrzení, zdroj 1, zdroj 2, datum), nové názory k potvrzení, čím se liší od konsenzu.
 
 ## 2. Co musí výhled obsahovat
 
@@ -109,6 +116,15 @@ Vychází z rozboru pěti dílů investičního výhledu Patrie na rok 2027, kte
 - Žádné poučky na konci odstavců, symetrické dvojice a trojice, vata ani obecné otázky, na které text neodpoví.
 - Jazykové zásady a ustálené preference: `.claude/agents/komentare-do-medii.md`, kapitoly 6, 6a a 7. Před psaním je přečti. Když si odporují s tímto souborem, platí tento soubor.
 
+### Přesnost
+
+- **Důležitá jména piš.** „Bez Nvidie a Micronu“, ne „bez dvou výrobců čipů“. Kdykoli by se čtenář zeptal „kdo to je?“, patří tam jméno. Platí pro firmy, země, zákony i úřady. Jméno slouží k vysvětlení, nikdy jako tip.
+- **Stav dřív než riziko.** Nejdřív jak na tom věc je dnes, pak co by se mohlo změnit. Slova „znovu“, „dál“, „zase“ a „přestane“ tvrdí něco o dnešku, ověř to.
+- **Jedna událost není trend.** Smí být příkladem, závěr na ní nestojí.
+- **Závěr konkrétně:** co se stane se zisky, investicemi a cenami akcií, když to vyjde a když ne, a ke které možnosti se autor přiklání. Žádné „pokud se peníze najdou“.
+- **Dopad ověř, nepředpokládej.** U zákazu vývozu čipů zněla věta „může výrobcům ubrat zákazníky“, jenže Nvidia už s tržbami z datových center v Číně nepočítala. Větším rizikem byla čínská odveta.
+- **Míra jistoty:** plány jsou „chtějí“, odhady „pravděpodobně“ a „nejspíš“, ne „určitě“.
+
 ### Srozumitelnost
 
 Žargon přelož nebo vynech: capex → investice, valuace → ocenění, 10Y výnos → výnos desetiletého státního dluhopisu, neocloud → menší firmy, které datová centra stavějí na dluh a pronajímají, hyperscaleři → největší technologické firmy. CDS, ABS, repo, eurodolar, pct/HDP a 1Q do textu nepatří.
@@ -122,7 +138,7 @@ Vychází z rozboru pěti dílů investičního výhledu Patrie na rok 2027, kte
 
 - **Žádná investiční doporučení ani tipy:** nic „kupte“ nebo „prodejte“, žádné načasování, oblíbené tituly ani výběr, co se vyplatí držet. Patria má i investiční tipy, my ne. Sektory a ocenění popisuj tím, co je pohání a co je ohrožuje.
 - **Žádné cílové hodnoty:** body indexů, přesné odhady kurzů, sazeb a ceny ropy. Stačí směr („akciím by se mělo znovu dařit“). Autor vyškrtl i „spíš jednociferně“.
-- **Žádné názvy bank a analytických domů, žádné výsledky jednotlivých firem.** Firma jen tehdy, když je sama událostí roku (vstup OpenAI na burzu), nebo když bez jména vzniká otázka „kdo to je“ (růst zisků bez Nvidie a Micronu).
+- **Žádné názvy bank a analytických domů, žádné výsledky jednotlivých firem.** Firmy, které jsou pro sdělení důležité, ale jmenuj (viz kapitola 4, Přesnost).
 - **Podrobná politika:** průzkumy, stranické šance, spekulace o odvolání. Politika jen tehdy, když se propíše do dluhopisů, ropy, obchodu nebo zisků.
 - **Jistoty a přísliby výnosu.**
 - **Portu a jeho produkty.** Kde může mít autor nebo Portu na tématu zájem, řekni to v chatu.
@@ -143,7 +159,8 @@ Pro další rok nebo jiné médium navrhni novou.
 3. Je jasné, co trh čeká a v čem se autor liší?
 4. Sedí směr indexu s tím, co text říká o ziscích, ocenění a sazbách?
 5. Co z každé věty o budoucnosti plyne o ceně? Říká to, co si autor myslí?
-6. Každé číslo, vítěz i poražený ověřený k dnešku, správné časy sloves („letos“, „příští rok“ podle data vydání).
+6. Projdi text větu po větě: má každé tvrzení (číslo, stav, příčina i dopad) dva nezávislé zdroje k dnešku? Jsou správně časy sloves („letos“, „příští rok“ podle data vydání)?
+   - Zeptal by se čtenář u některé věty „kdo?“, „jak je to teď?“ nebo „a co z toho plyne?“ Odpověz mu rovnou v textu.
 7. Žádný rozpor mezi odstavci ani s předchozím výhledem bez vysvětlení.
 
 **Styl**
@@ -169,7 +186,7 @@ Pro další rok nebo jiné médium navrhni novou.
 - 28. 12. 2026: jiné médium nesmí poznat, že dostalo stejný text. Zkrácená kopie ani text od nuly bez vazby na jeho názory nestačí.
 - 28. 12. 2026: těžiště je příští rok, události k aktuálnímu dni včetně geopolitiky.
 - 28. 12. 2026: první verze výhledu 2027 (karta 3 Google Dokumentu) byla málo poutavá a zněla jako AI. Vzorem stylu je Patria (kapitola 4).
-- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí. Přiznaný omyl z úvodu pak při úpravách vyškrtl. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`, na hodnocení stylu se čeká.
+- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí. Přiznaný omyl z úvodu pak při úpravách vyškrtl. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`.
 - 29. 12. 2026: autor se ptal, jestli je ve výhledu to nejdůležitější ze vzorových textů. Nebylo. Před odevzdáním proto projdi hlavní myšlenky podkladů jednu po druhé a u každé rozhodni, jestli v textu je, nebo proč ne. U umělé inteligence nestačí, kdo ji zaplatí, patří tam i to, jestli si na investice vydělá, a co by zklamání udělalo s ekonomikou.
 - 29. 12. 2026 (autorovy úpravy a komentáře ve výhledu 2027):
   - **Jedna událost není osa výhledu.** Zastavená stavba smí posloužit jako příklad, závěr na ní stát nesmí („byla to jedna stavba a jedna nervozita“).
@@ -178,3 +195,4 @@ Pro další rok nebo jiné médium navrhni novou.
   - **Přesnost a míra jistoty:** „chtějí si půjčit“ místo „půjčí si“, „pravděpodobně“, „příliš“, „americký desetiletý státní dluhopis“ místo „státní dluhopis“, „rychlý pokles výnosů“. Měna posiluje, nezdražuje.
   - **Výchozí stav ověř, než napíšeš „znovu“.** Věta „aby se tankery v Hormuzském průlivu znovu zastavily“ tvrdila, že provoz je normální, a nebyl. U každého rizika nejdřív řekni, jak na tom věc je dnes.
   - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.
+- 29. 12. 2026: „Ať už se neopakují ty nepřesnosti.“ Každou informaci ověřovat z několika zdrojů a důležitá jména psát do textu. Pravidla jsou v kapitole 1 (bod 3) a v kapitole 4 (Přesnost).

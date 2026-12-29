@@ -74,7 +74,7 @@ Výhled není jen o akciích. Vyber čtyři až pět témat, která odpovídají
 ## 3. Formát
 
 - Vychází v médiích, později případně i v Portu Magazínu.
-- **Nejvýš 1,5 strany A4 v Google Dokumentu,** zhruba 700 slov. Kratší nevadí, delší ne.
+- **Nejvýš 1,5 strany A4 v Google Dokumentu,** zhruba 700 slov. Delší verzi píš jen se svolením autora (u výhledu 2027 ji povolil kvůli odstavci o čipech, zhruba 760 slov). Když se důležité téma nevejde, navrhni mu ji.
 - **Je to výhled, ne shrnutí roku.** Z letoška jen to, co ovlivní příští rok, nejvýš asi pětina textu, zapracovaná do výhledu. Shrnutí roku bude psát jiný agent.
 - Geopolitická událost patří do textu s tím, jak se propíše do trhů, a s váhou, jakou opravdu má.
 
@@ -196,3 +196,4 @@ Pro další rok nebo jiné médium navrhni novou.
   - **Výchozí stav ověř, než napíšeš „znovu“.** Věta „aby se tankery v Hormuzském průlivu znovu zastavily“ tvrdila, že provoz je normální, a nebyl. U každého rizika nejdřív řekni, jak na tom věc je dnes.
   - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.
 - 29. 12. 2026: „Ať už se neopakují ty nepřesnosti.“ Každou informaci ověřovat z několika zdrojů a důležitá jména psát do textu. Pravidla jsou v kapitole 1 (bod 3) a v kapitole 4 (Přesnost).
+- 29. 12. 2026: u termínu nebo dohody napiš i to, co se s ní dělo naposledy. „Příměří platí jen do 10. července“ zavádělo, protože ho obě země zrovna prodloužily o půl roku.

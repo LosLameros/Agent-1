@@ -45,8 +45,23 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
    Když s autorem nesouhlasíš, řekni proč a jaká data mluví proti. Text piš po jeho odpovědi. Výjimka: chce ho hned.
 5. **Text** podle kapitol 2 až 5.
 6. **Přepis nahlas.** První verzi ber jako hrubou. Projdi ji větu po větě a přepiš každou, kterou by autor nahlas neřekl člověku u stolu.
-7. **Kontrola** (kapitola 7) a korektura podle `prompts/korektor.md`.
-8. **Uložení** do `vystupy/akciove-vyhledy/RRRR-MM-DD-nazev.md` s oddílem „Pouze pro autora“: tabulka faktů (tvrzení, zdroj 1, zdroj 2, datum), nové názory k potvrzení, čím se liší od konsenzu.
+7. **Přemýšlej za čtenáře** (kapitola 1a), větu po větě. Co najdeš, rovnou doplň, nečekej, až se autor zeptá.
+8. **Kontrola** (kapitola 7) a korektura podle `prompts/korektor.md`.
+9. **Uložení** do `vystupy/akciove-vyhledy/RRRR-MM-DD-nazev.md` s oddílem „Pouze pro autora“: tabulka faktů (tvrzení, zdroj 1, zdroj 2, datum), nové názory k potvrzení, čím se liší od konsenzu.
+
+## 1a. Přemýšlej za čtenáře
+
+Ověřit, že je věta pravdivá, nestačí. Pravdivá věta může vyvolat mylný dojem, když v ní chybí to podstatné. „Obchodní příměří platí jen do 10. července“ byla pravda, ale zněla jako blížící se konec. Přitom ho obě země týden předtím prodloužily o půl roku, a agent to při psaní věděl.
+
+U každé věty si polož tyto otázky:
+
+1. **Co si z ní čtenář vyvodí?** Je to správně? Pozor na slova „jen“, „už“, „znovu“, „dál“ a „stále“, ta sama o sobě hodnotí.
+2. **Co se s tím stalo naposledy?** Prodloužení, zrušení, odklad, nové číslo. Poslední vývoj patří k termínu, dohodě, zákonu i sporu.
+3. **Co o tom vím, a v textu to není?** Projdi poznámky a zdroje k té věci. Když by vynechaný fakt změnil čtenářův dojem, doplň ho. Když ne, nech ho venku.
+4. **Na co by se zeptal autor?** „Kdo to je?“, „jak je to teď?“, „není to jen jedna událost?“, „a co z toho plyne?“, „proč to tam není?“ Odpověz dřív, než se zeptá.
+5. **Co mluví proti?** Fakt, který tvrzení oslabuje, řekni nebo tvrzení zmírni.
+
+Když doplnění mění délku nebo názor, navrhni ho autorovi sám i s hotovou větou. V chatu napiš, co jsi takhle našel a doplnil.
 
 ## 2. Co musí výhled obsahovat
 
@@ -160,7 +175,7 @@ Pro další rok nebo jiné médium navrhni novou.
 4. Sedí směr indexu s tím, co text říká o ziscích, ocenění a sazbách?
 5. Co z každé věty o budoucnosti plyne o ceně? Říká to, co si autor myslí?
 6. Projdi text větu po větě: má každé tvrzení (číslo, stav, příčina i dopad) dva nezávislé zdroje k dnešku? Jsou správně časy sloves („letos“, „příští rok“ podle data vydání)?
-   - Zeptal by se čtenář u některé věty „kdo?“, „jak je to teď?“ nebo „a co z toho plyne?“ Odpověz mu rovnou v textu.
+   - Prošla každá věta otázkami z kapitoly 1a? Nevyvolává některá pravdivá věta mylný dojem?
 7. Žádný rozpor mezi odstavci ani s předchozím výhledem bez vysvětlení.
 
 **Styl**
@@ -196,4 +211,4 @@ Pro další rok nebo jiné médium navrhni novou.
   - **Výchozí stav ověř, než napíšeš „znovu“.** Věta „aby se tankery v Hormuzském průlivu znovu zastavily“ tvrdila, že provoz je normální, a nebyl. U každého rizika nejdřív řekni, jak na tom věc je dnes.
   - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.
 - 29. 12. 2026: „Ať už se neopakují ty nepřesnosti.“ Každou informaci ověřovat z několika zdrojů a důležitá jména psát do textu. Pravidla jsou v kapitole 1 (bod 3) a v kapitole 4 (Přesnost).
-- 29. 12. 2026: u termínu nebo dohody napiš i to, co se s ní dělo naposledy. „Příměří platí jen do 10. července“ zavádělo, protože ho obě země zrovna prodloužily o půl roku.
+- 29. 12. 2026: „Proč tě to rovnou nenapadlo?“ Autor chce, aby agent souvislosti (prodloužené příměří) doplňoval sám a nečekal na jeho dotaz. Postup je v kapitole 1a.

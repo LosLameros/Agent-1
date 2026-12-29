@@ -95,6 +95,14 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 - Alternativy probrané: menší byty na severu Čech (hrubě cca 5–6 %, víc rizika), garáže, chalupa, komerce. Hlavní směr zůstává Praha.
 - Projekt Bubny (Penta): rezervovat zatím nelze, stavba nejdřív kolem 2029.
 
+### Předprodeje novostaveb se zálohou 10 % mimo Sreality (prošlé 29. 12. 2026)
+Postup: projekty ze Sreality (`/projekt/praha`, 255), katalogy novostavby.com a novostavby.ai, web developera, a kontrola názvu (`description_search`) i GPS a ulice proti všem inzerátům; samotný název nestačí, makléři ho vynechávají.
+- **10 % a mimo Sreality:** Rezidence Starochodovská (Chodov, 10 % po SOSBK, zbytek individuálně, 4Q 2027, 3+kk od 14,8 mil.), Vinohradská 67 (10/90, odhad 3Q 2027, 2+kk od 14,0 mil., 3+kk od 27 mil.).
+- **15–20 % a mimo Sreality:** Re.Start Petynka (15/85), BRIQUE Veleslavín (20/80), Nový Rohan (20/80), Rezidence Strossmayer (10 + 10 do 3 měsíců / 80), Mira Petrovice (20/80, 3+kk od 11,59 mil.).
+- **Podmínky neuvedené:** Esens Letná, Bohnické nové zahrady (3+kk od 11,07 mil.), Rezidence u Černého koně (z webu jen doplatek 80 %).
+- **10/90, ale na Sreality:** Vivus Hodkovičky, LARIO, Ecocare Residence.
+- 4+kk do 14 mil. v těchto projektech není doložené; dispozice a okna bytů neprověřené.
+
 ### Dotované hypotéky u developerů (ověřeno 27. 12. 2026)
 
 - **Central Group** „Dotovaná hypotéka 2,99 %“ ([podmínky](https://www.central-group.cz/page/dotovana-hypoteka-bonus)): dokončené byty (a s dokončením do 28. 2. 2027), smlouva do 31. 1. 2027, 20 % vlastních / 80 % úvěr na 30 let, fixace 2 roky u určené banky, dotace počítá sazbu nejvýš do 6 %; nelze kombinovat s bonusem na vybavení. Seznam bytů: `GET https://www.central-group.cz/api/apartment/search?timeId=304&langId=1&limit=200&offset=0` (675 bytů). **Nic nevyhovuje:** 3+1 nestaví, nejlevnější 4+kk v Praze 1–8 stál 17,5 mil.

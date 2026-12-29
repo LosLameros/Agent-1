@@ -97,10 +97,14 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 
 ### Předprodeje novostaveb se zálohou 10 % mimo Sreality (prošlé 29. 12. 2026)
 Postup: projekty ze Sreality (`/projekt/praha`, 255), katalogy novostavby.com a novostavby.ai, web developera, a kontrola názvu (`description_search`) i GPS a ulice proti všem inzerátům; samotný název nestačí, makléři ho vynechávají.
-- **10 % a mimo Sreality:** Rezidence Starochodovská (Chodov, 10 % po SOSBK, zbytek individuálně, 4Q 2027, 3+kk od 14,8 mil.), Vinohradská 67 (10/90, odhad 3Q 2027, 2+kk od 14,0 mil., 3+kk od 27 mil.).
-- **15–20 % a mimo Sreality:** Re.Start Petynka (15/85), BRIQUE Veleslavín (20/80), Nový Rohan (20/80), Rezidence Strossmayer (10 + 10 do 3 měsíců / 80), Mira Petrovice (20/80, 3+kk od 11,59 mil.).
-- **Podmínky neuvedené:** Esens Letná, Bohnické nové zahrady (3+kk od 11,07 mil.), Rezidence u Černého koně (z webu jen doplatek 80 %).
-- **10/90, ale na Sreality:** Vivus Hodkovičky, LARIO, Ecocare Residence.
+- **Výběr po uživatelových připomínkách (29. 12. 2026):**
+  - 10 % a mimo Sreality: Rezidence Starochodovská (Chodov, zbytek „individuálně“, potvrdit; 4Q 2027, 3+kk od 14,8 mil.).
+  - 15–20 %: Re.Start Petynka (15/85), Nový Rohan (20/80), BRIQUE (20/80), Rezidence Strossmayer (10 + 10 / 80).
+  - Záloha neuvedená: Esens Letná, Bohnické nové zahrady.
+  - 10/90, už na Sreality: Vivus Hodkovičky.
+  - Prodej se chystá: Košinka, Rezidence Balabenka, Vivus Žižkov II.
+- **Jen v tipech (uživatel vyřadil):** Mira Petrovice (širší Praha), Vinohradská 67 (drahá; 10/90, 2+kk od 14,0 mil., 3+kk od 27 mil.), LARIO Dolní Měcholupy (lokalita), Rezidence Lochkov (okraj Prahy, vyřazeno podle stejné logiky).
+- **Týdenní hlídač (pondělí):** `nastroje/hlidac-novostaveb.py` hlásí jen nově přidané projekty. Katalog novostavby.ai zakazuje hromadné stahování, neprocházet ho celý. Spuštění prodeje u projektů „chystá se“ ověřovat na webu developera.
 - 4+kk do 14 mil. v těchto projektech není doložené; dispozice a okna bytů neprověřené.
 
 ### Dotované hypotéky u developerů (ověřeno 27. 12. 2026)

@@ -171,3 +171,4 @@ Pro další rok nebo jiné médium navrhni novou.
 - 28. 12. 2026: první verze výhledu 2027 (karta 3 Google Dokumentu) byla málo poutavá a zněla jako AI. Vzorem stylu je Patria (kapitola 4).
 - 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí a přiznaného omylu v úvodu. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`, na hodnocení stylu se čeká.
 - 29. 12. 2026: před otevřením omylem si přečti autorův skutečný loňský text. Omyl i to, co vyšlo, musí sedět s tím, co opravdu napsal.
+- 29. 12. 2026: autor se ptal, jestli je ve výhledu to nejdůležitější ze vzorových textů. Nebylo. Před odevzdáním proto projdi hlavní myšlenky podkladů jednu po druhé a u každé rozhodni, jestli v textu je, nebo proč ne. U umělé inteligence nestačí, kdo ji zaplatí, patří tam i to, jestli si na investice vydělá, a co by zklamání udělalo s ekonomikou.

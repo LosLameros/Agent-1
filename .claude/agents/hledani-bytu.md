@@ -60,7 +60,8 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 |---|---|---|---|
 | [Patočkova, P6](https://www.sreality.cz/detail/prodej/byt/3+1/praha-brevnov-patockova/682360908) – **zatím favorit** | 11,5 mil., 82 | pokoje 20/20/15 podle plánku, výtah, balkon, tramvaj 248 m | starší stav, metro 1,4 km; druhé dveře z kuchyně do pokoje A (zamknout) |
 | [Jenštejnská, P2](https://www.sreality.cz/detail/prodej/byt/3+1/praha-nove-mesto-jenstejnska/304947276) | 12,6 mil., 88 | metro Karlovo nám. 112 m, výtah | přízemí, kompletní rekonstrukce, pronajato do 31. 8. 2027; chybí plánek i metry |
-| [Mydlářka, P6](https://www.sreality.cz/detail/prodej/byt/3+1/praha-dejvice-mydlarka/3299095372) | 14,99 mil., 105 | zařízený, Dejvická 539 m, 2 balkony | bez výtahu, v nabídce od 11/2025; chybí plánek i metry |
+| [U Dejvického rybníčku, P6](https://www.sreality.cz/detail/prodej/byt/3+1/praha-dejvice-u-dejvickeho-rybnicku/111661132) – **splňuje všechny podmínky** (plánek i fotky, 29. 12.) | 12,9 mil., 73 | pokoje 20,1/16,4/10,4, vše z chodby, balkon, metro Bořislavka cca 640 m, tramvaj 274 m | zvýšené přízemí, stará kuchyň a koupelna, drahý za m² (177 tis.), v nabídce od 7. 8. 2026 |
+| [Mydlářka, P6](https://www.sreality.cz/detail/prodej/byt/3+1/praha-dejvice-mydlarka/3299095372) | 14,99 mil., 105 | zařízený, Dejvická 539 m, 2 balkony; podle fotek všechny pokoje, kuchyň, koupelna i WC z chodby | bez výtahu, posuvné dveře mezi dvěma pokoji, v nabídce od 11/2025; chybí plánek i metry |
 | [Střešovická, P6](https://www.sreality.cz/detail/prodej/byt/3+1/praha-stresovice-stresovicka/767557708) | 11,5 mil., 79 + lodžie | 2 lodžie, tramvaj 102 m, metro 638 m | kompletní rekonstrukce, bez výtahu; pokoje 18/18/15 jen odhad |
 | [Brdlíkova, P5 Motol](https://www.sreality.cz/detail/prodej/byt/4+kk/praha-motol-brdlikova/3219361868) | 12,99 mil., 109 | pokoje 26/16,8/16,3 podle plánku, výtah, balkon | daleko od centra, poplatky 7 500 Kč/měs.; inzerát 4+kk, stav 3+1; druhé dveře z kuchyně |
 
@@ -75,13 +76,14 @@ Inzeráty se mění: před použitím ověř, že žije a za kolik.
 - Přístup přes kuchyň: Biskupcova, Boleslavská, Mahenova, Tusarova, Kafkova, Heleny Malířové (navíc nájemce do 9/2029 za 26 tis.)
 - Malé pokoje: Svornosti (15/12,3/12,3; jinak vyhovuje), Pod Hybšmankou (19,4/13,6/11,3), Plzeňská 3+1 Smíchov, Na Větrníku, Slavíkova
 - WC v koupelně: Jindřicha Plachty, Bělohorská 85 m², Trojská
+- Vinohrady a Dejvice (prošlé 29. 12. 2026): Bělehradská (kuchyň jen přes pokoj, třetí pokoj průchodem), Zemědělská (pokoj jen přes obývák nebo koupelnu, družstevní), Boleslavská 97 m² (koupelna jen přes pokoj, 15,19 mil.), Mánesova (koupelna přes kuchyň), Sušická, Na Folimance, Na Viničních horách (průchozí pokoj), Kafkova 76 m² (jen 2 ložnice), Italská (15,49 mil., 5. NP bez výtahu, rekonstrukce), V Podbabě
 - Mezonet: Krokova 4+kk, Plzeňská 4+kk, Lublaňská (14,65 mil.), Vltavská, Na Petynce
 - Jiné: Spálená (12,9 mil. + rekonstrukce, průchozí pokoj, sprcha v kuchyni), Prosecká 4+kk (5,19 mil. je jen odstupné, celkem cca 15,4 mil., družstevní)
 - 4+kk: z ověřených nevyhověl žádný (57 inzerátů do 15 mil.)
 
 ### Neověřené
 
-- 3+1: Sušická, U Dejvického rybníčku, Talichova, Bělohorská 65 m², Plzeňská (Košíře), Na Šutce, U Slovanky, Jeremenkova
+- 3+1: Šafaříkova (10,26 mil., 68 m², bez plánku), Talichova, Bělohorská 65 m², Plzeňská (Košíře), Na Šutce, U Slovanky, Jeremenkova
 - 4+kk: V Holešovičkách (chybí plánek i metry)
 - Celé katalogy developerů a jiné portály než Sreality neprošly
 

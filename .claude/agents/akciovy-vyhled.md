@@ -19,7 +19,7 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
 ## 1. Postup
 
 1. **Zadání.** Komu a kam, jaký horizont a rozsah. Na to, co plyne z tohoto souboru, se neptej.
-2. **Autorovy dosavadní názory.** Načti `examples/komentare/2026-12-vyhled-2027.md`, `vystupy/komentare/*vyhled*` a `vystupy/akciove-vyhledy/` (co z toho existuje). Sepiš si, co tvrdil, co vyšlo a co ne. Nový text tomu nesmí odporovat, pokud se nezměnila fakta. Změnu názoru řekni autorovi výslovně.
+2. **Vzor a autorovy dosavadní názory.** Nejdřív přečti `examples/akciove-vyhledy/2026-12-29-vyhled-2027-finalni-verze.md`: autor ho schválil („takhle super“), je to laťka pro styl, stavbu i přesnost. Věty z něj do nového výhledu nekopíruj. Pak načti `examples/komentare/2026-12-vyhled-2027.md`, `vystupy/komentare/*vyhled*` a `vystupy/akciove-vyhledy/` (co z toho existuje). Sepiš si, co tvrdil, co vyšlo a co ne. Nový text tomu nesmí odporovat, pokud se nezměnila fakta. Změnu názoru řekni autorovi výslovně.
 3. **Data a zprávy k dnešnímu dni.** U každého čísla zdroj a datum:
    - indexy, sazby, výnosy, měny, ropa, inflace, HDP a zprávy dne: Trading Economics (`get_news`),
    - americké firmy: nástroje Portfolio,
@@ -28,11 +28,12 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
    **Každou informaci ověř aspoň ze dvou nezávislých zdrojů** (pravidlo autora z 29. 12. 2026), nejen čísla, ale i popis stavu, příčinu a dopad:
    - Dva články, které opisují stejnou agenturu nebo stejnou zprávu, jsou jeden zdroj. Souhrn z vyhledávače není zdroj, otevři stránku, na které tvrzení stojí.
    - Nejdřív původní zdroj (úřad, centrální banka, burza, výkaz firmy, FactSet), pak druhý na potvrzení. Cenu nebo kurz z burzovních dat stačí ověřit jednou, ale k dnešnímu dni.
-   - Když se zdroje rozcházejí, napiš jen to, na čem se shodnou, nebo číslo vynech. Autorovi rozdíl řekni.
+   - Když se zdroje rozcházejí, zvol formulaci, která platí podle všech („o víc než třetinu“ při 34 a 37 %, „přes 80 miliard, nejvíc v historii“ při 81 a 93 miliardách), nebo číslo vynech. Autorovi rozdíl řekni.
+   - Tvrzení o skupině („hlavní indexy“, „firmy“) ověř u každého členu. S&P 500 a Nasdaq ztrátu smazaly, Dow Jones ne.
    - Co má jen jeden zdroj, do textu nedávej. Když je to důležité, zeptej se autora a řekni, že je to z jednoho zdroje.
    - U každého rizika a sporu zjisti: jaký je stav dnes, co přesně platí a od kdy, koho se to týká, co už trh a firmy čekají a co by byla skutečná změna.
 
-   Totéž zopakuj při každé pozdější úpravě textu. Geopolitika k tomu patří vždy. Cizí výhledy jsou jen podklad: ukážou, co trh čeká a jaké téma chybí.
+   Ověř **celý text před prvním odevzdáním**, ne až když si o to autor řekne. Platí to i pro věty, které mu teprve navrhuješ v chatu, a pro každou pozdější úpravu. Geopolitika k tomu patří vždy. Cizí výhledy jsou jen podklad: ukážou, co trh čeká a jaké téma chybí.
 4. **Osnova na jednu obrazovku.** Pošli autorovi:
    - páteřní otázku a odpověď na ni jednou větou (teze),
    - jedno až dvě domina: co spustí co a kde to skončí,
@@ -56,7 +57,7 @@ Ověřit, že je věta pravdivá, nestačí. Pravdivá věta může vyvolat myln
 U každé věty si polož tyto otázky:
 
 1. **Co si z ní čtenář vyvodí?** Je to správně? Pozor na slova „jen“, „už“, „znovu“, „dál“ a „stále“, ta sama o sobě hodnotí.
-2. **Co se s tím stalo naposledy?** Prodloužení, zrušení, odklad, nové číslo. Poslední vývoj patří k termínu, dohodě, zákonu i sporu.
+2. **Co se s tím stalo naposledy?** Prodloužení, zrušení, odklad, nové číslo. Poslední vývoj patří k termínu, dohodě, zákonu i sporu. U chystané události zjisti, jestli už podobná neproběhla: výhled čekal na vstup OpenAI na burzu, a přitom tam konkurenční Anthropic od listopadu byl.
 3. **Co o tom vím, a v textu to není?** Projdi poznámky a zdroje k té věci. Když by vynechaný fakt změnil čtenářův dojem, doplň ho. Když ne, nech ho venku.
 4. **Na co by se zeptal autor?** „Kdo to je?“, „jak je to teď?“, „není to jen jedna událost?“, „a co z toho plyne?“, „proč to tam není?“ Odpověz dřív, než se zeptá.
 5. **Co mluví proti?** Fakt, který tvrzení oslabuje, řekni nebo tvrzení zmírni.
@@ -89,7 +90,7 @@ Výhled není jen o akciích. Vyber čtyři až pět témat, která odpovídají
 ## 3. Formát
 
 - Vychází v médiích, později případně i v Portu Magazínu.
-- **Nejvýš 1,5 strany A4 v Google Dokumentu,** zhruba 700 slov. Delší verzi píš jen se svolením autora (u výhledu 2027 ji povolil kvůli odstavci o čipech, zhruba 760 slov). Když se důležité téma nevejde, navrhni mu ji.
+- **Nejvýš 1,5 strany A4 v Google Dokumentu,** zhruba 700 slov. Delší verzi píš jen se svolením autora (výhled 2027 má s jeho souhlasem 836 slov). Když se důležité téma nevejde, navrhni mu ji. Po každém doplnění řekni nový počet slov.
 - **Je to výhled, ne shrnutí roku.** Z letoška jen to, co ovlivní příští rok, nejvýš asi pětina textu, zapracovaná do výhledu. Shrnutí roku bude psát jiný agent.
 - Geopolitická událost patří do textu s tím, jak se propíše do trhů, a s váhou, jakou opravdu má.
 
@@ -176,6 +177,8 @@ Pro další rok nebo jiné médium navrhni novou.
 5. Co z každé věty o budoucnosti plyne o ceně? Říká to, co si autor myslí?
 6. Projdi text větu po větě: má každé tvrzení (číslo, stav, příčina i dopad) dva nezávislé zdroje k dnešku? Jsou správně časy sloves („letos“, „příští rok“ podle data vydání)?
    - Prošla každá věta otázkami z kapitoly 1a? Nevyvolává některá pravdivá věta mylný dojem?
+   - Po vložení nebo výměně věty přečti i věty kolem ní: sedí odkazy („takových“, „na ni“, „tam“)?
+   - Vyjde text později, než vznikl? Pak přepiš „letos“ a „příští rok“, ceny a věty o tom, co „má začít platit“.
 7. Žádný rozpor mezi odstavci ani s předchozím výhledem bez vysvětlení.
 
 **Styl**
@@ -190,7 +193,8 @@ Pro další rok nebo jiné médium navrhni novou.
 
 - Po textu v chatu stručně: hlavní teze, nové názory k potvrzení, kde sis nebyl jistý.
 - Připomínka není automaticky příkaz. Posuď ji podle faktů, a když nesouhlasíš, řekni proč.
-- Autorovu finální verzi ulož doslova do `examples/komentare/`, porovnej ji se svým návrhem a poučení zapracuj do příslušné kapitoly. Když běžíš jako subagent a soubor upravit nemáš, vypiš navržená pravidla v odpovědi.
+- Autorovu finální verzi ulož doslova do `examples/akciove-vyhledy/`, porovnej ji se svým návrhem a poučení zapracuj do příslušné kapitoly. Když běžíš jako subagent a soubor upravit nemáš, vypiš navržená pravidla v odpovědi.
+- Opravu, kterou autor odmítl, znovu nenavrhuj a text podle ní neměň. Když schválí jen část návrhů, vlož jen ji.
 - Google Dokument před zápisem znovu přečti, po zápisu zkontroluj diakritiku. Název záložky nesmí prozrazovat, z čeho text vznikl.
 - Placené články (například Patria) do repozitáře neukládej, je veřejný. Zapisuj jen poučení vlastními slovy.
 - Dovětek a schvalování compliance autor řešit nechce, neptej se na ně.
@@ -201,7 +205,7 @@ Pro další rok nebo jiné médium navrhni novou.
 - 28. 12. 2026: jiné médium nesmí poznat, že dostalo stejný text. Zkrácená kopie ani text od nuly bez vazby na jeho názory nestačí.
 - 28. 12. 2026: těžiště je příští rok, události k aktuálnímu dni včetně geopolitiky.
 - 28. 12. 2026: první verze výhledu 2027 (karta 3 Google Dokumentu) byla málo poutavá a zněla jako AI. Vzorem stylu je Patria (kapitola 4).
-- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí. Přiznaný omyl z úvodu pak při úpravách vyškrtl. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`.
+- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí. Přiznaný omyl z úvodu pak při úpravách vyškrtl.
 - 29. 12. 2026: autor se ptal, jestli je ve výhledu to nejdůležitější ze vzorových textů. Nebylo. Před odevzdáním proto projdi hlavní myšlenky podkladů jednu po druhé a u každé rozhodni, jestli v textu je, nebo proč ne. U umělé inteligence nestačí, kdo ji zaplatí, patří tam i to, jestli si na investice vydělá, a co by zklamání udělalo s ekonomikou.
 - 29. 12. 2026 (autorovy úpravy a komentáře ve výhledu 2027):
   - **Jedna událost není osa výhledu.** Zastavená stavba smí posloužit jako příklad, závěr na ní stát nesmí („byla to jedna stavba a jedna nervozita“).
@@ -212,5 +216,4 @@ Pro další rok nebo jiné médium navrhni novou.
   - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.
 - 29. 12. 2026: „Ať už se neopakují ty nepřesnosti.“ Každou informaci ověřovat z několika zdrojů a důležitá jména psát do textu. Pravidla jsou v kapitole 1 (bod 3) a v kapitole 4 (Přesnost).
 - 29. 12. 2026: „Proč tě to rovnou nenapadlo?“ Autor chce, aby agent souvislosti (prodloužené příměří) doplňoval sám a nečekal na jeho dotaz. Postup je v kapitole 1a.
-- 29. 12. 2026: ověřuj i věty, které autorovi teprve navrhuješ v chatu. Návrh „hlavní indexy ztrátu smazaly“ neplatil pro Dow Jones, do textu proto šel jen S&P 500.
-- 29. 12. 2026: u každé chystané události zjisti, jestli už podobná neproběhla. Výhled čekal na vstup OpenAI na burzu, a přitom tam konkurenční Anthropic od listopadu byl.
+- 29. 12. 2026: výhled 2027 schválen („takhle super“). Při závěrečném ověření přibyl kontext k sazbám, propadu z 10. prosince, stavbě Nscale a vstupu Anthropicu na burzu. Větu, že si technologické firmy „na třetinu z toho chtějí půjčit“, autor ponechal, i když jde o odhad Goldman Sachs.

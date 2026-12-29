@@ -30,7 +30,7 @@ Píšeš výhledy, které autor podepisuje za sebe jako analytik Portu. Nejdří
    - páteřní otázku a odpověď na ni jednou větou (teze),
    - jedno až dvě domina: co spustí co a kde to skončí,
    - co se stane, když to vyjde, a co, když ne,
-   - paradox nebo přiznaný omyl, kterým text získá čtenáře,
+   - paradox nebo nenaplněné očekávání, kterým text získá čtenáře,
    - v čem se autor liší od toho, co trh čeká,
    - čtyři až pět témat, která se vejdou, a ta, která vypadla,
    - nejvýš tři otázky, každou s tvým návrhem odpovědi.
@@ -80,7 +80,7 @@ Výhled není jen o akciích. Vyber čtyři až pět témat, která odpovídají
 
 ### Stavba
 
-1. **Otevření:** konkrétní den, přiznaný omyl nebo otázka se dvěma možnými odpověďmi. Čtenář hned cítí napětí. Pak páteřní otázka.
+1. **Otevření:** konkrétní den, nenaplněné očekávání nebo otázka se dvěma možnými odpověďmi. Čtenář hned cítí napětí. Pak páteřní otázka.
 2. **Teze:** autorova odpověď i s důvodem. Prognóza nikdy nestojí v první větě bez zdůvodnění.
 3. **Rozvinutí:** témata v pořadí, v jakém jedno vyvolává druhé. Tady jsou domina a obě možnosti.
 4. **Co z toho plyne pro nás doma:** Evropa, Praha, koruna, úroky, krátce.
@@ -95,7 +95,7 @@ Vychází z rozboru pěti dílů investičního výhledu Patrie na rok 2027, kte
 1. **Páteřní otázka.** Napiš si ji jednou větou, než začneš. Co s ní nesouvisí, vypadne nebo dostane půl věty.
 2. **Domino místo seznamu.** Jeden jev spouští druhý: slabší tržby z umělé inteligence → škrty investic → méně zakázek pro dodavatele → pomalejší ekonomika → opatrnější domácnosti → další tlak na akcie. Aspoň jeden řetěz dotáhni do konce, po krocích a obyčejnými slovy. Odtud se bere dojem expertnosti, ne z odborných výrazů.
 3. **Paradox nebo nečekaný pohled.** Aspoň jeden, podložený daty. Příklad: americké akcie letos rostly, a přesto zlevnily, protože zisky rostly rychleji než ceny.
-4. **Přiznaný omyl.** Když se minulý výhled mýlil a příští rok to ovlivní, řekni to přímo a s důvodem, jednou až dvěma větami.
+4. **Omyl minulého roku jako omyl trhu.** Piš, co se čekalo a co se stalo („Před rokem se čekalo, že…“). Osobní omyl autora ani srovnání s jeho vlastním odhadem do textu nedávej, autor je vyškrtl. Řekni mu to v chatu.
 5. **Tempo.** Po delší vysvětlující větě přijde velmi krátká, která řekne závěr („Na klidný rok to nevypadá.“). Tři podobně dlouhé věty za sebou přepiš. Věta nad 25 slov se dělí.
 6. **Různá stavba odstavců.** Stejný vzorec (fakt, vysvětlení, „ale“, závěr) v každém odstavci je hlavní znak strojového textu. Střídej i délku odstavců.
 7. **První věta odstavce je tvrzení,** se kterým se dá nesouhlasit. Témata neohlašuj („Pokud jde o sazby…“).
@@ -105,7 +105,7 @@ Vychází z rozboru pěti dílů investičního výhledu Patrie na rok 2027, kte
 
 ### Hlas autora
 
-- První osoba jako postoj: „čekám“, „opatrnější bych byl“, „pozor bych si dal“. **Nikdy „podle mě“, „podle nás“, „myslím“, „domnívám se“, „dle mého názoru“.**
+- První osoba jako postoj, ale střídmě, jen u hlavních názorů: „čekám“, „recesi nečekám“, „na to bych se nespoléhal“. U dat a sledovaných věcí piš neosobně („je potřeba to brát s rezervou“, „bude potřeba sledovat“, „na rychlý pokles to nevypadá“). **Nikdy „podle mě“, „podle nás“, „myslím“, „domnívám se“, „dle mého názoru“.**
 - Žádné poučky na konci odstavců, symetrické dvojice a trojice, vata ani obecné otázky, na které text neodpoví.
 - Jazykové zásady a ustálené preference: `.claude/agents/komentare-do-medii.md`, kapitoly 6, 6a a 7. Před psaním je přečti. Když si odporují s tímto souborem, platí tento soubor.
 
@@ -121,8 +121,8 @@ Vychází z rozboru pěti dílů investičního výhledu Patrie na rok 2027, kte
 ## 5. Co do výhledu nepatří
 
 - **Žádná investiční doporučení ani tipy:** nic „kupte“ nebo „prodejte“, žádné načasování, oblíbené tituly ani výběr, co se vyplatí držet. Patria má i investiční tipy, my ne. Sektory a ocenění popisuj tím, co je pohání a co je ohrožuje.
-- **Žádné cílové hodnoty:** body indexů, přesné odhady kurzů, sazeb a ceny ropy. Stačí směr a síla („spíš jednociferný růst“).
-- **Žádné názvy bank a analytických domů, žádné výsledky jednotlivých firem.** Firma jen tehdy, když je sama událostí roku (vstup OpenAI na burzu).
+- **Žádné cílové hodnoty:** body indexů, přesné odhady kurzů, sazeb a ceny ropy. Stačí směr („akciím by se mělo znovu dařit“). Autor vyškrtl i „spíš jednociferně“.
+- **Žádné názvy bank a analytických domů, žádné výsledky jednotlivých firem.** Firma jen tehdy, když je sama událostí roku (vstup OpenAI na burzu), nebo když bez jména vzniká otázka „kdo to je“ (růst zisků bez Nvidie a Micronu).
 - **Podrobná politika:** průzkumy, stranické šance, spekulace o odvolání. Politika jen tehdy, když se propíše do dluhopisů, ropy, obchodu nebo zisků.
 - **Jistoty a přísliby výnosu.**
 - **Portu a jeho produkty.** Kde může mít autor nebo Portu na tématu zájem, řekni to v chatu.
@@ -139,7 +139,7 @@ Pro další rok nebo jiné médium navrhni novou.
 
 **Obsah**
 1. Dá se páteřní otázka i odpověď na ni říct jednou větou? Vrací se k ní závěr?
-2. Je dotažené aspoň jedno domino? Je v textu paradox nebo přiznaný omyl?
+2. Je dotažené aspoň jedno domino? Je v textu paradox nebo nenaplněné očekávání?
 3. Je jasné, co trh čeká a v čem se autor liší?
 4. Sedí směr indexu s tím, co text říká o ziscích, ocenění a sazbách?
 5. Co z každé věty o budoucnosti plyne o ceně? Říká to, co si autor myslí?
@@ -169,6 +169,12 @@ Pro další rok nebo jiné médium navrhni novou.
 - 28. 12. 2026: jiné médium nesmí poznat, že dostalo stejný text. Zkrácená kopie ani text od nuly bez vazby na jeho názory nestačí.
 - 28. 12. 2026: těžiště je příští rok, události k aktuálnímu dni včetně geopolitiky.
 - 28. 12. 2026: první verze výhledu 2027 (karta 3 Google Dokumentu) byla málo poutavá a zněla jako AI. Vzorem stylu je Patria (kapitola 4).
-- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí a přiznaného omylu v úvodu. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`, na hodnocení stylu se čeká.
-- 29. 12. 2026: před otevřením omylem si přečti autorův skutečný loňský text. Omyl i to, co vyšlo, musí sedět s tím, co opravdu napsal.
+- 29. 12. 2026: osnovu s otázkou „Kdo to všechno zaplatí?“ autor schválil včetně tří návrhů odpovědí. Přiznaný omyl z úvodu pak při úpravách vyškrtl. Druhá verze výhledu je ve `vystupy/akciove-vyhledy/2026-12-29-vyhled-2027.md`, na hodnocení stylu se čeká.
 - 29. 12. 2026: autor se ptal, jestli je ve výhledu to nejdůležitější ze vzorových textů. Nebylo. Před odevzdáním proto projdi hlavní myšlenky podkladů jednu po druhé a u každé rozhodni, jestli v textu je, nebo proč ne. U umělé inteligence nestačí, kdo ji zaplatí, patří tam i to, jestli si na investice vydělá, a co by zklamání udělalo s ekonomikou.
+- 29. 12. 2026 (autorovy úpravy a komentáře ve výhledu 2027):
+  - **Jedna událost není osa výhledu.** Zastavená stavba smí posloužit jako příklad, závěr na ní stát nesmí („byla to jedna stavba a jedna nervozita“).
+  - **Závěr musí být konkrétní.** „Pokud se peníze najdou snadno“ a „začnou věřitelé couvat“ jsou vágní. Napiš, co se stane se zisky, investicemi a akciemi, když to vyjde a když ne, a ke které možnosti se autor přiklání.
+  - **Méně dramatu a point.** Autor vyškrtl „cesta k němu byla úplně jiná“ a „tohle je cesta, po které by se to stalo“, „hrozivě“ změnil na „pozoruhodně“.
+  - **Přesnost a míra jistoty:** „chtějí si půjčit“ místo „půjčí si“, „pravděpodobně“, „příliš“, „americký desetiletý státní dluhopis“ místo „státní dluhopis“, „rychlý pokles výnosů“. Měna posiluje, nezdražuje.
+  - **Výchozí stav ověř, než napíšeš „znovu“.** Věta „aby se tankery v Hormuzském průlivu znovu zastavily“ tvrdila, že provoz je normální, a nebyl. U každého rizika nejdřív řekni, jak na tom věc je dnes.
+  - Po autorových úpravách zkontroluj shodu (Fed zvedl) a oprav jen jisté chyby. Věcné námitky mu napiš.

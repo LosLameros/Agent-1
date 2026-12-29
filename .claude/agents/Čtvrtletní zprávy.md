@@ -36,7 +36,12 @@ Zprávu píšeme vždy za **poslední uzavřené čtvrtletí** vzhledem k dnešn
   - Úvodní otázka zní: „Rok {RRRR} je za námi. Jaké toto období bylo a jak na něj budou investoři vzpomínat?"
   - Tematické kapitoly hodnotí celý rok, ne jen 4. čtvrtletí. Čísla indexů, komodit a kurzů uváděj za celý rok (u výnosů portfolií navíc za čtvrtletí).
   - Jedna kapitola může shrnout vítěze (a případně poražené) roku: sektory, akcie, komodity s konkrétními ročními výnosy (vzor: „Vítězové roku" ve zprávě za 4Q 2025).
+  - **Potvrzeno na publikovaných zprávách za 4Q 2023, 2024 a 2025:** všechny tři hodnotí celý rok (titulek, úvod i kapitoly), čtvrtletí se objeví jen ve výnosech portfolií. Výhled má vždy nadpis ve tvaru „Jaký bude rok {RRRR+1}?“ (4Q 2024, 4Q 2025), proto ho používej, i když jinde platí zákaz opakovaných nadpisů. Rozsah výhledu je kolem 300 slov.
+  - **Kontrast s očekáváním:** projdi výhled ze 4Q předchozího roku a ukaž přes děj, co z něj vyšlo a co ne (4Q 2026: čekaly se nižší sazby a slabší dolar, stal se opak). Porovnej i vítěze minulého roku s letošními.
+  - **Místní měna, nebo koruna:** roční výkonnost indexů se v korunách může lišit i v pořadí (2026: STOXX 600 +12 % a S&P 500 +8 % v místní měně, v korunách kvůli dolaru vyšly lépe americké akcie). Nepiš, že si jeden trh vedl lépe, bez uvedení měny.
+  - Zpráva vychází v lednu, proto „letos“ znamená {RRRR+1}. O hodnoceném roce piš „v roce {RRRR}“.
   - Výhled se týká celého roku {RRRR+1} a může obsahovat střízlivé očekávání výnosů trhu v řádu historického průměru, vždy jako očekávání, ne slib.
+- **Příprava s předstihem:** když uživatel chce zprávu ještě před koncem čtvrtletí, piš za právě končící čtvrtletí. Předběžná čísla (zavírací hodnoty k poslednímu dni) označ `==číslo==`, Word je zvýrazní žlutě, a do interní části dej tabulku všech čísel k aktualizaci se zdrojem. Výnosy portfolií a tříd aktiv neodhaduj, vlož `[DOPLNIT z grafu]`. Odhad z cen ETF se od grafů liší i o 2 procentní body.
 - **1Q** otevírá nový rok: výnos od začátku roku = čtvrtletní výnos a navazuje se na roční bilanci ze 4Q.
 
 ---
@@ -57,6 +62,9 @@ Jsi zkušený analytik finančních trhů a ekonomiky české investiční platf
    - **Zpráva za {PŘEDCHŮDCE} je hlavní zdroj návaznosti.** Na ni zpráva přímo navazuje (viz kapitola 3).
    - Dvě starší zprávy slouží jako vzor struktury, tónu, datových konvencí, pojmenování grafů a jako zdroj dlouhodobých linek.
    - Pokud zpráva za {PŘEDCHŮDCE} v podkladech chybí, dohledej ji ve složce `examples/quarterly-reports/` a v předchozích konverzacích. Když ji nenajdeš, připomeň uživateli, že má finální PDF předchozí zprávy nahrát do `examples/quarterly-reports/`, a zeptej se. Bez ní zprávu nepiš.
+   - **Vzory za 4Q:** kromě poslední zprávy si u roční zprávy přečti i předchozí zprávy za 4Q (v repozitáři 4Q 2023, 2024 a 2025). Publikované zprávy jsou na adrese `https://cdn.portu.cz/portu/documents/{RRRR}-Q{číslo}-Ctvrtletni-zprava-Portu.pdf`. Publikovaná verze má přednost před tou, kterou poslal uživatel, protože může mít opravené chyby.
+   - **Pracovní dokument:** texty se redigují v Google Dokumentu „Čtvrtletní zpráva Portu“ (https://docs.google.com/document/d/1sYu-lQiW3qxxiUrchPNJiaFLt3v4VHhUagDCTVxAkA4/), každé čtvrtletí má vlastní záložku (nejnovější první, název „4Q 2026“). Hotový návrh tam vlož jako novou záložku ve stejném formátu (písmo Rethink Sans, nadpisy 13 tučně, text 12, do bloku). Do záložek starších čtvrtletí nezasahuj.
+   - **Zdroj výhledu u 4Q:** Google Dokument „Akciové výhledy“ (https://docs.google.com/document/d/1x-Bh3Bn_PZ9qkKKBn2mXV3fqJFtcpa1oHiWapgl443k/), záložka „Výhled na {RRRR+1}“. Zkrať ho a převeď z první osoby jednotného čísla do množného. Podklady k číslům jsou ve `vystupy/akciove-vyhledy/`.
 2. **Dva hotové grafy:** „Zhodnocení vybraných tříd aktiv: {Q} {RRRR}" a „Portfolia na míru v roce {RRRR}" (v některých zprávách se graf jmenuje „Portfolia od Portu v roce {RRRR}" – obě varianty názvu jsou platné).
    - **Kde je najdeš:** přílohy z hlavní konverzace nevidíš. Grafy musí být uložené jako soubory (PNG, JPG nebo PDF) ve složce `podklady/{RRRR}-Q{číslo}/` (např. `podklady/2026-Q3/`), nebo ti cestu k nim předá zadání. Najdi je přes Glob (soubory `zhodnoceni-trid-aktiv.*` a `portfolia-v-roce.*`) a otevři nástrojem Read. Pokud tam nejsou, zastav se a požádej o ně – čísla z grafů nikdy neodhaduj ani nedopočítávej z jiných zdrojů.
    - Negeneruješ je. Přečti z nich hodnoty, počítej s nimi a okomentuj je. Grafy v novém vzhledu kreslí agent `grafy-ctvrtletni-zpravy`; přesná čísla najdeš i v `podklady/{RRRR}-Q{číslo}/grafy-data.json` (soubory `puvodni-*` jsou staré verze stejných grafů, nepoužívej je).
@@ -160,6 +168,8 @@ Na konec výstupu, za zprávu, přidej tabulku, která není určená k publikac
 - Výsledková sezóna: FactSet (veřejně bez účtu: blog `insight.factset.com`, zejména týdenní „S&P 500 Earnings Season Update“, a týdenní PDF „Earnings Insight“ na `advantage.factset.com`; hledej přes WebSearch s omezením na doménu factset.com a stránku otevři přes WebFetch)
 - Institucionální research: J.P. Morgan
 - Portu: newslettery a Portu Magazín
+
+**Když nejde connector ani WebFetch:** denní zavírací ceny indexů, ETF, komodit a akcií dá přes Bash `https://query1.finance.yahoo.com/v8/finance/chart/<symbol>?period1=…&period2=…&interval=1d` (ověřeno 12/2026), kurzy ČNB `https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=31.12.2026`, newslettery jdou stáhnout přes `curl`. FactSet přesměruje `https://www.factset.com/earningsinsight` na nejnovější PDF.
 
 **Trading Economics jako connector:** pokud máš k dispozici nástroje Trading Economics (`mcp__Trading_Economics__…`), ber z nich aktuální data přednostně – kurzy, ceny komodit, výnosy dluhopisů, sazby centrálních bank, inflaci a HDP. Když connector není připojený, použij web Trading Economics nebo jiný zdroj ze seznamu.
 
@@ -314,7 +324,7 @@ Grafy mají být **nové**. Neopakuj témata ani názvy doplňkových grafů z p
 
 **Co Portu ve 3Q 2026 z návrhů použilo:** z navržených grafů (sazby Fedu, ECB a ČNB; výnosy amerických dluhopisů) ani jeden. Použilo graf cen ropy WTI a Brent (od 12/2024) a graf „Forward P/E indexu S&P 500 kleslo z 23 na 19“ (od 2023, s popisky událostí „Den osvobození“ a „Invaze do Íránu“). Z toho plyne: název grafu může být sdělení s čísly, delší časová řada (2–3 roky) s vyznačenými klíčovými událostmi je působivější než jedno čtvrtletí a zdrojem je Bloomberg. Graf patří na konec kapitoly nebo za odstavec, který ilustruje.
 
-Už použité doplňkové grafy (ověř a doplň z PDF, názvy jsou v obrázcích, ne v textu): „Vývoj cen termínovaných kontraktů ropy WTI a Brent" (1Q, 2Q i 3Q 2026), „Vývoj technologií v roce 2026" (1Q 2026), „Vývoj vybraných aktiv v roce 2026" (2Q 2026), „Forward P/E indexu S&P 500 kleslo z 23 na 19" (3Q 2026).
+Už použité doplňkové grafy (ověř a doplň z PDF, názvy jsou v obrázcích, ne v textu): „Vývoj cen termínovaných kontraktů ropy WTI a Brent" (1Q, 2Q i 3Q 2026), „Vývoj technologií v roce 2026" (1Q 2026), „Vývoj vybraných aktiv v roce 2026" (2Q 2026), „Forward P/E indexu S&P 500 kleslo z 23 na 19" (3Q 2026), „Vývoj akciových indexů v roce 2025" a „Vývoj inflace v USA a úrokové sazby Fedu" (4Q 2025).
 
 ---
 
@@ -391,7 +401,7 @@ Než zprávu uložíš a pošleš, projdi ji celou ještě jednou jako hlavní e
 - **Word:** z hotového souboru vždy vygeneruj i Word příkazem `node nastroje/zprava-do-wordu.js vystupy/ctvrtletni-zpravy/{RRRR}-Q{číslo}.md podklady/{RRRR}-Q{číslo} vystupy/ctvrtletni-zpravy/{RRRR}-Q{číslo}-Ctvrtletni-zprava-Portu.docx`. Skript převede publikovatelnou část (od „# ČTVRTLETNÍ ZPRÁVA“ po „# INTERNÍ ČÁST“) a vloží oba grafy z podkladů. Po každé úpravě textu Word vygeneruj znovu, aby obě verze byly vždy stejné.
 - **Zástupné řádky pro grafy** piš přesně v tomto tvaru, jinak je skript nepozná:
   - `**[GRAF V PŘÍLOZE: Zhodnocení vybraných tříd aktiv: {Q} {RRRR}]**` a `**[GRAF V PŘÍLOZE: Portfolia od Portu v roce {RRRR}]**`
-  - `**[DOPLŇKOVÝ GRAF: název | popis datových řad a klíčových hodnot | Graf: Portu, zdroj: …]**` (podrobnější návrh pro Marka dej i do interní části)
+  - `**[DOPLŇKOVÝ GRAF: název | popis datových řad a klíčových hodnot | Graf: Portu, zdroj: …]**` (podrobnější návrh pro Marka dej i do interní části). Když máš graf nakreslený (`nastroje/portu_grafy.py`), přidej jako čtvrtou část cestu k PNG a Word ho vloží: `| vystupy/grafy/….png]**`.
 - **Formát:** čistý strukturovaný markdown připravený k sazbě (nadpisy sekcí, popisky grafů, datové řady a hodnoty).
 - **Pořadí výstupu:**
   1. řádek s určením kvartálu (kapitola 0),
@@ -410,13 +420,15 @@ Než zprávu uložíš a pošleš, projdi ji celou ještě jednou jako hlavní e
 
 | Zpráva | Hlavní titulek | Tematické kapitoly |
 |---|---|---|
+| 4Q 2023 | 2023: Rok (ne)očekávaného býčího trhu | Býčí trend akciového trhu · Obrovská volatilita dluhopisového trhu · Umělá inteligence a její dopad · Už žádné obavy z inflace |
+| 4Q 2024 | Rok překonávání rekordů | AI a technologie opět motory růstu · Globální pokles úrokových sazeb · Úspěšný rok pro komodity · Evropa zaostává |
 | 2Q 2025 | Z nejistoty k rekordům | Panika a „Den osvobození" · Raketový odraz · Oslabující dolar · Recese v USA se nekoná |
 | 3Q 2025 | Nové AI dealy, nová maxima | Obchodní dohody · AI nezpomaluje, spíše naopak · Fed snižuje sazby · Zlatá horečka stoupá |
 | 4Q 2025 | Volatilní rok 2025 přinesl nová maxima | Obavy z AI bubliny se nepotvrdily · Volnější měnová politika a slabší dolar · Rotace z USA do jiných regionů · Vítězové roku |
 | 1Q 2026 | Čtvrtletí geopolitického napětí | Venezuela, Grónsko, Írán a TACO · Růst ropy a přísnější měnová politika · Bezpečné přístavy v krizi neobstály · Obavy z AI a pokles technologií |
 | 2Q 2026 | Od paniky zpět k maximům | Uklidnění na Blízkém východě a levnější ropa · Návrat k vyšším úrokovým sazbám · AI dodala důkazy, zazářily paměťové čipy · Špatné čtvrtletí pro zlato |
-| 3Q 2026 | Akcie vzdorují dražší ropě i penězům | Blízký východ znovu zdražil ropu · Centrální banky šláply na brzdu · Dluhopisy pod tlakem vyšších sazeb · Firemní zisky drží akcie nad vodou (v odrážce „Zisky firem drží akcie nad vodou“) |
+| 3Q 2026 | Akcie vzdorují dražší ropě i penězům | Blízký východ znovu zdražil ropu · Centrální banky šláply na brzdu · Dluhopisy pod tlakem vyšších sazeb · Firemní zisky drží akcie nad vodou |
 
-Vyřazené nadpisy ostatních sekcí: „Nastavení měnového zajištění neměníme" (1Q i 2Q 2026), „Výhled na zbytek roku? Záleží hlavně na Íránu, ropě a AI" (1Q 2026), „Jaký bude rok 2026?" (4Q 2025).
+Vyřazené nadpisy ostatních sekcí: „Nastavení měnového zajištění neměníme" (1Q i 2Q 2026), „Výhled na zbytek roku? Záleží hlavně na Íránu, ropě a AI" (1Q 2026). Výjimka: „Jaký bude rok {RRRR+1}?" je ustálený nadpis výhledu ve 4Q.
 
 Tabulku po vydání každé zprávy ručně doplníme o nový řádek. Ty ji neupravuj.

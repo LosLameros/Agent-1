@@ -410,7 +410,8 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
                format_x="%m/%Y", interval_mesicu=6, interval_let=1, anotace=None, nadpis=None,
                rozsah_x=None, schody=(), popisky_konec=False, mista_konec=None, jednotka_konec=None,
                jazyk="cs", hlavicka=None, vypln=None, prvni_mesic=None,
-               tloustka_cary=3.5, podnadpis=None, vrchol=False, hladina=None, poznamka=None):
+               tloustka_cary=3.5, podnadpis=None, vrchol=False, hladina=None, poznamka=None,
+               konec_tucne=False):
     """Časové řady (styl „Ropa WTI a Brent“, „Forward P/E“).
 
     x            – seznam datumů (datetime/date) společný všem řadám
@@ -433,6 +434,7 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
     schody       – názvy řad kreslených schodovitě (sazby centrálních bank platné do další změny)
     popisky_konec – poslední hodnota každé řady vpravo za koncem čáry („3,75 %“); u více řad
                     v barvě řady a blízké hodnoty automaticky odsunuté od sebe
+    konec_tucne  – koncové popisky u více řad tučně a o něco větší
     mista_konec  – desetinná místa koncového popisku; None = 1, u hodnot typu 3,75 dvě
     jednotka_konec – jednotka koncového popisku, když se liší od osy (např. 'b.' u indexu – mezeru před ní doplní cislo())
     """
@@ -508,7 +510,8 @@ def spojnicovy(x, rady: dict, osa_y, jednotka="", mista_osa=0, zdroj=ZDROJ, barv
                 mista = mista_konec
             popisky.append(ax.annotate(cislo(h, mista, jednotka if jednotka_konec is None else jednotka_konec), (rozsah_x[1] if rozsah_x else x[-1], pozice[k] - posun),
                         xytext=(12 / PT, 0), textcoords="offset points", ha="left", va="center",
-                        fontsize=PISMO_HODNOTA, annotation_clip=False,
+                        fontproperties=_TUCNE if konec_tucne else _REGULAR,
+                        fontsize=PISMO_HODNOTA * (1.1 if konec_tucne else 1), annotation_clip=False,
                         color=barvy[k] if len(konce) > 1 else TEXT_TMAVY))  # u více řad v barvě řady
     # tmavá spodní osa; když řada klesá pod nulu, je tmavá místo ní čára nuly
     ax.axhline(0 if osa_y[0] < 0 < osa_y[1] else osa_y[0], color=ZAKLADNA, linewidth=2 * 72 / DPI, zorder=2)

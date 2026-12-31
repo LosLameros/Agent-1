@@ -1,7 +1,7 @@
 """Čistá výkonnost portfolií 3, 6 a 10 (CZK) v roce 2026 a od roku 2018 do 30. 12. 2026, s nadpisem podle vzoru, jen CZ.
 
 Data (podklady/portfolia/):
-- rok 2026: PortuCZK_ModelPortfolios_44.xlsx, list Cumulative return (počítá od 31. 12. 2025). Řádek 31. 12. je jen kopie
+- od 1. 1. 2026 (ten den = 0 %): PortuCZK_ModelPortfolios_44.xlsx, list Cumulative return (soubor počítá od 31. 12. 2025). Řádek 31. 12. je jen kopie
   30. 12. (den ještě není doplněný), proto grafy končí 30. 12.
 - od 1. 1. 2018 (ten den = 0 %): soubor _44 historii nemá, řada je z _43 do 29. 12. a den 30. 12. je dopočtený denním výnosem ze souboru _44
   (v _43 je 30. 12. jen kopie 29. 12.).
@@ -35,12 +35,16 @@ letos = {d: v for d, v in nacti("cz-model-portfolia-3-6-10-2026-k-2026-12-31.csv
 dlouha = {d: v for d, v in nacti("cz-model-portfolia-3-6-10-2018-k-2026-12-30.csv").items() if d < KONEC}
 dlouha[KONEC] = [((1 + x / 100) * (1 + b / 100) / (1 + a / 100) - 1) * 100
                  for x, a, b in zip(dlouha[KONEC - DEN], letos[KONEC - DEN], letos[KONEC])]
-zaklad = dlouha[dt.date(2018, 1, 1)]  # graf od roku 2018 začíná nulou 1. 1. 2018, aby seděl s nadpisem
-dlouha = {d: [((1 + x / 100) / (1 + z / 100) - 1) * 100 for x, z in zip(v, zaklad)]
-          for d, v in dlouha.items() if d >= dt.date(2018, 1, 1)}
+
+def od_data(rada, start):
+    """Řada od daného dne, ten den = 0 %, aby graf seděl s nadpisem."""
+    return {d: [((1 + x / 100) / (1 + z / 100) - 1) * 100 for x, z in zip(v, rada[start])] for d, v in rada.items() if d >= start}
+
+
+letos, dlouha = od_data(letos, dt.date(2026, 1, 1)), od_data(dlouha, dt.date(2018, 1, 1))
 
 for rok, rada, nadpis, od, osa, kw in (
-        ("2026", letos, "Čistá výkonnost portfolií od Portu v roce 2026", "31. 12. 2025", (-5, 20, 5),
+        ("2026", letos, "Čistá výkonnost portfolií od Portu v roce 2026", "1. 1. 2026", (-5, 20, 5),
          dict(format_x="mesic-kratce", interval_mesicu=1)),
         ("2018", dlouha, "Čistá výkonnost portfolií od Portu od roku 2018", "1. 1. 2018", (-40, 140, 20),
          dict(format_x="%Y", interval_let=1))):

@@ -28,7 +28,7 @@ Po #471 (18. 12.): 1 návrh prošel beze změny, 7 s drobnými úpravami, 3 kole
 - **Tržní pohyb z počátku týdne před odesláním zastará.** Ropa klesla o 6 %, pak během týdne vzrostla o 8 % a kolegové odstavec přepsali. Ověř v den odeslání, zda příběh ještě platí, a nepoužívej zdroje konkurence (Patria).
 - **Vlastní úvod si napsali sami.** Moje shrnutí týdne („Tento týden patřil umělé inteligenci a centrálním bankám“) nepoužili, viz sekce níže.
 
-Po #473 (31. 12., závěrečný newsletter): jiný formát, vlastní prompt je v `prompts/zaverecny-newsletter.md`. Pro týdenní vydání si z něj vezmi:
+Po #472 (31. 12., závěrečný newsletter): jiný formát, vlastní prompt je v `prompts/zaverecny-newsletter.md`. Pro týdenní vydání si z něj vezmi:
 
 - **Zvláštní vydání stav na loňské předloze**, ne na vlastním konceptu. Moje dva hravé nápady šly pryč, zůstala až verze v loňském tónu.
 - **Méně hříček, více lidské řeči v částech o Portu.** „Více lidské a méně AI“ znamená klidné plné věty. Hutný obrat spojující dva abstraktní pojmy kolegové označí za kostrbatý, napiš konkrétně, co klient může udělat. (Openerů a glos u týdenních zpráv se to netýká.)
@@ -120,7 +120,7 @@ Vypadávají: souhrny pádů a růstů trhu z minulého týdne, regionální bur
 | 2026-12-04 (#469) | 13 témat | 3 (Fed, eurozóna, Španělsko) | 4 (Francie, ropa, CSG, rafinerie) | 6 (Buffett, Huang, bitcoin, Alphabet, OpenAI, + nadpis) | 0 | Rozbor dělán v pátek hned po odeslání, na pokyn uživatele; páteční ranní stav porovnán ručně. Skript hlásí „vyřazeno“ u Huanga a rafinerií jen kvůli novému openeru. Kolegové dopsali úvod, 4 odstavce (OECD, WEF, německá vesmírná obrana, miliardáři UBS), větu o Anthropicu a Co nového v Portu. Buffett vznikl až na pokyn uživatele. Návrh pro uživatele: pravidlo „makro mezi prvních 5 odstavců“ v `monitoring-zprav.md` kolegové nedodrželi (Fed 8., eurozóna 6.). |
 | 2026-12-11 (#470) | 15 návrhů | 2 (Potter, čipy předběhly ropu) | 2 (Elektro, Time) | 1 (Kressová) + 5 výrazně přestavěných (Fed, Nvidia ×2, Nscale, Musk) | 2 (trh práce, Nvidia kontroluje sama sebe) | Skript hlásí „vyřazeno“ i u Fedu, Nvidie, Nscale, Wall Street a Muska, ale jde o přepsané odstavce se stejným tématem. Kolegové dopsali Červený čtvrtek, Zlato ztrácí lesk, českou inflaci a Co nového v Portu. V archivu 2026-12-11 byl omylem odstavec o ropě z 12. 12., přesunut do 2026-12-18. |
 | 2026-12-18 (#471) | 16 návrhů | 1 (Meta, jen opener) | 7 (Oracle, Buffett, dotcom, Micron, ČNB, ropa, Čipové příměří) | 3 (AI na plyn, Indie, Čipová úleva) | 2 (Bank of England, můj úvod); skript hlásí 5, ale ropa, Lagardeová a Indie–EU jsou sloučené do odstavců kolegů | Kolegové psali sami ECB, zákaz čínských aut, TikTok, texaské čipy, úvod a „Co nového v Portu“. Odstavec o ropě zastaral (obrat trhu) a byl postaven na zdroji konkurence. |
-| 2026-12-31 (#473) | závěrečný, 3 celé verze | 54 z 84 vět třetí verze | 19 vět | zbytek přepsán nebo vypadl | verze 1 a 2 téměř celé | Není to týdenní vydání, neporovnávej ho s ním skriptem. Ruční rozbor je v `vystupy/newsletter-uceni/rozbory/2026-12-31-rucni-rozbor.md`, v pondělí jen doplň případné změny po 31. 12. |
+| 2026-12-31 (#472) | závěrečný, 3 celé verze | 54 z 84 vět třetí verze | 19 vět | zbytek přepsán nebo vypadl | verze 1 a 2 téměř celé | Není to týdenní vydání, neporovnávej ho s ním skriptem. Ruční rozbor je v `vystupy/newsletter-uceni/rozbory/2026-12-31-rucni-rozbor.md`, v pondělí jen doplň případné změny po 31. 12. |
 
 ## Jak tento soubor aktualizovat (pondělní analýza)
 

@@ -1,6 +1,6 @@
-# Rozbor závěrečného newsletteru #473 (31. 12. 2026)
+# Rozbor závěrečného newsletteru #472 (31. 12. 2026)
 
-Porovnání mých verzí s kartou po všech úpravách (stav při zápisu rozboru, před odesláním se ještě může změnit). Zdroj: `navrhy/2026-12-31.md`, finále: `examples/zaverecny-newsletter/2026-12-31-473.md`. Věty počítané z archivu, u třetí verze v něm chybí závěr s kocourem a přáním.
+Porovnání mých verzí s kartou po všech úpravách (stav při zápisu rozboru, před odesláním se ještě může změnit). Zdroj: `navrhy/2026-12-31.md`, finále: `examples/zaverecny-newsletter/2026-12-31-472.md`. Věty počítané z archivu, u třetí verze v něm chybí závěr s kocourem a přáním.
 
 | Verze (čas v archivu) | Koncept | Vět v archivu | Beze změny ve finále | S drobnou úpravou |
 |---|---|---|---|---|

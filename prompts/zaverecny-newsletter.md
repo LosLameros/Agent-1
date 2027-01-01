@@ -2,7 +2,7 @@
 
 Použij pro poslední vydání roku a pro každé „spíše produktové“ vydání, které shrnuje delší období. **Není to kratší týdenní newsletter.** Je to dopis investorkám a investorům: ohlédnutí, čísla Portu, novinky, bezpečnost, trhy, výhled a rozloučení.
 
-- Vzor (finální podoba #473): `examples/zaverecny-newsletter/2026-12-31-473.md`
+- Vzor (finální podoba #472): `examples/zaverecny-newsletter/2026-12-31-472.md`
 - Co se měnilo a proč: `vystupy/newsletter-uceni/rozbory/2026-12-31-rucni-rozbor.md`
 - Dál platí: `prompts/uceni-z-newsletteru.md`, `prompts/korektor-mikulas.md`. Pravidla pro týdenní zprávy (openery, 12–20 zpráv, délka 5,5 řádku) tady **neplatí**.
 
@@ -28,7 +28,7 @@ Použij pro poslední vydání roku a pro každé „spíše produktové“ vyd�
 10. **Výhled:** jedna hlavní otázka → kdo to unese a kdo ne → akcie → ropa, inflace, sazby → Česko.
 11. **Odlehčená předpověď** (kocour), předsevzetí, poděkování, přání.
 
-Finále #473 má zhruba 1 700 slov. Týdenní limity délky odstavce tu neplatí, ale když odstavec řeší dvě věci, rozděl ho.
+Finále #472 má zhruba 1 700 slov. Týdenní limity délky odstavce tu neplatí, ale když odstavec řeší dvě věci, rozděl ho.
 
 ## 3. Tón: lidsky a věcně
 

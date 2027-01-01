@@ -123,6 +123,8 @@ Denně hned po hlídacím psu `python3 -I nastroje/hlidac-cen.py`: ceny všech b
 
 Poznámky mezonet, WC zvlášť, přes kuchyň, přes obývák a průchozí pokoj čte `nastroje/z-inzeratu.py` z textu inzerátu (volá ho `byty-do-tabulky.py`, denně nejvýš 120 nových inzerátů, výsledek v `podklady/byt/z-inzeratu.txt`, commitnout). Chybějící poznámka neznamená, že to tak není. Co zjistíš z plánku nebo fotek, má přednost: přepiš značky u bytu v tom souboru.
 
+Opakované zlevnění (podruhé, potřetí…) počítá `hlidac-cen.py` z historie od 29. 12. 2026: ve výpisu začíná „ZNOVU“, v Sheetu je ve sloupci Stav „zlevněno 2×“ a v poznámce celá řada cen. Znovu vložený inzerát pod novým číslem se počítá od začátku.
+
 ### Google Sheet s byty (od 1. 1. 2027)
 [Byty v Praze – nabídka a změny cen](https://docs.google.com/spreadsheets/d/1lAdvzTHLo1iX--S-65jbCywQdWWZrDF43d5UgnpGFsE/edit) na Disku uživatele. Listy Podle mých podmínek, Všechny byty, Zlevněné, Probírané byty a Vysvětlivky se přepisují denně. List **Moje poznámky** je uživatelův (číslo inzerátu, hodnocení, poznámka; do listů se dotahuje vzorcem), nikdy ho nemaž ani nepřepisuj. List **Facebook** je ruční (uživatel pošle odkaz, text nebo screenshot, agent ho zapíše; Facebook automatické čtení skupin zakazuje). Odkaz na Sheet se nemění, nikdy nezakládej nový.
 

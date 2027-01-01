@@ -47,7 +47,8 @@ VYSVETLIVKY = [
     ("Aktualizováno", None),
     ("Co tu je", "Byty 3+kk, 3+1 a 4+kk od 65 m² k prodeji v Praze na Sreality. Nabídka a ceny se stahují jednou denně ráno."),
     ("Cena", "Aktuální cena z inzerátu. Prázdná znamená cenu na dotaz."),
-    ("Cena předtím, Cena potom", "Vyplněné jen u bytů, které zlevnily."),
+    ("Stav", "Zlevněno 2× a víc znamená opakovanou slevu. Celá řada cen je v poznámce."),
+    ("Cena předtím, Cena potom", "Vyplněné jen u bytů, které zlevnily. Při opakované slevě platí pro tu poslední."),
     ("Kdy zlevněno", "Ceny se sledují od 29. 12. 2026. U starších slev Sreality ukazují předchozí cenu bez data."),
     ("Dnů do zlevnění", "Počet dnů od vložení inzerátu do zlevnění. Když makléř inzerát vloží znovu, počítá se od začátku."),
     ("Kč za m²", "Cena dělená plochou z inzerátu. Někteří makléři do plochy počítají i lodžii nebo sklep."),
@@ -70,16 +71,20 @@ def datum(text):
     return f"{d.day}. {d.month}. {d.year}"
 
 
-def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky, znacky):
+def radek(x, cislo, zmeny, panel, cihla, stav_domu, probirane, panelaky, znacky):
     l = x["locality"]
     m2 = re.search(r"(\d+)\s*m²", x["advert_name"])
     praha = re.search(r"Praha (\d+)", l.get("district") or "")
     cena = ceny.cena(x)
     metr = ceny.pes.za_metr(cena, x["advert_name"])
     pozn = []
+    zmena = zmeny[-1] if zmeny else None
     sleva = zmena if zmena and zmena["rozdil"] and int(zmena["rozdil"]) < 0 and int(zmena["nova"]) == cena else None
     if zmena and not sleva and zmena["rozdil"] and int(zmena["nova"]) == cena:
         pozn.append(f"zdraženo z {ceny.kc(int(zmena['stara']))} Kč")
+    pocet, znovu = ceny.opakovane(zmeny) if sleva else (0, "")
+    if znovu:
+        pozn.append(znovu)
     if not cena:
         pozn.append("cena na dotaz")
     if 0 < metr < 60_000:
@@ -95,14 +100,14 @@ def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky, znacky)
     kdy = ""
     if sleva:
         if sleva["od_kontroly"][:2] != "20":
-            kdy = "před 29. 12. 2026"
+            kdy = "před 29. 12. 2026" if sleva["zjisteno"] <= "2027-01-01" else f"před {datum(sleva['zjisteno'])}"
         else:
             do = sleva["upraveno"] if sleva["od_kontroly"] <= sleva["upraveno"] <= sleva["zjisteno"] else sleva["zjisteno"]
             kdy = datum(do) if do == sleva["od_kontroly"] else f"do {datum(do)}"
             if datetime.date.fromisoformat(sleva["zjisteno"]) - datetime.date.fromisoformat(sleva["od_kontroly"]) <= datetime.timedelta(1):
                 kdy = datum(do)
     return [
-        "zlevněno" if sleva else "v nabídce", x["category_sub_cb"]["name"], int(m2[1]) if m2 else None,
+        ("zlevněno" if pocet < 2 else f"zlevněno {pocet}×") if sleva else "v nabídce", x["category_sub_cb"]["name"], int(m2[1]) if m2 else None,
         int(praha[1]) if praha else None, l.get("citypart"), l.get("street"), cena or None,
         int(sleva["stara"]) if sleva else None, int(sleva["nova"]) if sleva else None, None, None, None,
         kdy or None, int(sleva["dnu_v_nabidce"]) if sleva and sleva["dnu_v_nabidce"] else None,
@@ -160,7 +165,7 @@ def main():
     posledni = {}
     with ceny.ZMENY.open(newline="") as f:
         for z in csv.DictReader(f):
-            posledni[z["cislo"]] = z
+            posledni.setdefault(z["cislo"], []).append(z)
     pryc = set(d["nevhodne"])
     panel, cihla = (set(ceny.nabidka(q)) for q in ("&building_type=5", "&building_type=2"))
     stav_domu = {c: nazev for nazev, k in STAV_DOMU.items() for c in ceny.nabidka(f"&building_condition={k}")}

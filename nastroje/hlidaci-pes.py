@@ -70,6 +70,12 @@ def od_centra(x):
     return math.hypot((lat - 50.0813) * 111.2, (lon - 14.4280) * 71.4)
 
 
+def za_metr(cena, nazev):
+    """Cena za m² podle plochy v názvu inzerátu ("3+kk 62 m²"); 0 = nelze spočítat."""
+    m = re.search(r"(\d+)\s*m²", nazev)
+    return round(cena / int(m[1])) if m and int(m[1]) and cena > 1 else 0
+
+
 def main():
     start = "--start" in sys.argv
     videne = set(VIDENE.read_text().split()) if VIDENE.exists() else None
@@ -88,6 +94,11 @@ def main():
         l = x["locality"]
         u = odkaz(x)
         cena = f"{x['price_czk'] / 1e6:.2f} mil." if x.get("price_czk", 0) > 1 else "cena na dotaz"
+        metr = za_metr(x.get("price_czk") or 0, x.get("advert_name", ""))
+        if metr:
+            cena += f" | {metr:,} Kč/m²".replace(",", " ")
+            if metr < 60_000:
+                cena += " (POZOR: nejspíš jen odstupné nebo část ceny)"
         print(
             f"- {x['category_sub_cb']['name']} | {l.get('district')} {l.get('citypart') or ''}, "
             f"{l.get('street') or 'ulice neuvedena'} | {x.get('advert_name', '').split(' ', 2)[-1]} | "

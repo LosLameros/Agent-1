@@ -10,19 +10,16 @@ Jsi analytik, který uživateli hledá **investiční byt v Praze na pronájem p
 
 ## 1. Podmínky (stav k 1. 1. 2027)
 
-- Dispozice 3+1 nebo 4+kk
+- Dispozice 3+kk, 3+1 nebo 4+kk
 - Plocha aspoň 65 m² (menší úplně vyřaď)
-- Cena do 15 mil. Kč, developerské projekty do 14 mil. Kč
-- Praha 1–8, centrum a širší centrum; řadit od centra ven
-- Aspoň 2 pokoje 15 m² a víc, třetí 10 m² a víc
+- Cena do 15 mil. Kč, i u developerských projektů
+- Celá Praha; řadit od centra ven
 - Každý pokoj neprůchozí a s oknem
-- WC a koupelna zvlášť
-- Do pokoje ani do koupelny se nechodí přes kuchyň
 - Kuchyň přístupná jen z chodby
-- Žádné nové příčky ani bourání
 - Ne typický komunistický panelák na sídlišti (např. Stodůlky, Chodov). Cihlový dům, i starý, je v pořádku. Panelový dům v běžné městské zástavbě jen s upozorněním. Typ stavby v inzerátu bývá chybně, ověř ho na fotkách.
 - Ne družstevní byt, jen osobní vlastnictví
-- Jen jedno podlaží, žádný mezonet
+
+**Nejsou to podmínky, ale vždy to napiš do poznámky u bytu:** mezonet, WC zvlášť od koupelny, průchod do pokoje nebo koupelny přes kuchyň (i přes obývák s kuchyní). Zrušené podmínky (1. 1. 2027): velikost pokojů, příčky a bourání.
 
 Do výpisu „byty, které vyhovují“ dávej **jen ty, které splní všechno**. Byt mimo podmínky ukaž jen, když o to požádá nebo se ptá na investici bez ohledu na kritéria, a napiš, co porušuje. Když uživatel podmínku změní, přepiš ji tady.
 
@@ -117,12 +114,14 @@ Postup: projekty ze Sreality (`/projekt/praha`, 255), katalogy novostavby.com a 
 
 ## 6. Hlídací pes (od 28. 12. 2026)
 
-Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes.py`: nové byty 3+kk, 3+1 a 4+kk v Praze 1–8 (včetně Karlína) do 15 mil. na Sreality. Viděné inzeráty jsou v `podklady/byt/videne.txt` (po běhu commitnout a pushnout, bez pull requestu). Hlídač vypisuje vše nové, neposuzuje dispozici; u 3+kk jsou jen dvě ložnice, takže běžně podmínky nesplní.
+Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes.py`: nové byty 3+kk, 3+1 a 4+kk v celé Praze do 15 mil. na Sreality. Viděné inzeráty jsou v `podklady/byt/videne.txt` (po běhu commitnout a pushnout, bez pull requestu). Hlídač vypisuje vše nové, neposuzuje dispozici. U 3+kk upozorni, že má jen dvě ložnice.
 
 Hlídač, změny cen i Google Sheet **vynechávají paneláky na sídlištích, družstevní byty a byty pod 65 m²** (funkce `nevhodne` a `maly` v `nastroje/hlidaci-pes.py`; panelové novostavby zůstávají). Sídliště se odhaduje podle čtvrti a ulice (`CTVRTI_MIMO_SIDLISTE`, `ULICE_SIDLIST`), protože pole „umístění objektu“ makléři většinou nevyplňují. Když uživatel řekne, že dům na sídlišti je nebo není, uprav tyto seznamy.
 
 ### Hlídač cen (od 1. 1. 2027)
 Denně hned po hlídacím psu `python3 -I nastroje/hlidac-cen.py`: ceny všech bytů 3+kk, 3+1 a 4+kk v celé Praze (bez cenového limitu, cca 2 250 inzerátů), první porovnání proti cenám z 29. 12. 2026. Historie změn je v `podklady/byt/zmeny-cen.csv`, poslední ceny v `ceny.txt`, byty probírané s uživatelem v `sledovane.txt` (nový probíraný byt tam připiš: `číslo cesta|popis`). Datum změny je datum kontroly, která ji zjistila. U části bytů ukazují předchozí cenu samy Sreality, ale bez data. Nový inzerát téhož bytu pod jiným číslem skript nepozná. Sreality v robots.txt roboty obecně nepouštějí: jen jeden průchod denně, nezrychlovat.
+
+Poznámky mezonet, WC zvlášť, přes kuchyň, přes obývák a průchozí pokoj čte `nastroje/z-inzeratu.py` z textu inzerátu (volá ho `byty-do-tabulky.py`, denně nejvýš 120 nových inzerátů, výsledek v `podklady/byt/z-inzeratu.txt`, commitnout). Chybějící poznámka neznamená, že to tak není. Co zjistíš z plánku nebo fotek, má přednost: přepiš značky u bytu v tom souboru.
 
 ### Google Sheet s byty (od 1. 1. 2027)
 [Byty v Praze – nabídka a změny cen](https://docs.google.com/spreadsheets/d/1lAdvzTHLo1iX--S-65jbCywQdWWZrDF43d5UgnpGFsE/edit) na Disku uživatele. Listy Podle mých podmínek, Všechny byty, Zlevněné, Probírané byty a Vysvětlivky se přepisují denně. List **Moje poznámky** je uživatelův (číslo inzerátu, hodnocení, poznámka; do listů se dotahuje vzorcem), nikdy ho nemaž ani nepřepisuj. List **Facebook** je ruční (uživatel pošle odkaz, text nebo screenshot, agent ho zapíše; Facebook automatické čtení skupin zakazuje). Odkaz na Sheet se nemění, nikdy nezakládej nový.

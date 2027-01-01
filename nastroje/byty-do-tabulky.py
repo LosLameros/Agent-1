@@ -19,9 +19,17 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-_spec = importlib.util.spec_from_file_location("ceny", Path(__file__).with_name("hlidac-cen.py"))
-ceny = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(ceny)
+
+
+def _nacti(soubor):
+    spec = importlib.util.spec_from_file_location(soubor, Path(__file__).with_name(soubor + ".py"))
+    modul = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modul)
+    return modul
+
+
+ceny = _nacti("hlidac-cen")
+inzeraty = _nacti("z-inzeratu")
 VYSTUP = ceny.KOREN / "vystupy/byt/byty.xlsx"
 
 SLOUPCE = [  # název, šířka, formát
@@ -29,7 +37,7 @@ SLOUPCE = [  # název, šířka, formát
     ("Čtvrť", 18, None), ("Ulice", 24, None), ("Cena", 14, "#,##0"), ("Cena předtím", 14, "#,##0"),
     ("Cena potom", 14, "#,##0"), ("Sleva Kč", 13, "#,##0"), ("Sleva %", 9, "0.0%"), ("Kč za m²", 11, "#,##0"),
     ("Kdy zlevněno", 20, None), ("Dnů do zlevnění", 11, "0"), ("Stavba", 9, None), ("Stav domu", 14, None),
-    ("Metro (m)", 10, "#,##0"), ("Od centra (km)", 10, "0.0"), ("Poznámka", 36, None), ("Zdroj", 10, None),
+    ("Metro (m)", 10, "#,##0"), ("Od centra (km)", 10, "0.0"), ("Poznámka", 44, None), ("Zdroj", 10, None),
     ("Inzerát", 14, "0"), ("Hodnocení", 11, None), ("Moje poznámka", 38, None),
 ]
 STAV_DOMU = {"projekt": "5", "ve výstavbě": "4", "novostavba": "6", "po rekonstrukci": "9", "před rekonstrukcí": "8"}
@@ -49,8 +57,9 @@ VYSVETLIVKY = [
     ("Vynechané byty", "Paneláky na sídlištích (např. Stodůlky, Chodov) a družstevní byty a byty pod 65 m². Cihlové a starší domy a panelové domy v běžné zástavbě zůstávají. Sídliště se odhaduje podle čtvrti a ulice."),
     ("Poznámka: okolí sídliště", "Dům není v inzerátu uvedený jako panelový, ale kolem panelové byty jsou. Typ stavby uvádí makléř, občas chybně, proto ho ověř na fotkách."),
     ("Stav domu", "Projekt a ve výstavbě jsou domy, které ještě nestojí nebo nejsou dokončené. Prázdné znamená běžný starší dům."),
-    ("Podle mých podmínek", "Automaticky hlídané: 3+1 nebo 4+kk, od 65 m², Praha 1 až 8, do 15 mil. Kč (projekt nebo ve výstavbě do 14 mil.), ne panelák na sídlišti, ne družstevní, ne jen odstupné."),
-    ("Podmínky k ověření na plánku a fotkách", "Aspoň 2 pokoje od 15 m² a třetí od 10 m²; každý pokoj neprůchozí a s oknem; WC a koupelna zvlášť; do pokojů ani koupelny ne přes kuchyň; kuchyň přístupná z chodby; bez nových příček a bourání; jen jedno podlaží."),
+    ("Podle mých podmínek", "Automaticky hlídané: 3+kk, 3+1 nebo 4+kk, od 65 m², celá Praha, do 15 mil. Kč, ne panelák na sídlišti, ne družstevní, ne jen odstupné."),
+    ("Podmínky k ověření na plánku a fotkách", "Každý pokoj neprůchozí a s oknem, kuchyň přístupná jen z chodby."),
+    ("Poznámka: mezonet, WC zvlášť, přes kuchyň, přes obývák, průchozí pokoj", "Vyčtené z textu inzerátu, nejsou to podmínky. Když tam poznámka není, makléř to jen neuvedl: dispozici ověř na plánku."),
     ("List Moje poznámky", "Sem napiš číslo inzerátu, hodnocení a poznámku. Objeví se u bytu v listech Podle mých podmínek a Probírané byty. Denně se nepřepisuje."),
     ("Ostatní listy", "Přepisují se každé ráno, vlastní poznámky do nich nepiš."),
 ]
@@ -61,7 +70,7 @@ def datum(text):
     return f"{d.day}. {d.month}. {d.year}"
 
 
-def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky):
+def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky, znacky):
     l = x["locality"]
     m2 = re.search(r"(\d+)\s*m²", x["advert_name"])
     praha = re.search(r"Praha (\d+)", l.get("district") or "")
@@ -80,6 +89,7 @@ def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky):
     elif stav_domu.get(cislo) not in ("novostavba", *NEPOSTAVENE) and l.get("gps_lat") and sum(
             math.dist((l["gps_lat"] * 111.2, l["gps_lon"] * 71.5), m) < 0.3 for m in panelaky) >= 3:
         pozn.append("okolí sídliště, ověř, že to není panel")
+    pozn += [slovo for znak, slovo in inzeraty.SLOVA.items() if znak in znacky.get(cislo, "")]
     if cislo in probirane:
         pozn.append("probírali jsme")
     kdy = ""
@@ -138,6 +148,11 @@ def list_bytu(wb, nazev, radky, barva, poznamky=False):
     ws.auto_filter.ref = f"A1:{get_column_letter(len(SLOUPCE))}{max(2, len(radky) + 1)}"
 
 
+def v_podminkach(x):
+    """Cena do 15 mil. a ne jen odstupné; paneláky, družstevní a malé byty jsou v tu chvíli už vyřazené."""
+    return 0 < ceny.cena(x) <= ceny.pes.CENA_DO and ceny.pes.za_metr(ceny.cena(x), x["advert_name"]) >= 60_000
+
+
 def main():
     d = json.loads(ceny.NABIDKA.read_text())
     byty = d["byty"]
@@ -152,7 +167,9 @@ def main():
     panelaky = [(x["locality"]["gps_lat"] * 111.2, x["locality"]["gps_lon"] * 71.5) for c, x in byty.items()
                 if c in panel and x["locality"].get("gps_lat")]
     byty = {c: x for c, x in byty.items() if c not in pryc}
-    radky = {c: radek(x, c, posledni.get(c), panel, cihla, stav_domu, sledovane, panelaky) for c, x in byty.items()}
+    dulezite = [c for c, x in byty.items() if c in sledovane or v_podminkach(x)]
+    znacky = inzeraty.doplnit(ceny, byty, sorted(dulezite, key=lambda c: c not in sledovane), 120)
+    radky = {c: radek(x, c, posledni.get(c), panel, cihla, stav_domu, sledovane, panelaky, znacky) for c, x in byty.items()}
     podle_ceny = lambda r: (r[3] or 99, r[6] or 10**12)
     znama = dict(r.split() for r in ceny.CENY.read_text().split("\n")[1:] if r)
     probirane = []
@@ -172,8 +189,7 @@ def main():
         ])
     wb = Workbook()
     wb.remove(wb.active)
-    podminky = [r for r in radky.values() if r[1] in ("3+1", "4+kk") and (r[3] or 99) <= 8 and r[6] and r[2]
-                and r[6] <= (14_000_000 if r[15] in NEPOSTAVENE else 15_000_000) and r[6] / r[2] >= 60_000]
+    podminky = [radky[c] for c, x in byty.items() if v_podminkach(x)]
     list_bytu(wb, "Podle mých podmínek", sorted(podminky, key=lambda r: r[17] or 99), "7B3FA0", True)
     list_bytu(wb, "Všechny byty", sorted(radky.values(), key=podle_ceny), "1F3A5F")
     zlevnene = [r for r in radky.values() if r[7]]

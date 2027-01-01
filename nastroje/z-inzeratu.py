@@ -22,11 +22,11 @@ def znacky(data):
     z = ""
     if trida == 1 or trida != 4 and re.search(r"(?:tento|nabízíme|prodej\w*|novostavb\w+) (?:\w+ ){0,2}mezonet|mezonetov(?:ý|ého) byt", text):
         z += "m"
-    if re.search(rf"{ZVLAST},? (?:\w+ )?{WC}\b|\b{WC}(?: je| jsou)? {ZVLAST}|koupeln\w* a {WC} (?:jsou )?(?:zvlášť|odděl\w+|samostatn\w+)"
+    if re.search(rf"{ZVLAST},? (?:\w+ )?{WC}\b|\b{WC}(?: \([^)]*\))?(?: je| jsou)?(?: pak| také| zcela)? {ZVLAST}|koupeln\w* a {WC} (?:jsou )?(?:zvlášť|odděl\w+|samostatn\w+)"
                  rf"|{WC} a koupeln\w* (?:jsou )?(?:zvlášť|odděl\w+|samostatn\w+)", text):
         z += "w"
     for znak, kudy in (("k", r"kuchyn\w*|kuchyň\w*"), ("o", r"obýva\w+|obytn\w+")):
-        if re.search(rf"{MISTNOST}[^.;]{{0,40}}{VSTUP} (?:\w+ )?(?:z|ze|přes|skrz) (?:{kudy})|(?:{kudy})[^.;,]{{0,30}}(?:se vstupem|s průchodem|je vstup) do {MISTNOST}", text):
+        if re.search(rf"{MISTNOST}(?:(?!balk|teras|lodži|šatn|komor|předzahr)[^.;]){{0,40}}{VSTUP} (?:\w+ )?(?:z|ze|přes|skrz) (?:{kudy})|(?:{kudy})[^.;,]{{0,30}}(?:se vstupem|s průchodem|je vstup) do {MISTNOST}", text):
             z += znak
     if re.search(r"(?<!ne)průchozí(?:m|ch|ho)? (?:\w+ )?(?:pokoj|ložnic)|(?:pokoj\w*|ložnic\w*) (?:je|jsou) průchozí", text):
         z += "p"

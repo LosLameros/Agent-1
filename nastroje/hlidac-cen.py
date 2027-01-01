@@ -26,7 +26,7 @@ KOREN = Path(__file__).resolve().parent.parent
 CENY = KOREN / "podklady/byt/ceny.txt"
 SLEDOVANE = KOREN / "podklady/byt/sledovane.txt"
 ZMENY = KOREN / "podklady/byt/zmeny-cen.csv"
-SLOUPCE = ["zjisteno", "od_kontroly", "cislo", "byt", "stara", "nova", "rozdil", "procent", "odkaz"]
+SLOUPCE = ["zjisteno", "od_kontroly", "cislo", "byt", "stara", "nova", "rozdil", "procent", "vlozeno", "upraveno", "dnu_v_nabidce", "odkaz"]
 API = (
     "https://www.sreality.cz/api/v1/estates/search?category_main_cb=1&category_type_cb=1"
     "&category_sub_cb=6,7,8&locality_country_id=112&locality_region_id=10&limit=100"
@@ -62,10 +62,19 @@ def popis(x):
     return f"{nazev}, {l.get('street') or 'ulice neuvedena'}, {l.get('district') or ''} {l.get('citypart') or ''}".strip()
 
 
-def puvodni_cena(x):
-    """Předchozí cena, kterou u zlevněného bytu ukazují samy Sreality (bez data)."""
-    m = re.search(r'"priceSummaryOldCzk":(\d+)', pes.stahni(pes.odkaz(x)))
-    return int(m[1]) if m else 0
+def z_detailu(url):
+    """Předchozí cena (ukazují ji samy Sreality, bez data), datum vložení a poslední úpravy inzerátu."""
+    try:
+        h = pes.stahni(url)
+    except OSError:
+        return 0, "", ""
+    najdi = lambda vzor: (re.search(vzor, h) or ["", ""])[1]
+    return (int(najdi(r'"priceSummaryOldCzk":(\d+)') or 0),
+            najdi(r'"since":"(\d{4}-\d\d-\d\d)'), najdi(r'"edited":"(\d{4}-\d\d-\d\d)'))
+
+
+def dnu(od, do):
+    return (datetime.date.fromisoformat(do) - datetime.date.fromisoformat(od)).days
 
 
 def adresa(cislo, cesta):
@@ -86,6 +95,14 @@ def detail(url):
 
 def kc(n):
     return f"{n:,}".replace(",", " ") if n else "na dotaz"
+
+
+def kdy_text(z):
+    if z["od_kontroly"][:2] != "20":
+        return f"{z['od_kontroly']}, v nabídce od {z['vlozeno'] or '?'}"
+    do = z["upraveno"] if z["od_kontroly"] <= z["upraveno"] <= z["zjisteno"] else z["zjisteno"]
+    kdy = do if do == z["od_kontroly"] else f"mezi {z['od_kontroly']} a {do}"
+    return f"změna {kdy}, v nabídce od {z['vlozeno'] or '?'}, po {z['dnu_v_nabidce'] if z['dnu_v_nabidce'] != '' else '?'} dnech"
 
 
 def main():
@@ -127,9 +144,17 @@ def main():
     hotove = {z["cislo"] for z in zmeny}
     for c, x in byty.items():
         if x.get("discount_show") and c not in hotove and (c, str(nove[c])) not in znama_sleva:
-            puvodni = puvodni_cena(x)
+            puvodni = z_detailu(pes.odkaz(x))[0]
             if puvodni and puvodni != nove[c]:
                 zapis(c, puvodni, nove[c], "datum neznámé (údaj Sreality)")
+
+    with ThreadPoolExecutor(3) as p:
+        for z, (_, vlozeno, upraveno) in zip(zmeny, p.map(z_detailu, [z["odkaz"] for z in zmeny])):
+            # Změna zjištěná mezi kontrolami: nejpozději v den poslední úpravy inzerátu.
+            znamy = z["od_kontroly"][:2] == "20"
+            kdy = upraveno if znamy and z["od_kontroly"] <= upraveno <= dnes else dnes
+            z.update(vlozeno=vlozeno, upraveno=upraveno,
+                     dnu_v_nabidce=dnu(vlozeno, kdy) if vlozeno and znamy else "")
 
     print(f"Zkontrolováno {len(byty)} bytů, minulá kontrola {minule}, změn: {len(zmeny)}")
     skupiny = [
@@ -144,7 +169,7 @@ def main():
             print(f"\n{nadpis}")
         for z in vyber:
             o = f"{z['rozdil']:+,}".replace(",", " ") + f" Kč, {z['procent']} %" if z["rozdil"] != "" else "nelze spočítat"
-            print(f"- {z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | od: {z['od_kontroly']} | {z['odkaz']}")
+            print(f"- {z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | {kdy_text(z)} | {z['odkaz']}")
     if stazene:
         print("\nSTAŽENO Z NABÍDKY – byty, o kterých jsme mluvili")
         for c in stazene:

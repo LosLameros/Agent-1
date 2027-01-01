@@ -47,6 +47,28 @@ def vse(navic=""):
             return vysledky
 
 
+# Panelový dům tu obvykle stojí v běžné městské zástavbě, jinde v Praze se bere jako sídliště.
+CTVRTI_MIMO_SIDLISTE = {"Nové Město", "Staré Město", "Malá Strana", "Josefov", "Hradčany", "Vyšehrad", "Vinohrady", "Žižkov",
+                        "Holešovice", "Smíchov", "Dejvice", "Bubeneč", "Střešovice", "Břevnov", "Vršovice"}
+ULICE_SIDLIST = {"Ostromečská", "K lučinám", "Habrová", "Uzbecká", "Taškentská"}  # sídliště uvnitř těchto čtvrtí
+
+
+def na_sidlisti(x):
+    """Odhad podle čtvrti a ulice; pole „umístění objektu“ na Sreality makléři většinou nevyplňují."""
+    l = x["locality"]
+    return l.get("citypart") not in CTVRTI_MIMO_SIDLISTE or l.get("street") in ULICE_SIDLIST
+
+
+def nevhodne(stahni_vse):
+    """Čísla bytů, které uživatel nechce: panelák na sídlišti (ne novostavba) a družstevní byt."""
+    panel = {str(x["hash_id"]): x for x in stahni_vse("&building_type=5")}
+    nove = {str(x["hash_id"]) for x in stahni_vse("&building_type=5&building_condition=4,5,6")}
+    druzstevni = {str(x["hash_id"]) for x in stahni_vse("&ownership=2")}
+    if not panel or not druzstevni:
+        sys.exit("Sreality nevrátily panelové nebo družstevní byty, filtr se nejspíš změnil. Nic neukládám.")
+    return {c for c, x in panel.items() if c not in nove and na_sidlisti(x)} | druzstevni
+
+
 def odkaz(x):
     l = x["locality"]
     misto = "-".join(l.get(k) or "" for k in ("city_seo_name", "citypart_seo_name", "street_seo_name"))
@@ -89,8 +111,13 @@ def main():
         nove = vse("&advert_age_to=2")
     else:
         nove = [x for x in nabidka if str(x["hash_id"]) not in videne]
-    print(f"V nabídce: {len(nabidka)}, nových: {len(nove)}")
-    for x in sorted(nove, key=od_centra):
+    if nove:
+        pryc = nevhodne(vse)
+        vhodne = [x for x in nove if str(x["hash_id"]) not in pryc]
+    else:
+        vhodne = []
+    print(f"V nabídce: {len(nabidka)}, nových: {len(vhodne)} (vynecháno sídlištních paneláků a družstevních: {len(nove) - len(vhodne)})")
+    for x in sorted(vhodne, key=od_centra):
         l = x["locality"]
         u = odkaz(x)
         cena = f"{x['price_czk'] / 1e6:.2f} mil." if x.get("price_czk", 0) > 1 else "cena na dotaz"

@@ -3,15 +3,16 @@
 
 python3 -I nastroje/byty-do-tabulky.py   (po hlidac-cen.py, který uloží nabidka.json)
 
-Výstup vystupy/byt/byty.xlsx má listy Všechny byty, Zlevněné, Probírané byty a Vysvětlivky.
-List Facebook žije jen v Google Sheetu a zapisuje se ručně, skript ho nevytváří (kromě --facebook pro založení).
+Výstup vystupy/byt/byty.xlsx má listy Podle mých podmínek, Všechny byty, Zlevněné, Probírané byty a Vysvětlivky.
+Paneláky na sídlištích a družstevní byty se vynechávají. Listy Facebook a Moje poznámky žijí jen v Google Sheetu,
+zapisují se ručně a skript je nevytváří.
 """
 import csv
 import datetime
 import importlib.util
 import json
+import math
 import re
-import sys
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -27,10 +28,12 @@ SLOUPCE = [  # název, šířka, formát
     ("Stav", 13, None), ("Dispozice", 10, None), ("m²", 7, "0"), ("Praha", 10, '"Praha "0'),
     ("Čtvrť", 18, None), ("Ulice", 24, None), ("Cena", 14, "#,##0"), ("Cena předtím", 14, "#,##0"),
     ("Cena potom", 14, "#,##0"), ("Sleva Kč", 13, "#,##0"), ("Sleva %", 9, "0.0%"), ("Kč za m²", 11, "#,##0"),
-    ("Kdy zlevněno", 20, None), ("Dnů do zlevnění", 11, "0"), ("Stavba", 9, None), ("Vlastnictví", 12, None),
-    ("Metro (m)", 10, "#,##0"), ("Od centra (km)", 10, "0.0"), ("Poznámka", 38, None), ("Zdroj", 10, None),
-    ("Odkaz", 30, None),
+    ("Kdy zlevněno", 20, None), ("Dnů do zlevnění", 11, "0"), ("Stavba", 9, None), ("Stav domu", 14, None),
+    ("Metro (m)", 10, "#,##0"), ("Od centra (km)", 10, "0.0"), ("Poznámka", 36, None), ("Zdroj", 10, None),
+    ("Inzerát", 14, "0"), ("Hodnocení", 11, None), ("Moje poznámka", 38, None),
 ]
+STAV_DOMU = {"projekt": "5", "ve výstavbě": "4", "novostavba": "6", "po rekonstrukci": "9", "před rekonstrukcí": "8"}
+NEPOSTAVENE = ("projekt", "ve výstavbě")
 PISMO = "Arial"
 VYSVETLIVKY = [
     ("Aktualizováno", None),
@@ -43,6 +46,11 @@ VYSVETLIVKY = [
     ("Poznámka: nejspíš jen odstupné", "Cena pod 60 000 Kč za m². V inzerátu je nejspíš jen část ceny, typicky u družstevních bytů."),
     ("Metro, Od centra", "Metro je vzdálenost podle Sreality. Od centra je vzdušná vzdálenost od Václavského náměstí."),
     ("List Facebook", "Facebook zakazuje automatické čtení skupin. Byty odtud se zapisují ručně, tento list se denně nepřepisuje."),
+    ("Vynechané byty", "Paneláky na sídlištích (např. Stodůlky, Chodov) a družstevní byty. Cihlové a starší domy a panelové domy v běžné zástavbě zůstávají. Sídliště se odhaduje podle čtvrti a ulice."),
+    ("Poznámka: okolí sídliště", "Dům není v inzerátu uvedený jako panelový, ale kolem panelové byty jsou. Typ stavby uvádí makléř, občas chybně, proto ho ověř na fotkách."),
+    ("Stav domu", "Projekt a ve výstavbě jsou domy, které ještě nestojí nebo nejsou dokončené. Prázdné znamená běžný starší dům."),
+    ("Podle mých podmínek", "3+1 a 4+kk, Praha 1 až 8, do 15 mil. Kč (nedokončené novostavby do 14 mil.), plná cena. Dispozice a velikost pokojů nejsou ověřené."),
+    ("List Moje poznámky", "Sem napiš číslo inzerátu, hodnocení a poznámku. Objeví se u bytu v listech Podle mých podmínek a Probírané byty. Denně se nepřepisuje."),
     ("Ostatní listy", "Přepisují se každé ráno, vlastní poznámky do nich nepiš."),
 ]
 
@@ -52,7 +60,7 @@ def datum(text):
     return f"{d.day}. {d.month}. {d.year}"
 
 
-def radek(x, cislo, zmena, panel, cihla, druzstevni, probirane):
+def radek(x, cislo, zmena, panel, cihla, stav_domu, probirane, panelaky):
     l = x["locality"]
     m2 = re.search(r"(\d+)\s*m²", x["advert_name"])
     praha = re.search(r"Praha (\d+)", l.get("district") or "")
@@ -66,6 +74,11 @@ def radek(x, cislo, zmena, panel, cihla, druzstevni, probirane):
         pozn.append("cena na dotaz")
     if 0 < metr < 60_000:
         pozn.append("nejspíš jen odstupné")
+    if cislo in panel and stav_domu.get(cislo) not in ("novostavba", *NEPOSTAVENE):
+        pozn.append("panel mimo sídliště, ověř na fotkách")
+    elif stav_domu.get(cislo) not in ("novostavba", *NEPOSTAVENE) and l.get("gps_lat") and sum(
+            math.dist((l["gps_lat"] * 111.2, l["gps_lon"] * 71.5), m) < 0.3 for m in panelaky) >= 3:
+        pozn.append("okolí sídliště, ověř, že to není panel")
     if cislo in probirane:
         pozn.append("probírali jsme")
     kdy = ""
@@ -83,13 +96,13 @@ def radek(x, cislo, zmena, panel, cihla, druzstevni, probirane):
         int(sleva["stara"]) if sleva else None, int(sleva["nova"]) if sleva else None, None, None, None,
         kdy or None, int(sleva["dnu_v_nabidce"]) if sleva and sleva["dnu_v_nabidce"] else None,
         "panel" if cislo in panel else "cihla" if cislo in cihla else "jiná",
-        "družstevní" if cislo in druzstevni else None if druzstevni is None else "osobní",
+        stav_domu.get(cislo),
         x.get("poi_metro_distance") or None, round(ceny.pes.od_centra(x), 1) if l.get("gps_lat") else None,
-        ", ".join(pozn) or None, "Sreality", ceny.pes.odkaz(x),
+        ", ".join(pozn) or None, "Sreality", ceny.pes.odkaz(x), None, None,
     ]
 
 
-def list_bytu(wb, nazev, radky, barva):
+def list_bytu(wb, nazev, radky, barva, poznamky=False):
     ws = wb.create_sheet(nazev)
     ws.sheet_properties.tabColor = barva
     ws.append([s[0] for s in SLOUPCE])
@@ -103,6 +116,9 @@ def list_bytu(wb, nazev, radky, barva):
         r[9] = f"=I{n}-H{n}" if r[7] else None
         r[10] = f"=J{n}/H{n}" if r[7] else None
         r[11] = f"=G{n}/C{n}" if r[6] and r[2] else None
+        if poznamky:  # INDIRECT přežije zkopírování listu do jiného Sheetu
+            for i, sloupec in ((21, 2), (22, 3)):
+                r[i] = f"=IFERROR(VLOOKUP(U{n},INDIRECT(\"'Moje poznámky'!A2:C1000\"),{sloupec},FALSE),\"\")"
         for i, v in enumerate(r, 1):
             c = ws.cell(n, i, v)
             c.font = Font(name=PISMO, size=10)
@@ -112,7 +128,7 @@ def list_bytu(wb, nazev, radky, barva):
                 c.fill = zelena
         if r[20]:
             ws.cell(n, 21).hyperlink = r[20]
-            ws.cell(n, 21).value = "Otevřít inzerát"
+            ws.cell(n, 21).value = int(r[20].rsplit("/", 1)[1])
             ws.cell(n, 21).font = Font(name=PISMO, size=10, color="1155CC", underline="single")
     for i, s in enumerate(SLOUPCE, 1):
         ws.column_dimensions[get_column_letter(i)].width = s[1]
@@ -129,8 +145,13 @@ def main():
     with ceny.ZMENY.open(newline="") as f:
         for z in csv.DictReader(f):
             posledni[z["cislo"]] = z
-    panel, cihla, druzstevni = (set(ceny.nabidka(q)) for q in ("&building_type=5", "&building_type=2", "&ownership=2"))
-    radky = {c: radek(x, c, posledni.get(c), panel, cihla, druzstevni, sledovane) for c, x in byty.items()}
+    pryc = set(d["nevhodne"])
+    panel, cihla = (set(ceny.nabidka(q)) for q in ("&building_type=5", "&building_type=2"))
+    stav_domu = {c: nazev for nazev, k in STAV_DOMU.items() for c in ceny.nabidka(f"&building_condition={k}")}
+    panelaky = [(x["locality"]["gps_lat"] * 111.2, x["locality"]["gps_lon"] * 71.5) for c, x in byty.items()
+                if c in panel and x["locality"].get("gps_lat")]
+    byty = {c: x for c, x in byty.items() if c not in pryc}
+    radky = {c: radek(x, c, posledni.get(c), panel, cihla, stav_domu, sledovane, panelaky) for c, x in byty.items()}
     podle_ceny = lambda r: (r[3] or 99, r[6] or 10**12)
     znama = dict(r.split() for r in ceny.CENY.read_text().split("\n")[1:] if r)
     probirane = []
@@ -146,16 +167,17 @@ def main():
             "stažen z nabídky" if k < 0 else "v nabídce", nazev.split()[0], int(re.search(r"(\d+) m²", nazev)[1]),
             int(m[1]) if m else None, m[2] if m else None, ulice, abs(k) if abs(k) > 1 else None,
             None, None, None, None, None, None, None, None, None, None, None,
-            "poslední známá cena" if k < 0 else None, "Sreality", None if k < 0 else ceny.adresa(c, cesta),
+            "poslední známá cena" if k < 0 else None, "Sreality", None if k < 0 else ceny.adresa(c, cesta), None, None,
         ])
     wb = Workbook()
     wb.remove(wb.active)
+    podminky = [r for r in radky.values() if r[1] in ("3+1", "4+kk") and (r[3] or 99) <= 8 and r[6] and r[2]
+                and r[6] <= (14_000_000 if r[15] in NEPOSTAVENE else 15_000_000) and r[6] / r[2] >= 60_000]
+    list_bytu(wb, "Podle mých podmínek", sorted(podminky, key=lambda r: r[17] or 99), "7B3FA0", True)
     list_bytu(wb, "Všechny byty", sorted(radky.values(), key=podle_ceny), "1F3A5F")
     zlevnene = [r for r in radky.values() if r[7]]
     list_bytu(wb, "Zlevněné", sorted(zlevnene, key=lambda r: r[8] / r[7]), "2E8B57")
-    list_bytu(wb, "Probírané byty", sorted(probirane, key=podle_ceny), "D98E04")
-    if "--facebook" in sys.argv:
-        list_bytu(wb, "Facebook", [], "1877F2")
+    list_bytu(wb, "Probírané byty", sorted(probirane, key=podle_ceny), "D98E04", True)
     ws = wb.create_sheet("Vysvětlivky")
     for n, (a, b) in enumerate(VYSVETLIVKY, 1):
         ws.cell(n, 1, a).font = Font(name=PISMO, size=10, bold=True)
@@ -166,7 +188,8 @@ def main():
     VYSTUP.parent.mkdir(parents=True, exist_ok=True)
     wb.save(VYSTUP)
     print(f"{VYSTUP}: {len(radky)} bytů, zlevněných {len(zlevnene)}, probíraných {len(probirane)}, "
-          f"panel {len(panel)}, cihla {len(cihla)}, družstevní {len(druzstevni)}")
+          f"podle podmínek {len(podminky)}, vynecháno {len(d['byty']) - len(byty)}, "
+          f"nedokončených {sum(r[15] in NEPOSTAVENE for r in radky.values())}")
 
 
 if __name__ == "__main__":

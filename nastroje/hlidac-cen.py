@@ -119,6 +119,7 @@ def main():
         historie = list(csv.DictReader(f))
     znama_sleva = {(h["cislo"], h["nova"]) for h in historie}
     byty = nabidka()
+    pryc = pes.nevhodne(lambda navic: nabidka(navic).values())
     nove = {c: cena(x) for c, x in byty.items()}
     mimo = [c for c in sledovane if c not in nove and stare.get(c, 0) >= 0]
     with ThreadPoolExecutor(3) as p:
@@ -159,7 +160,9 @@ def main():
             z.update(vlozeno=vlozeno, upraveno=upraveno,
                      dnu_v_nabidce=dnu(vlozeno, kdy) if vlozeno and znamy else "")
 
-    print(f"Zkontrolováno {len(byty)} bytů, minulá kontrola {minule}, změn: {len(zmeny)}")
+    vypsat = [z for z in zmeny if z["cislo"] not in pryc]
+    print(f"Zkontrolováno {len(byty)} bytů, minulá kontrola {minule}, změn: {len(vypsat)} "
+          f"(vynecháno sídlištních paneláků a družstevních: {len(zmeny) - len(vypsat)})")
     skupiny = [
         ("ZLEVNĚNÍ – byty, o kterých jsme mluvili", lambda z: z["cislo"] in sledovane and z["rozdil"] != "" and z["rozdil"] < 0),
         ("JINÁ ZMĚNA – byty, o kterých jsme mluvili", lambda z: z["cislo"] in sledovane and not (z["rozdil"] != "" and z["rozdil"] < 0)),
@@ -167,7 +170,7 @@ def main():
         ("ZDRAŽENÍ NEBO CENA NA DOTAZ – ostatní", lambda z: z["cislo"] not in sledovane and not (z["rozdil"] != "" and z["rozdil"] < 0)),
     ]
     for nadpis, patri in skupiny:
-        vyber = sorted(filter(patri, zmeny), key=lambda z: float(z["procent"] or 0))
+        vyber = sorted(filter(patri, vypsat), key=lambda z: float(z["procent"] or 0))
         if vyber:
             print(f"\n{nadpis}")
         for z in vyber:
@@ -179,7 +182,7 @@ def main():
             print(f"- {sledovane[c]} | poslední cena {kc(stare.get(c, 0))}")
     if "--pokus" in sys.argv:
         return
-    NABIDKA.write_text(json.dumps({"datum": dnes, "byty": byty}, ensure_ascii=False))
+    NABIDKA.write_text(json.dumps({"datum": dnes, "byty": byty, "nevhodne": sorted(pryc)}, ensure_ascii=False))
     with ZMENY.open("a", newline="") as f:
         csv.DictWriter(f, SLOUPCE, lineterminator="\n").writerows(zmeny)
     vse = {**stare, **nove}

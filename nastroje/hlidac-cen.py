@@ -26,7 +26,7 @@ KOREN = Path(__file__).resolve().parent.parent
 CENY = KOREN / "podklady/byt/ceny.txt"
 SLEDOVANE = KOREN / "podklady/byt/sledovane.txt"
 ZMENY = KOREN / "podklady/byt/zmeny-cen.csv"
-SLOUPCE = ["zjisteno", "od_kontroly", "cislo", "byt", "stara", "nova", "rozdil", "procent", "vlozeno", "upraveno", "dnu_v_nabidce", "odkaz"]
+SLOUPCE = ["zjisteno", "od_kontroly", "cislo", "byt", "stara", "nova", "rozdil", "procent", "metr_stara", "metr_nova", "vlozeno", "upraveno", "dnu_v_nabidce", "odkaz"]
 API = (
     "https://www.sreality.cz/api/v1/estates/search?category_main_cb=1&category_type_cb=1"
     "&category_sub_cb=6,7,8&locality_country_id=112&locality_region_id=10&limit=100"
@@ -132,6 +132,8 @@ def main():
             "zjisteno": dnes, "od_kontroly": od, "cislo": c, "byt": popis(x) if x else sledovane[c],
             "stara": a, "nova": b, "rozdil": b - a if a and b else "",
             "procent": f"{(b - a) / a * 100:.1f}" if a and b else "",
+            "metr_stara": pes.za_metr(a, popis(x) if x else sledovane[c]) or "",
+            "metr_nova": pes.za_metr(b, popis(x) if x else sledovane[c]) or "",
             "odkaz": pes.odkaz(x) if x else adresa(c, cesty[c]),
         })
 
@@ -169,7 +171,7 @@ def main():
             print(f"\n{nadpis}")
         for z in vyber:
             o = f"{z['rozdil']:+,}".replace(",", " ") + f" Kč, {z['procent']} %" if z["rozdil"] != "" else "nelze spočítat"
-            print(f"- {z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | {kdy_text(z)} | {z['odkaz']}")
+            print(f"- {z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | za m²: {kc(z['metr_stara'])} -> {kc(z['metr_nova'])}{' (POZOR: nejspíš jen odstupné nebo část ceny)' if 0 < (z['metr_nova'] or 0) < 60_000 else ''} | {kdy_text(z)} | {z['odkaz']}")
     if stazene:
         print("\nSTAŽENO Z NABÍDKY – byty, o kterých jsme mluvili")
         for c in stazene:

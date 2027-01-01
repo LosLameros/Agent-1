@@ -106,6 +106,18 @@ def kdy_text(z):
     return f"změna {kdy}, v nabídce od {z['vlozeno'] or '?'}, po {z['dnu_v_nabidce'] if z['dnu_v_nabidce'] != '' else '?'} dnech"
 
 
+def opakovane(zaznamy):
+    """Ze všech změn ceny jednoho bytu: (kolikrát zlevnil, věta o opakovaném zlevnění nebo "")."""
+    zaznamy = [z for z in zaznamy if z["rozdil"] not in ("", None)]
+    slevy = [i for i, z in enumerate(zaznamy) if int(z["rozdil"]) < 0]
+    if len(slevy) < 2:
+        return len(slevy), ""
+    rada = [int(zaznamy[slevy[0]]["stara"])] + [int(z["nova"]) for z in zaznamy[slevy[0]:]]
+    kolik = {2: "podruhé", 3: "potřetí", 4: "počtvrté"}.get(len(slevy), f"už {len(slevy)}×")
+    procent = f"{(rada[-1] - rada[0]) / rada[0] * 100:+.1f}".replace(".", ",").replace("-", "−")
+    return len(slevy), f"zlevněno {kolik}: {' → '.join(kc(c) for c in rada)}, celkem {procent} %"
+
+
 def main():
     dnes = datetime.datetime.now(ZoneInfo("Europe/Prague")).date().isoformat()
     radky = CENY.read_text().split("\n")
@@ -175,7 +187,8 @@ def main():
             print(f"\n{nadpis}")
         for z in vyber:
             o = f"{z['rozdil']:+,}".replace(",", " ") + f" Kč, {z['procent']} %" if z["rozdil"] != "" else "nelze spočítat"
-            print(f"- {z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | za m²: {kc(z['metr_stara'])} -> {kc(z['metr_nova'])}{' (POZOR: nejspíš jen odstupné nebo část ceny)' if 0 < (z['metr_nova'] or 0) < 60_000 else ''} | {kdy_text(z)} | {z['odkaz']}")
+            znovu = opakovane([h for h in historie if h["cislo"] == z["cislo"]] + [z])[1] if z["rozdil"] != "" and z["rozdil"] < 0 else ""
+            print(f"- {'ZNOVU ' + znovu + ' | ' if znovu else ''}{z['byt']} | {kc(z['stara'])} -> {kc(z['nova'])} | {o} | za m²: {kc(z['metr_stara'])} -> {kc(z['metr_nova'])}{' (POZOR: nejspíš jen odstupné nebo část ceny)' if 0 < (z['metr_nova'] or 0) < 60_000 else ''} | {kdy_text(z)} | {z['odkaz']}")
     if stazene:
         print("\nSTAŽENO Z NABÍDKY – byty, o kterých jsme mluvili")
         for c in stazene:

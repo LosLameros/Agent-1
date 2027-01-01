@@ -47,6 +47,7 @@ def vse(navic=""):
             return vysledky
 
 
+MIN_M2 = 65
 # Panelový dům tu obvykle stojí v běžné městské zástavbě, jinde v Praze se bere jako sídliště.
 CTVRTI_MIMO_SIDLISTE = {"Nové Město", "Staré Město", "Malá Strana", "Josefov", "Hradčany", "Vyšehrad", "Vinohrady", "Žižkov",
                         "Holešovice", "Smíchov", "Dejvice", "Bubeneč", "Střešovice", "Břevnov", "Vršovice"}
@@ -57,6 +58,12 @@ def na_sidlisti(x):
     """Odhad podle čtvrti a ulice; pole „umístění objektu“ na Sreality makléři většinou nevyplňují."""
     l = x["locality"]
     return l.get("citypart") not in CTVRTI_MIMO_SIDLISTE or l.get("street") in ULICE_SIDLIST
+
+
+def maly(x):
+    """Byt pod MIN_M2 podle názvu inzerátu; bez uvedené plochy se nevyřazuje."""
+    m = re.search(r"(\d+)\s*m²", x["advert_name"])
+    return bool(m) and int(m[1]) < MIN_M2
 
 
 def nevhodne(stahni_vse):
@@ -113,10 +120,10 @@ def main():
         nove = [x for x in nabidka if str(x["hash_id"]) not in videne]
     if nove:
         pryc = nevhodne(vse)
-        vhodne = [x for x in nove if str(x["hash_id"]) not in pryc]
+        vhodne = [x for x in nove if str(x["hash_id"]) not in pryc and not maly(x)]
     else:
         vhodne = []
-    print(f"V nabídce: {len(nabidka)}, nových: {len(vhodne)} (vynecháno sídlištních paneláků a družstevních: {len(nove) - len(vhodne)})")
+    print(f"V nabídce: {len(nabidka)}, nových: {len(vhodne)} (vynecháno sídlištních paneláků, družstevních a pod {MIN_M2} m²: {len(nove) - len(vhodne)})")
     for x in sorted(vhodne, key=od_centra):
         l = x["locality"]
         u = odkaz(x)

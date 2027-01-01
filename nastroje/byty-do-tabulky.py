@@ -37,7 +37,7 @@ NEPOSTAVENE = ("projekt", "ve výstavbě")
 PISMO = "Arial"
 VYSVETLIVKY = [
     ("Aktualizováno", None),
-    ("Co tu je", "Všechny byty 3+kk, 3+1 a 4+kk k prodeji v Praze na Sreality. Nabídka a ceny se stahují jednou denně ráno."),
+    ("Co tu je", "Byty 3+kk, 3+1 a 4+kk od 65 m² k prodeji v Praze na Sreality. Nabídka a ceny se stahují jednou denně ráno."),
     ("Cena", "Aktuální cena z inzerátu. Prázdná znamená cenu na dotaz."),
     ("Cena předtím, Cena potom", "Vyplněné jen u bytů, které zlevnily."),
     ("Kdy zlevněno", "Ceny se sledují od 29. 12. 2026. U starších slev Sreality ukazují předchozí cenu bez data."),
@@ -46,10 +46,11 @@ VYSVETLIVKY = [
     ("Poznámka: nejspíš jen odstupné", "Cena pod 60 000 Kč za m². V inzerátu je nejspíš jen část ceny, typicky u družstevních bytů."),
     ("Metro, Od centra", "Metro je vzdálenost podle Sreality. Od centra je vzdušná vzdálenost od Václavského náměstí."),
     ("List Facebook", "Facebook zakazuje automatické čtení skupin. Byty odtud se zapisují ručně, tento list se denně nepřepisuje."),
-    ("Vynechané byty", "Paneláky na sídlištích (např. Stodůlky, Chodov) a družstevní byty. Cihlové a starší domy a panelové domy v běžné zástavbě zůstávají. Sídliště se odhaduje podle čtvrti a ulice."),
+    ("Vynechané byty", "Paneláky na sídlištích (např. Stodůlky, Chodov) a družstevní byty a byty pod 65 m². Cihlové a starší domy a panelové domy v běžné zástavbě zůstávají. Sídliště se odhaduje podle čtvrti a ulice."),
     ("Poznámka: okolí sídliště", "Dům není v inzerátu uvedený jako panelový, ale kolem panelové byty jsou. Typ stavby uvádí makléř, občas chybně, proto ho ověř na fotkách."),
     ("Stav domu", "Projekt a ve výstavbě jsou domy, které ještě nestojí nebo nejsou dokončené. Prázdné znamená běžný starší dům."),
-    ("Podle mých podmínek", "3+1 a 4+kk, Praha 1 až 8, do 15 mil. Kč (nedokončené novostavby do 14 mil.), plná cena. Dispozice a velikost pokojů nejsou ověřené."),
+    ("Podle mých podmínek", "Automaticky hlídané: 3+1 nebo 4+kk, od 65 m², Praha 1 až 8, do 15 mil. Kč (projekt nebo ve výstavbě do 14 mil.), ne panelák na sídlišti, ne družstevní, ne jen odstupné."),
+    ("Podmínky k ověření na plánku a fotkách", "Aspoň 2 pokoje od 15 m² a třetí od 10 m²; každý pokoj neprůchozí a s oknem; WC a koupelna zvlášť; do pokojů ani koupelny ne přes kuchyň; kuchyň přístupná z chodby; bez nových příček a bourání; jen jedno podlaží."),
     ("List Moje poznámky", "Sem napiš číslo inzerátu, hodnocení a poznámku. Objeví se u bytu v listech Podle mých podmínek a Probírané byty. Denně se nepřepisuje."),
     ("Ostatní listy", "Přepisují se každé ráno, vlastní poznámky do nich nepiš."),
 ]

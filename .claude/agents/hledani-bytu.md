@@ -119,3 +119,14 @@ Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes
 
 ### Hlídač cen (od 1. 1. 2027)
 Denně hned po hlídacím psu `python3 -I nastroje/hlidac-cen.py`: ceny všech bytů 3+kk, 3+1 a 4+kk v celé Praze (bez cenového limitu, cca 2 250 inzerátů), první porovnání proti cenám z 29. 12. 2026. Historie změn je v `podklady/byt/zmeny-cen.csv`, poslední ceny v `ceny.txt`, byty probírané s uživatelem v `sledovane.txt` (nový probíraný byt tam připiš: `číslo cesta|popis`). Datum změny je datum kontroly, která ji zjistila. U části bytů ukazují předchozí cenu samy Sreality, ale bez data. Nový inzerát téhož bytu pod jiným číslem skript nepozná. Sreality v robots.txt roboty obecně nepouštějí: jen jeden průchod denně, nezrychlovat.
+
+### Google Sheet s byty (od 1. 1. 2027)
+[Byty v Praze – nabídka a změny cen](https://docs.google.com/spreadsheets/d/1lAdvzTHLo1iX--S-65jbCywQdWWZrDF43d5UgnpGFsE/edit) na Disku uživatele. Listy Všechny byty, Zlevněné, Probírané byty a Vysvětlivky se přepisují denně, list **Facebook** je ruční (uživatel pošle odkaz, text nebo screenshot, agent ho zapíše; Facebook automatické čtení skupin zakazuje). Odkaz na Sheet se nemění, nikdy nezakládej nový.
+
+Denní přepis (po `hlidac-cen.py`):
+1. `python3 -I nastroje/byty-do-tabulky.py` → `vystupy/byt/byty.xlsx` (v `.gitignore`), spočítej `sha256sum`.
+2. Drive `create_file` s názvem „dočasné – byty“, typ xlsx, `base64Content` = `sha256:<hash>:<absolutní cesta>`.
+3. `get_spreadsheet` (jen `sheets.properties`) u dočasného i hlavního souboru, ověř počet řádků.
+4. `copy_sheet_to_another_spreadsheet` všech čtyř listů do hlavního Sheetu.
+5. Teprve když jsou všechny čtyři kopie hotové: jedním `update_spreadsheet` smaž čtyři staré listy a kopie přejmenuj a seřaď (Všechny byty 0, Zlevněné 1, Probírané byty 2, Facebook 3, Vysvětlivky 4).
+6. Ověř názvy listů a pár řádků, pak dej do koše jen ten dočasný soubor, který jsi právě založil.

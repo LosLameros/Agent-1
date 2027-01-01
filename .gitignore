@@ -42,3 +42,7 @@ podklady/finance/*
 !podklady/finance/.gitkeep
 vystupy/finance/*
 !vystupy/finance/.gitkeep
+
+# Stažená nabídka Sreality a tabulka bytů (cizí databáze, patří jen na Disk uživatele)
+podklady/byt/nabidka.json
+vystupy/byt/

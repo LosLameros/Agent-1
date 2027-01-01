@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 KOREN = Path(__file__).resolve().parent.parent
 CENY = KOREN / "podklady/byt/ceny.txt"
 SLEDOVANE = KOREN / "podklady/byt/sledovane.txt"
+NABIDKA = KOREN / "podklady/byt/nabidka.json"  # jen pro byty-do-tabulky.py, necommituje se
 ZMENY = KOREN / "podklady/byt/zmeny-cen.csv"
 SLOUPCE = ["zjisteno", "od_kontroly", "cislo", "byt", "stara", "nova", "rozdil", "procent", "metr_stara", "metr_nova", "vlozeno", "upraveno", "dnu_v_nabidce", "odkaz"]
 API = (
@@ -37,9 +38,9 @@ pes = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pes)
 
 
-def nabidka():
+def nabidka(navic=""):
     def strana(offset):
-        return json.loads(pes.stahni(f"{API}&offset={offset}"))
+        return json.loads(pes.stahni(f"{API}{navic}&offset={offset}"))
 
     prvni = strana(0)
     celkem = prvni["pagination"]["total"]
@@ -178,6 +179,7 @@ def main():
             print(f"- {sledovane[c]} | poslední cena {kc(stare.get(c, 0))}")
     if "--pokus" in sys.argv:
         return
+    NABIDKA.write_text(json.dumps({"datum": dnes, "byty": byty}, ensure_ascii=False))
     with ZMENY.open("a", newline="") as f:
         csv.DictWriter(f, SLOUPCE, lineterminator="\n").writerows(zmeny)
     vse = {**stare, **nove}

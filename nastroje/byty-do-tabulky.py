@@ -36,7 +36,7 @@ SLOUPCE = [  # název, šířka, formát
     ("Stav", 13, None), ("Dispozice", 10, None), ("m²", 7, "0"), ("Praha", 10, '"Praha "0'),
     ("Čtvrť", 18, None), ("Ulice", 24, None), ("Cena", 14, "#,##0"), ("Cena předtím", 14, "#,##0"),
     ("Cena potom", 14, "#,##0"), ("Sleva Kč", 13, "#,##0"), ("Sleva %", 9, "0.0%"), ("Kč za m²", 11, "#,##0"),
-    ("Kdy zlevněno", 20, None), ("Dnů do zlevnění", 11, "0"), ("Stavba", 9, None), ("Stav domu", 14, None),
+    ("Kdy zlevněno", 20, None), ("Dnů do zlevnění", 11, "0"), ("Inzerováno od", 13, 'd". "m". "yyyy'), ("Dnů v nabídce", 10, "0"), ("Stavba", 9, None), ("Stav domu", 14, None),
     ("Metro (m)", 10, "#,##0"), ("Od centra (km)", 10, "0.0"), ("Poznámka", 44, None), ("Zdroj", 10, None),
     ("Inzerát", 14, "0"), ("Hodnocení", 11, None), ("Moje poznámka", 38, None),
 ]
@@ -51,6 +51,8 @@ VYSVETLIVKY = [
     ("Cena předtím, Cena potom", "Vyplněné jen u bytů, které zlevnily. Při opakované slevě platí pro tu poslední."),
     ("Kdy zlevněno", "Ceny se sledují od 29. 12. 2026. U starších slev Sreality ukazují předchozí cenu bez data."),
     ("Dnů do zlevnění", "Počet dnů od vložení inzerátu do zlevnění. Když makléř inzerát vloží znovu, počítá se od začátku."),
+    ("Inzerováno od, Dnů v nabídce", "Datum vložení tohoto inzerátu podle Sreality. Makléř ho může stáhnout a vložit znovu, pak začíná od nuly."),
+    ("Poznámka: nejspíš vložený znovu", "Byl tu starší inzerát na byt ve stejné ulici se stejnou plochou, dispozicí a patrem. Hlídá se od 1. 1. 2027, starší opětovná vložení se nepoznají. U novostaveb se neurčuje."),
     ("Kč za m²", "Cena dělená plochou z inzerátu. Někteří makléři do plochy počítají i lodžii nebo sklep."),
     ("Poznámka: nejspíš jen odstupné", "Cena pod 60 000 Kč za m². V inzerátu je nejspíš jen část ceny, typicky u družstevních bytů."),
     ("Metro, Od centra", "Metro je vzdálenost podle Sreality. Od centra je vzdušná vzdálenost od Václavského náměstí."),
@@ -71,7 +73,35 @@ def datum(text):
     return f"{d.day}. {d.month}. {d.year}"
 
 
-def radek(x, cislo, zmeny, panel, cihla, stav_domu, probirane, panelaky, znacky):
+def vlozeno(cislo, znacky):
+    od = znacky.get(cislo, ("", "?"))[1]
+    return datetime.date.fromisoformat(od) if od[:2] == "20" else None
+
+
+def jine_inzeraty(byty, znacky, stav_domu, ceny_znama):
+    """{číslo: poznámka} u bytů, které mají starší inzerát se stejným otiskem. U novostaveb se nehádá, byty jsou si podobné."""
+    podle = {}
+    for c, (_, od, otisk) in znacky.items():
+        if otisk != "-" and od[:2] == "20":
+            podle.setdefault(otisk, []).append((od, c))
+    vysledek = {}
+    for c in byty:
+        _, od, otisk = znacky.get(c, ("", "?", "-"))
+        if stav_domu.get(c) in ("novostavba", *NEPOSTAVENE) or otisk == "-":
+            continue
+        starsi = sorted(t for t in podle.get(otisk, []) if t[1] != c and t[0] < od)
+        if not starsi:
+            continue
+        prvni, cislo = starsi[0]
+        if all(i in byty for _, i in starsi):
+            vysledek[c] = f"nejspíš tentýž byt je i v inzerátu {cislo} od {datum(prvni)}"
+        else:
+            kolik = abs(int(ceny_znama.get(cislo, 0)))
+            vysledek[c] = f"nejspíš vložený znovu, poprvé od {datum(prvni)}" + (f" za {ceny.kc(kolik)} Kč" if kolik > 1 else "")
+    return vysledek
+
+
+def radek(x, cislo, zmeny, panel, cihla, stav_domu, probirane, panelaky, znacky, drive):
     l = x["locality"]
     m2 = re.search(r"(\d+)\s*m²", x["advert_name"])
     praha = re.search(r"Praha (\d+)", l.get("district") or "")
@@ -94,7 +124,9 @@ def radek(x, cislo, zmeny, panel, cihla, stav_domu, probirane, panelaky, znacky)
     elif stav_domu.get(cislo) not in ("novostavba", *NEPOSTAVENE) and l.get("gps_lat") and sum(
             math.dist((l["gps_lat"] * 111.2, l["gps_lon"] * 71.5), m) < 0.3 for m in panelaky) >= 3:
         pozn.append("okolí sídliště, ověř, že to není panel")
-    pozn += [slovo for znak, slovo in inzeraty.SLOVA.items() if znak in znacky.get(cislo, "")]
+    pozn += [slovo for znak, slovo in inzeraty.SLOVA.items() if znak in znacky.get(cislo, ("",))[0]]
+    if cislo in drive:
+        pozn.append(drive[cislo])
     if cislo in probirane:
         pozn.append("probírali jsme")
     kdy = ""
@@ -111,6 +143,7 @@ def radek(x, cislo, zmeny, panel, cihla, stav_domu, probirane, panelaky, znacky)
         int(praha[1]) if praha else None, l.get("citypart"), l.get("street"), cena or None,
         int(sleva["stara"]) if sleva else None, int(sleva["nova"]) if sleva else None, None, None, None,
         kdy or None, int(sleva["dnu_v_nabidce"]) if sleva and sleva["dnu_v_nabidce"] else None,
+        vlozeno(cislo, znacky), None,
         "panel" if cislo in panel else "cihla" if cislo in cihla else "jiná",
         stav_domu.get(cislo),
         x.get("poi_metro_distance") or None, round(ceny.pes.od_centra(x), 1) if l.get("gps_lat") else None,
@@ -131,10 +164,11 @@ def list_bytu(wb, nazev, radky, barva, poznamky=False):
         r = list(r)
         r[9] = f"=I{n}-H{n}" if r[7] else None
         r[10] = f"=J{n}/H{n}" if r[7] else None
+        r[15] = f"=TODAY()-O{n}" if r[14] and r[0] != "stažen z nabídky" else None
         r[11] = f"=G{n}/C{n}" if r[6] and r[2] else None
         if poznamky:  # INDIRECT přežije zkopírování listu do jiného Sheetu
-            for i, sloupec in ((21, 2), (22, 3)):
-                r[i] = f"=IFERROR(VLOOKUP(U{n},INDIRECT(\"'Moje poznámky'!A2:C1000\"),{sloupec},FALSE),\"\")"
+            for i, sloupec in ((23, 2), (24, 3)):
+                r[i] = f"=IFERROR(VLOOKUP(W{n},INDIRECT(\"'Moje poznámky'!A2:C1000\"),{sloupec},FALSE),\"\")"
         for i, v in enumerate(r, 1):
             c = ws.cell(n, i, v)
             c.font = Font(name=PISMO, size=10)
@@ -142,10 +176,10 @@ def list_bytu(wb, nazev, radky, barva, poznamky=False):
                 c.number_format = SLOUPCE[i - 1][2]
             if r[7]:
                 c.fill = zelena
-        if r[20]:
-            ws.cell(n, 21).hyperlink = r[20]
-            ws.cell(n, 21).value = int(r[20].rsplit("/", 1)[1])
-            ws.cell(n, 21).font = Font(name=PISMO, size=10, color="1155CC", underline="single")
+        if r[22]:
+            ws.cell(n, 23).hyperlink = r[22]
+            ws.cell(n, 23).value = int(r[22].rsplit("/", 1)[1])
+            ws.cell(n, 23).font = Font(name=PISMO, size=10, color="1155CC", underline="single")
     for i, s in enumerate(SLOUPCE, 1):
         ws.column_dimensions[get_column_letter(i)].width = s[1]
     ws.row_dimensions[1].height = 32
@@ -173,10 +207,12 @@ def main():
                 if c in panel and x["locality"].get("gps_lat")]
     byty = {c: x for c, x in byty.items() if c not in pryc}
     dulezite = [c for c, x in byty.items() if c in sledovane or v_podminkach(x)]
-    znacky = inzeraty.doplnit(ceny, byty, sorted(dulezite, key=lambda c: c not in sledovane), 120)
-    radky = {c: radek(x, c, posledni.get(c), panel, cihla, stav_domu, sledovane, panelaky, znacky) for c, x in byty.items()}
-    podle_ceny = lambda r: (r[3] or 99, r[6] or 10**12)
+    poradi = {c: i for i, c in enumerate(dulezite)}
+    znacky, prectene = inzeraty.doplnit(ceny, byty, sorted(byty, key=lambda c: poradi.get(c, 10**6)), 150)
     znama = dict(r.split() for r in ceny.CENY.read_text().split("\n")[1:] if r)
+    drive = jine_inzeraty(byty, znacky, stav_domu, znama)
+    radky = {c: radek(x, c, posledni.get(c), panel, cihla, stav_domu, sledovane, panelaky, znacky, drive) for c, x in byty.items()}
+    podle_ceny = lambda r: (r[3] or 99, r[6] or 10**12)
     probirane = []
     for c, zbytek in sledovane.items():
         if c in radky:
@@ -189,13 +225,13 @@ def main():
         probirane.append([
             "stažen z nabídky" if k < 0 else "v nabídce", nazev.split()[0], int(re.search(r"(\d+) m²", nazev)[1]),
             int(m[1]) if m else None, m[2] if m else None, ulice, abs(k) if abs(k) > 1 else None,
-            None, None, None, None, None, None, None, None, None, None, None,
+            None, None, None, None, None, None, None, vlozeno(c, znacky), None, None, None, None, None,
             "poslední známá cena" if k < 0 else None, "Sreality", None if k < 0 else ceny.adresa(c, cesta), None, None,
         ])
     wb = Workbook()
     wb.remove(wb.active)
     podminky = [radky[c] for c, x in byty.items() if v_podminkach(x)]
-    list_bytu(wb, "Podle mých podmínek", sorted(podminky, key=lambda r: r[17] or 99), "7B3FA0", True)
+    list_bytu(wb, "Podle mých podmínek", sorted(podminky, key=lambda r: r[19] or 99), "7B3FA0", True)
     list_bytu(wb, "Všechny byty", sorted(radky.values(), key=podle_ceny), "1F3A5F")
     zlevnene = [r for r in radky.values() if r[7]]
     list_bytu(wb, "Zlevněné", sorted(zlevnene, key=lambda r: r[8] / r[7]), "2E8B57")
@@ -209,9 +245,14 @@ def main():
     ws.column_dimensions["A"].width, ws.column_dimensions["B"].width = 32, 90
     VYSTUP.parent.mkdir(parents=True, exist_ok=True)
     wb.save(VYSTUP)
+    znovu = [c for c in prectene if "znovu" in drive.get(c, "")]
+    if znovu:
+        print("VLOŽENÉ ZNOVU (nový inzerát na byt, který už v nabídce byl)")
+        for c in znovu:
+            print(f"- {ceny.popis(byty[c])} | teď {ceny.kc(ceny.cena(byty[c]))} | {drive[c]} | {ceny.pes.odkaz(byty[c])}")
     print(f"{VYSTUP}: {len(radky)} bytů, zlevněných {len(zlevnene)}, probíraných {len(probirane)}, "
           f"podle podmínek {len(podminky)}, vynecháno {len(d['byty']) - len(byty)}, "
-          f"nedokončených {sum(r[15] in NEPOSTAVENE for r in radky.values())}")
+          f"nedokončených {sum(r[17] in NEPOSTAVENE for r in radky.values())}")
 
 
 if __name__ == "__main__":

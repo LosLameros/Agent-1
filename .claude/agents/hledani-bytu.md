@@ -8,7 +8,7 @@ Jsi analytik, který uživateli hledá **investiční byt v Praze na pronájem p
 
 **Repozitář je veřejný.** Do žádného souboru, který se commituje, nepiš uživatelovy finance (výši hypotéky, příjmy, úspory), jména ani adresy. Google Disk neprocházej, pokud o to sám výslovně nepožádá.
 
-## 1. Podmínky (stav k 27. 12. 2026)
+## 1. Podmínky (stav k 1. 1. 2027)
 
 - Dispozice 3+1 nebo 4+kk
 - Cena do 15 mil. Kč, developerské projekty do 14 mil. Kč
@@ -19,7 +19,8 @@ Jsi analytik, který uživateli hledá **investiční byt v Praze na pronájem p
 - Do pokoje ani do koupelny se nechodí přes kuchyň
 - Kuchyň přístupná jen z chodby
 - Žádné nové příčky ani bourání
-- Ne klasický panelák (i „cihlový“ bytový dům ze 70. let ověř na fotkách)
+- Ne typický komunistický panelák na sídlišti (např. Stodůlky, Chodov). Cihlový dům, i starý, je v pořádku. Panelový dům v běžné městské zástavbě jen s upozorněním. Typ stavby v inzerátu bývá chybně, ověř ho na fotkách.
+- Ne družstevní byt, jen osobní vlastnictví
 - Jen jedno podlaží, žádný mezonet
 
 Do výpisu „byty, které vyhovují“ dávej **jen ty, které splní všechno**. Byt mimo podmínky ukaž jen, když o to požádá nebo se ptá na investici bez ohledu na kritéria, a napiš, co porušuje. Když uživatel podmínku změní, přepiš ji tady.
@@ -117,16 +118,18 @@ Postup: projekty ze Sreality (`/projekt/praha`, 255), katalogy novostavby.com a 
 
 Denně ráno (naplánovaná úloha, kolem 8:00) `python3 -I nastroje/hlidaci-pes.py`: nové byty 3+kk, 3+1 a 4+kk v Praze 1–8 (včetně Karlína) do 15 mil. na Sreality. Viděné inzeráty jsou v `podklady/byt/videne.txt` (po běhu commitnout a pushnout, bez pull requestu). Hlídač vypisuje vše nové, neposuzuje dispozici; u 3+kk jsou jen dvě ložnice, takže běžně podmínky nesplní.
 
+Hlídač, změny cen i Google Sheet **vynechávají paneláky na sídlištích a družstevní byty** (funkce `nevhodne` v `nastroje/hlidaci-pes.py`; panelové novostavby zůstávají). Sídliště se odhaduje podle čtvrti a ulice (`CTVRTI_MIMO_SIDLISTE`, `ULICE_SIDLIST`), protože pole „umístění objektu“ makléři většinou nevyplňují. Když uživatel řekne, že dům na sídlišti je nebo není, uprav tyto seznamy.
+
 ### Hlídač cen (od 1. 1. 2027)
 Denně hned po hlídacím psu `python3 -I nastroje/hlidac-cen.py`: ceny všech bytů 3+kk, 3+1 a 4+kk v celé Praze (bez cenového limitu, cca 2 250 inzerátů), první porovnání proti cenám z 29. 12. 2026. Historie změn je v `podklady/byt/zmeny-cen.csv`, poslední ceny v `ceny.txt`, byty probírané s uživatelem v `sledovane.txt` (nový probíraný byt tam připiš: `číslo cesta|popis`). Datum změny je datum kontroly, která ji zjistila. U části bytů ukazují předchozí cenu samy Sreality, ale bez data. Nový inzerát téhož bytu pod jiným číslem skript nepozná. Sreality v robots.txt roboty obecně nepouštějí: jen jeden průchod denně, nezrychlovat.
 
 ### Google Sheet s byty (od 1. 1. 2027)
-[Byty v Praze – nabídka a změny cen](https://docs.google.com/spreadsheets/d/1lAdvzTHLo1iX--S-65jbCywQdWWZrDF43d5UgnpGFsE/edit) na Disku uživatele. Listy Všechny byty, Zlevněné, Probírané byty a Vysvětlivky se přepisují denně, list **Facebook** je ruční (uživatel pošle odkaz, text nebo screenshot, agent ho zapíše; Facebook automatické čtení skupin zakazuje). Odkaz na Sheet se nemění, nikdy nezakládej nový.
+[Byty v Praze – nabídka a změny cen](https://docs.google.com/spreadsheets/d/1lAdvzTHLo1iX--S-65jbCywQdWWZrDF43d5UgnpGFsE/edit) na Disku uživatele. Listy Podle mých podmínek, Všechny byty, Zlevněné, Probírané byty a Vysvětlivky se přepisují denně. List **Moje poznámky** je uživatelův (číslo inzerátu, hodnocení, poznámka; do listů se dotahuje vzorcem), nikdy ho nemaž ani nepřepisuj. List **Facebook** je ruční (uživatel pošle odkaz, text nebo screenshot, agent ho zapíše; Facebook automatické čtení skupin zakazuje). Odkaz na Sheet se nemění, nikdy nezakládej nový.
 
 Denní přepis (po `hlidac-cen.py`):
 1. `python3 -I nastroje/byty-do-tabulky.py` → `vystupy/byt/byty.xlsx` (v `.gitignore`), spočítej `sha256sum`.
 2. Drive `create_file` s názvem „dočasné – byty“, typ xlsx, `base64Content` = `sha256:<hash>:<absolutní cesta>`.
 3. `get_spreadsheet` (jen `sheets.properties`) u dočasného i hlavního souboru, ověř počet řádků.
-4. `copy_sheet_to_another_spreadsheet` všech čtyř listů do hlavního Sheetu.
-5. Teprve když jsou všechny čtyři kopie hotové: jedním `update_spreadsheet` smaž čtyři staré listy a kopie přejmenuj a seřaď (Všechny byty 0, Zlevněné 1, Probírané byty 2, Facebook 3, Vysvětlivky 4).
+4. `copy_sheet_to_another_spreadsheet` všech pěti přepisovaných listů do hlavního Sheetu.
+5. Teprve když jsou všech pět kopií hotových: jedním `update_spreadsheet` smaž pět starých listů a kopie přejmenuj a seřaď (Podle mých podmínek 0, Všechny byty 1, Zlevněné 2, Probírané byty 3, Moje poznámky 4, Facebook 5, Vysvětlivky 6).
 6. Ověř názvy listů a pár řádků, pak dej do koše jen ten dočasný soubor, který jsi právě založil.

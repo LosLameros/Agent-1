@@ -119,7 +119,7 @@ def main():
         historie = list(csv.DictReader(f))
     znama_sleva = {(h["cislo"], h["nova"]) for h in historie}
     byty = nabidka()
-    pryc = pes.nevhodne(lambda navic: nabidka(navic).values())
+    pryc = pes.nevhodne(lambda navic: nabidka(navic).values()) | {c for c, x in byty.items() if pes.maly(x)}
     nove = {c: cena(x) for c, x in byty.items()}
     mimo = [c for c in sledovane if c not in nove and stare.get(c, 0) >= 0]
     with ThreadPoolExecutor(3) as p:
@@ -162,7 +162,7 @@ def main():
 
     vypsat = [z for z in zmeny if z["cislo"] not in pryc]
     print(f"Zkontrolováno {len(byty)} bytů, minulá kontrola {minule}, změn: {len(vypsat)} "
-          f"(vynecháno sídlištních paneláků a družstevních: {len(zmeny) - len(vypsat)})")
+          f"(vynecháno sídlištních paneláků, družstevních a pod {pes.MIN_M2} m²: {len(zmeny) - len(vypsat)})")
     skupiny = [
         ("ZLEVNĚNÍ – byty, o kterých jsme mluvili", lambda z: z["cislo"] in sledovane and z["rozdil"] != "" and z["rozdil"] < 0),
         ("JINÁ ZMĚNA – byty, o kterých jsme mluvili", lambda z: z["cislo"] in sledovane and not (z["rozdil"] != "" and z["rozdil"] < 0)),

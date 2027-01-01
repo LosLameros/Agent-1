@@ -20,23 +20,18 @@
 3431686220 3+kk/praha-karlin-molakova|3+kk 70 m², Molákova, Praha 8 Karlín
 1806585932 3+kk/praha-karlin-molakova|3+kk 70 m², Molákova, Praha 8 Karlín
 1316905036 3+1/praha-branik-zalesi|3+1 68 m², Zálesí, Praha 4 Braník
-397881420 3+1/praha-nove-mesto-helmova|3+1 64 m², Helmova, Praha 1 Nové Město
 3950731340 4+kk/praha-zizkov-slavikova|4+kk 87 m², Slavíkova, Praha 3 Žižkov
-1804423244 3+1/praha--|3+1 58 m², ulice neuvedena, Praha 8
 3887943756 3+kk/praha-zizkov-budovcova|3+kk 86 m², Budovcova, Praha 3 Žižkov
 815616076 3+kk/praha-dolni-chabry-prunerovska|3+kk 80 m², Prunéřovská, Praha 8 Dolní Chabry
 10309708 3+kk/praha-dolni-chabry-prunerovska|3+kk 76 m², Prunéřovská, Praha 8 Dolní Chabry
 3533525068 3+kk/praha-dolni-chabry-krimovska|3+kk 85 m², Křimovská, Praha 8 Dolní Chabry
 312299596 3+kk/praha-dolni-chabry-krimovska|3+kk 82 m², Křimovská, Praha 8 Dolní Chabry
-309735500 3+kk/praha-haje-stichova|3+kk 57 m², Štichova, Praha 4 Háje
 543969356 3+kk/praha-zlicin-lipovska|3+kk 75 m², Lipovská, Praha 5 Zličín
 2479444044 3+1/praha-dejvice-kafkova|3+1 74 m², Kafkova, Praha 6 Dejvice
 3735314508 3+1/praha-dejvice-susicka|3+1 69 m², Sušická, Praha 6 Dejvice
 2306363468 3+1/praha-dejvice-kafkova|3+1 76 m², Kafkova, Praha 6 Dejvice
 111661132 3+1/praha-dejvice-u-dejvickeho-rybnicku|3+1 73 m², U dejvického rybníčku, Praha 6 Dejvice
 1627488332 3+kk/praha-dejvice-velvarska|3+kk 71 m², Velvarská, Praha 6 Dejvice
-2814427212 3+kk/praha-dejvice-koulova|3+kk 60 m², Koulova, Praha 6 Dejvice
-4170866764 3+kk/praha-dejvice-kafkova|3+kk 53 m², Kafkova, Praha 6 Dejvice
 1323913292 3+kk/praha-dejvice-evropska|3+kk 65 m², Evropská, Praha 6 Dejvice
 3897483340 3+kk/praha-dejvice-velvarska|3+kk 73 m², Velvarská, Praha 6 Dejvice
 398017356 3+kk/praha-dejvice-komornicka|3+kk 81 m², Komornická, Praha 6 Dejvice
@@ -55,17 +50,11 @@
 3312803916 3+1/praha-vinohrady-boleslavska|3+1 97 m², Boleslavská, Praha 3 Vinohrady
 104857676 3+1/praha-vinohrady-italska|3+1 102 m², Italská, Praha 2 Vinohrady
 1561882700 3+kk/praha-vinohrady-varsavska|3+kk 69 m², Varšavská, Praha 2 Vinohrady
-2954362956 3+kk/praha-vinohrady-u-vinohradske-nemocnice|3+kk 59 m², U Vinohradské nemocnice, Praha 3 Vinohrady
 284651596 3+kk/praha-vinohrady-v-horni-stromce|3+kk 89 m², V Horní Stromce, Praha 3 Vinohrady
-1668481100 3+kk/praha-vinohrady-sumavska|3+kk 63 m², Šumavská, Praha 2 Vinohrady
 2796621900 3+kk/praha-vinohrady-premyslovska|3+kk 75 m², Přemyslovská, Praha 3 Vinohrady
 2120573004 3+kk/praha-vinohrady-chodska|3+kk 80 m², Chodská, Praha 2 Vinohrady
 2971951180 4+kk/praha-vinohrady-boleslavska|4+kk 97 m², Boleslavská, Praha 3 Vinohrady
-3160416332 3+kk/praha-nusle-rovnobezna|3+kk 62 m², Rovnoběžná, Praha 4 Nusle
 3160166476 4+kk/praha-kosire-holeckova|4+kk 76 m², Holečkova, Praha 5 Košíře
 134578252 3+kk/praha-dablice-k-namesti|3+kk 102 m², K náměstí, Praha 8 Ďáblice
-2094813260 3+kk/praha-vinohrady-velehradska|3+kk 48 m², Velehradská, Praha 3 Vinohrady
-903352396 3+kk/praha-brevnov-radimova|3+kk 57 m², Radimova, Praha 6 Břevnov
 145510476 4+kk/praha-strizkov-strizkovska|4+kk 107 m², Střížkovská, Praha 8 Střížkov
-4001370188 3+kk/praha-libus-smotlachova|3+kk 56 m², Smotlachova, Praha 4 Libuš
 204230732 3+kk/praha-modrany-mezi-vodami|3+kk 85 m², Mezi Vodami, Praha 4 Modřany

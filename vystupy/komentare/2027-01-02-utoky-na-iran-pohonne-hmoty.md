@@ -9,11 +9,11 @@
 
 ## Odpověď
 
-Řidiči pocítí nové útoky na Írán nejspíš už během příštího týdne, české ekonomice ale výrazně ublíží až tehdy, když se zastaví vývoz ropy a plynu z Perského zálivu. Barel ropy Brent stál na konci roku 90 dolarů a po otevření trhů v pondělí může zamířit ke 100 dolarům. Každých deset dolarů navíc znamená při současném kurzu zhruba 1,75 koruny na litr u pumpy. Benzin by se tak z necelých 38 korun přiblížil ke 40 korunám. U nafty přichází zdražení v nevhodnou chvíli. Od ledna se vrátila plná spotřební daň, která sama přidává až 2,35 koruny na litr, a skončily i cenové stropy. Při ropě za 100 dolarů by proto nafta mohla v průměru stát přes 43 korun. Nedostatku paliv se bát nemusíme. Většinu ropy dovážíme z Ázerbájdžánu, Norska a Kazachstánu. Cenu ale určuje světový trh.
+Řidiči pocítí nové útoky na Írán nejspíš už během příštího týdne, české ekonomice ale výrazně ublíží až tehdy, když se útoky protáhnou a ochromí vývoz ropy z Perského zálivu. Barel ropy Brent stál na konci roku 90 dolarů a po otevření trhů v pondělí může zamířit ke 100 dolarům. Každých deset dolarů navíc znamená při současném kurzu zhruba 1,75 koruny na litr u pumpy. Benzin by se tak z necelých 38 korun přiblížil ke 40 korunám. U nafty přichází zdražení v nevhodnou chvíli. Od ledna se vrátila plná spotřební daň, která sama přidává až 2,35 koruny na litr, a skončily i cenové stropy. Při ropě za 100 dolarů by proto nafta mohla v průměru stát přes 43 korun. Nedostatku paliv se bát nemusíme. Většinu ropy dovážíme z Ázerbájdžánu, Norska a Kazachstánu. Cenu ale určuje světový trh.
 
-Pro ekonomiku bude důležité, jak dlouho drahá ropa vydrží. Česká národní banka počítá v prognóze pro první čtvrtletí s ropou kolem 92 dolarů, dnešní cena ji tedy nepřekvapí. Ani krátký výkyv ke 100 dolarům by inflaci výrazně nezvedl. Pohonné hmoty tvoří asi 3 % spotřebního koše a přímý dopad by byl jen něco přes desetinu procentního bodu. Horší by bylo, kdyby Írán splnil svou hrozbu a zaútočil na ropné terminály v zálivu. Loni na jaře se ropa krátce dostala až na 126 dolarů. Při takové ceně by nafta mohla stát kolem 48 korun a dražší doprava by se postupně promítla i do cen zboží.
+Kdyby útoky skončily během několika dnů, byla by drahá ropa spíš přechodná nepříjemnost. Česká národní banka počítá v prognóze pro první čtvrtletí s ropou kolem 92 dolarů, dnešní cena ji tedy nepřekvapí. Americký prezident ale mluví o tom, že operace potrvá dlouho. To by byl pro ekonomiku jiný příběh, protože ČNB čeká, že ropa do konce roku zlevní k 81 dolarům. Kdyby místo toho zůstala na 100 dolarech, stál by litr paliv koncem roku zhruba o 3 koruny více, než odpovídá prognóze. Už to samotné by inflaci zvedlo asi o čtvrt procentního bodu. A kdyby Írán splnil svou hrozbu a zaútočil na ropné terminály v zálivu, mohla by se ropa vrátit i k loňskému maximu 126 dolarů. Nafta by pak mohla stát kolem 48 korun.
 
-Pro český průmysl je ještě citlivější plyn. Přes Hormuzský průliv se vozí i zkapalněný plyn z Kataru. Evropská unie navíc od 1. ledna přestala dovážet ten ruský a zásobníky má plné jen zhruba z poloviny, výrazně méně, než bývá v zimě obvyklé. Delší výpadek by zdražil energie firmám i domácnostem. Inflace by pak mohla překonat 3,2 %, se kterými ČNB pro letošek počítá, a rostl by tlak na další zvýšení sazeb. Rozhodující proto nebude pondělní skok ceny ropy, ale to, jestli budou tankery ze zálivu dál odplouvat.
+Dlouhý konflikt by českou ekonomiku brzdil postupně. Dražší nafta by zvýšila náklady dopravcům, zemědělcům i průmyslu a ti by je časem promítli do cen zboží. Domácnostem by zbylo méně peněz na ostatní útraty a firmy by odkládaly investice. Přidat by se mohl i dražší plyn. Přes Hormuzský průliv se totiž vozí také zkapalněný plyn z Kataru a evropské zásobníky jsou plné jen zhruba z poloviny. Inflace by tak letos mohla překonat 3,2 %, se kterými ČNB počítá, a růst ekonomiky by nejspíš zaostal za očekávanými 2,5 %. ČNB by pak musela držet sazby vysoko déle, nebo je dokonce znovu zvýšit. Rozhodující proto nebude pondělní skok ceny ropy, ale to, jak dlouho útoky potrvají a jestli budou tankery ze zálivu dál odplouvat.
 
 ---
 
@@ -25,9 +25,12 @@ Pro český průmysl je ještě citlivější plyn. Přes Hormuzský průliv se 
 - 10 USD × 23,159 Kč (kurz ČNB 31. 12.) ÷ 158,987 l = 1,46 Kč, s 21% DPH 1,76 Kč na litr. Počítá s tím, že se rafinérské a obchodní marže nezmění. U nafty může být růst vyšší, marže rafinerií v krizi rostou.
 - Brent 90,33 → 100 USD = +1,70 Kč. Benzin 37,87 + 1,70 = 39,57 Kč. Nafta 39,48 + 2,35 (daň s DPH) + 1,70 = 43,53 Kč.
 - Brent 126 USD = +6,29 Kč proti dnešku. Nafta 39,48 + 2,35 + 6,29 = 48,12 Kč. Pro srovnání: 23. 9. 2026 stála 49,52 Kč.
+- Dlouhý konflikt: ČNB čeká ve 4Q 2027 Brent za 81,4 USD. Při 100 USD je rozdíl 18,6 USD = 3,28 Kč na litr. Přímý dopad na meziroční inflaci koncem roku je 0,25 procentního bodu, bez druhotných efektů a při stejném kurzu.
 - Inflace: váhy nafty 1,23 % a benzinu 1,74 % v koši 2026. Zdražení o 1,76 Kč = 0,13 procentního bodu. Jde o přímý dopad bez druhotných efektů. Váhy pro rok 2027 ještě nejsou použity.
 
 **K ověření**
+- Délka útoků není jistá. Trump řekl, že potrvají dlouho („It's going to go on a long time“), američtí představitelé ale mluví o nejméně dvou až třech dnech a zdroje CNN o několika dnech. Text proto dlouhý konflikt popisuje jako scénář, ne jako jistotu.
+- Vliv na růst HDP je úsudek, ne výpočet. Ministerstvo financí uvádí eskalaci jako nejvýznamnější riziko směrem k nižšímu růstu a vyšší inflaci.
 - Průměrné ceny paliv jsou k 29. 12., tedy před návratem daně. Jak rychle a v jaké výši pumpy daň promítly, zatím přesně nevíme (1. 1. část zdražila o 2,40 až 2,50 Kč, část vůbec).
 - K 2. 1. v 10.45 nebyl potvrzen zásah ropného zařízení v zálivu. Íránský zákaz pro tankery u terminálů platí od 14.30 našeho času. Pokud k němu dojde, je třeba upravit druhý odstavec.
 - Původ ropy (Ázerbájdžán 42 %, Norsko 21 %, Kazachstán 18 %) jsou oficiální údaje MPO za rok 2025. Za rok 2026 podíly zemí zatím nejsou dohledané.
@@ -50,4 +53,8 @@ Pro český průmysl je ještě citlivější plyn. Přes Hormuzský průliv se 
 - Původ ropy (MPO): https://mpo.gov.cz/cz/energetika/statistika/ropa-ropne-produkty/statistika-dovozu-ropy-do-cr-2013_2025--291975/
 - Prognóza ČNB, podzim 2026 (Brent 91,9 USD v 1Q 2027, inflace 3,2 %): https://www.cnb.cz/cs/menova-politika/prognoza/
 - Spotřební koš 2026 (ČSÚ): https://csu.gov.cz/docs/107516/050a48ed-58cf-3076-b9bc-57cb6b1927af/spot_kos2026.pdf
-- Ruský LNG a zásobníky (E15): https://www.e15.cz/byznys/prumysl-a-energetika/evropa-zavira-dvere-ruskemu-lng-z-trhu-zmizi-miliardy-kubiku-plynu-co-bude-s-cenami-1438151
+- Trump o délce útoků (CBS News): https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+- Odhad dvou až tří dnů (NBC News): https://www.nbcnews.com/world/live-blog/explosions-reported-iran-trump-signaled-us-israel-launch-major-new-att-rcna617414
+- Několik dnů (CNN): https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes
+- Rizika pro českou ekonomiku (Ministerstvo financí): https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/ekonomika-by-v-roce-2027-mela-rust-o-2-5-65660
+- Zásobníky plynu (E15): https://www.e15.cz/byznys/prumysl-a-energetika/evropa-zavira-dvere-ruskemu-lng-z-trhu-zmizi-miliardy-kubiku-plynu-co-bude-s-cenami-1438151

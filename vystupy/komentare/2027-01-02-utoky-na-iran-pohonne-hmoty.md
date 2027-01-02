@@ -9,7 +9,7 @@
 
 ## Odpověď
 
-Řidiči pocítí nové útoky na Írán nejspíš už během příštího týdne, české ekonomice ale výrazně ublíží až tehdy, když se útoky protáhnou a ochromí vývoz ropy z Perského zálivu. Barel ropy Brent stál na konci roku 90 dolarů a po otevření trhů v pondělí může zamířit ke 100 dolarům. Každých deset dolarů navíc znamená při současném kurzu zhruba 1,75 koruny na litr u pumpy. Benzin by se tak z necelých 38 korun přiblížil ke 40 korunám. U nafty přichází zdražení v nevhodnou chvíli. Od ledna se vrátila plná spotřební daň, která sama přidává až 2,35 koruny na litr, a skončily i cenové stropy. Při ropě za 100 dolarů by proto nafta mohla v průměru stát přes 43 korun. Nedostatku paliv se bát nemusíme. Většinu ropy dovážíme z Ázerbájdžánu, Norska a Kazachstánu. Cenu ale určuje světový trh.
+Řidiči pocítí nové útoky na Írán nejspíš už během příštího týdne, české ekonomice ale výrazně ublíží až tehdy, když se útoky protáhnou a ochromí vývoz ropy z Perského zálivu. Barel ropy Brent stál na konci roku 90 dolarů a po otevření trhů v pondělí může zamířit ke 100 dolarům. Každých deset dolarů navíc znamená při současném kurzu zhruba 1,75 koruny na litr u pumpy. Benzin by se tak z necelých 38 korun přiblížil ke 40 korunám. U nafty přichází zdražení v nevhodnou chvíli. Od ledna se vrátila plná spotřební daň, která sama přidává až 2,35 koruny na litr, a skončily i cenové stropy. Při ropě za 100 dolarů by proto nafta mohla v průměru stát přes 43 korun. Akutní nedostatek paliv v Česku zatím nehrozí. Většinu ropy dovážíme z Ázerbájdžánu, Norska a Kazachstánu a stát má zásoby asi na 85 dní. Cenu ale určuje světový trh a část hotové nafty musíme dovážet.
 
 Kdyby útoky skončily během několika dnů, byla by drahá ropa spíš přechodná nepříjemnost. Česká národní banka počítá v prognóze pro první čtvrtletí s ropou kolem 92 dolarů, dnešní cena ji tedy nepřekvapí. Americký prezident ale mluví o tom, že operace potrvá dlouho. To by byl pro ekonomiku jiný příběh, protože ČNB čeká, že ropa do konce roku zlevní k 81 dolarům. Kdyby místo toho zůstala na 100 dolarech, stál by litr paliv koncem roku zhruba o 3 koruny více, než odpovídá prognóze. Už to samotné by inflaci zvedlo asi o čtvrt procentního bodu. A kdyby Írán splnil svou hrozbu a zaútočil na ropné terminály v zálivu, mohla by se ropa vrátit i k loňskému maximu 126 dolarů. Nafta by pak mohla stát kolem 48 korun.
 
@@ -29,6 +29,7 @@ Dlouhý konflikt by českou ekonomiku brzdil postupně. Dražší nafta by zvý�
 - Inflace: váhy nafty 1,23 % a benzinu 1,74 % v koši 2026. Zdražení o 1,76 Kč = 0,13 procentního bodu. Jde o přímý dopad bez druhotných efektů. Váhy pro rok 2027 ještě nejsou použity.
 
 **K ověření**
+- „Nehrozí“ platí pro dnešek. Ropa z Perského zálivu tvoří malou část dovozu (Saúdská Arábie přes 10 %), dováží se ale 30 až 40 % hotových paliv (ministr průmyslu, ČAPPO) a trh s naftou v Evropě je napjatý. Zásoby 85,5 dne jsou pod doporučenými 90 dny.
 - Délka útoků není jistá. Trump řekl, že potrvají dlouho („It's going to go on a long time“), američtí představitelé ale mluví o nejméně dvou až třech dnech a zdroje CNN o několika dnech. Text proto dlouhý konflikt popisuje jako scénář, ne jako jistotu.
 - Vliv na růst HDP je úsudek, ne výpočet. Ministerstvo financí uvádí eskalaci jako nejvýznamnější riziko směrem k nižšímu růstu a vyšší inflaci.
 - Průměrné ceny paliv jsou k 29. 12., tedy před návratem daně. Jak rychle a v jaké výši pumpy daň promítly, zatím přesně nevíme (1. 1. část zdražila o 2,40 až 2,50 Kč, část vůbec).
@@ -51,6 +52,9 @@ Dlouhý konflikt by českou ekonomiku brzdil postupně. Dražší nafta by zvý�
 - Daň a konec stropů (Ministerstvo financí): https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310
 - Nafta za 49,52 Kč v září 2026 (ČTK): https://www.ceskenoviny.cz/zpravy/cena-nafty-je-skoro-na-rekordu-stoji-4952-kcl-benzin-zdrazil-na-4591-kcl/2878780
 - Původ ropy (MPO): https://mpo.gov.cz/cz/energetika/statistika/ropa-ropne-produkty/statistika-dovozu-ropy-do-cr-2013_2025--291975/
+- Zásoby na 85,5 dne (ČT24): https://ct24.ceskatelevize.cz/clanek/domaci/cesko-zaostava-za-doporucenou-rezervou-ropy-a-paliv-v-planu-jsou-nove-nadrze-377986
+- Podíl dovážených paliv (Deník, ČAPPO): https://www.denik.cz/automagazin/nafta-cesko-alternativny-pohony-potize/
+- Napjatý trh s naftou (Euronews, IEA): https://www.euronews.com/2026/10/14/iea-warns-diesel-prices-in-europe-could-rise-as-global-crunch-lasts-into-2027
 - Prognóza ČNB, podzim 2026 (Brent 91,9 USD v 1Q 2027, inflace 3,2 %): https://www.cnb.cz/cs/menova-politika/prognoza/
 - Spotřební koš 2026 (ČSÚ): https://csu.gov.cz/docs/107516/050a48ed-58cf-3076-b9bc-57cb6b1927af/spot_kos2026.pdf
 - Trump o délce útoků (CBS News): https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
